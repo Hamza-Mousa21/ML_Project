@@ -111,7 +111,7 @@ City Hotel,1,219.0,2017,April,15,12,0.0,4.0,2.0,0.0,0.0,BB,SWE,Direct,Direct,0,0
 City Hotel,0,230.0,2016,October,43,16,2.0,1.0,2.0,0.0,0.0,BB,DEU,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,96.3,0.0,4.0
 Resort Hotel,0,3.0,2016,February,7,13,0.0,1.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,D,D,0.0,No Deposit,250,No company,0.0,Transient,78.0,0.0,0.0
 City Hotel,0,9.0,2017,June,24,17,1.0,1.0,2.0,1.0,0.0,BB,ITA,Direct,Direct,0,0.0,0.0,A,A,1.0,No Deposit,14,No company,0.0,Transient,195.0,0.0,1.0
-Resort Hotel,0,2.0,2017,January,2,14,0.0,3.0,2.0,2.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,C,I,0.0,No Deposit,196,No company,0.0,Transient,0.0,0.0,0.0
+Resort Hotel,0,2.0,2017,January,2,14,0.0,0.0,2.0,2.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,C,I,0.0,No Deposit,196,No company,0.0,Transient,0.0,0.0,0.0
 City Hotel,0,62.0,2016,November,46,6,2.0,3.0,1.0,0.0,0.0,BB,CHE,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,155.52,0.0,1.0
 Resort Hotel,1,87.0,2016,December,49,2,0.0,2.0,2.0,0.0,0.0,HB,PRT,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,240,No company,0.0,Transient,76.95,0.0,2.0
 Resort Hotel,0,5.0,2017,July,28,12,0.0,1.0,1.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,A,C,0.0,No Deposit,250,No company,0.0,Transient-Party,73.95,0.0,0.0
@@ -412,7 +412,7 @@ City Hotel,0,239.0,2017,June,23,4,2.0,5.0,0.0,1.0,0.0,BB,FRA,Online TA,TA/TO,0,0
 Resort Hotel,0,1.0,2017,February,6,10,0.0,2.0,2.0,0.0,0.0,BB,ESP,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient,48.0,0.0,1.0
 City Hotel,1,11.0,2016,December,51,13,0.0,3.0,2.0,0.0,0.0,SC,GBR,Direct,Direct,0,0.0,0.0,A,A,0.0,No Deposit,14,No company,0.0,Transient,98.0,0.0,0.0
 City Hotel,0,12.0,2017,May,19,9,0.0,4.0,2.0,0.0,0.0,BB,FRA,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,187.5,0.0,1.0
-Resort Hotel,0,22.0,2016,December,50,6,0.0,3.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,D,0.0,No Deposit,240,No company,0.0,Transient,0.0,0.0,1.0
+Resort Hotel,0,22.0,2016,December,50,6,0.0,0.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,D,0.0,No Deposit,240,No company,0.0,Transient,0.0,0.0,1.0
 City Hotel,0,24.0,2016,January,6,31,2.0,1.0,2.0,0.0,0.0,HB,POL,Online TA,TA/TO,0,0.0,0.0,A,A,1.0,No Deposit,9,No company,0.0,Transient,122.0,0.0,0.0
 City Hotel,0,26.0,2015,September,38,17,1.0,3.0,2.0,0.0,0.0,BB,AUT,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,27,No company,0.0,Transient,76.5,0.0,0.0
 City Hotel,0,0.0,2016,May,20,13,0.0,1.0,2.0,0.0,0.0,BB,FRA,Direct,Direct,1,0.0,0.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient-Party,139.0,0.0,0.0
@@ -703,7 +703,7 @@ City Hotel,1,33.0,2017,January,5,31,0.0,4.0,2.0,0.0,0.0,BB,ITA,Online TA,TA/TO,0
 Resort Hotel,0,335.0,2016,September,38,14,1.0,4.0,2.0,0.0,0.0,BB,GBR,Groups,Direct,0,0.0,0.0,A,A,2.0,No Deposit,No agent,223,0.0,Transient-Party,76.4,1.0,0.0
 City Hotel,1,7.0,2016,February,6,5,1.0,2.0,2.0,0.0,0.0,SC,BRA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,79.0,0.0,0.0
 Resort Hotel,0,1.0,2015,December,50,8,0.0,1.0,1.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,1.0,No Deposit,241,No company,0.0,Group,36.96,0.0,0.0
-City Hotel,0,255.0,2016,December,53,27,0.0,3.0,2.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,K,3.0,No Deposit,79,No company,0.0,Transient,20.88,0.0,0.0
+City Hotel,0,255.0,2016,December,53,27,0.0,3.0,0.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,K,3.0,No Deposit,79,No company,0.0,Transient,20.88,0.0,0.0
 City Hotel,0,451.0,2017,July,28,12,0.0,3.0,2.0,0.0,0.0,BB,NZL,Groups,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,229,No company,0.0,Transient-Party,112.67,0.0,1.0
 City Hotel,0,64.0,2016,May,21,17,0.0,2.0,1.0,0.0,0.0,BB,TUR,Corporate,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,No agent,218,0.0,Transient-Party,130.0,0.0,1.0
 Resort Hotel,0,171.0,2016,June,26,25,2.0,5.0,2.0,0.0,0.0,BB,GBR,Offline TA/TO,TA/TO,0,0.0,0.0,D,D,2.0,No Deposit,143,No company,0.0,Transient,70.0,0.0,0.0
@@ -812,7 +812,7 @@ City Hotel,1,9.0,2017,March,10,11,2.0,3.0,2.0,0.0,0.0,BB,TUR,Online TA,TA/TO,0,0
 City Hotel,1,357.0,2017,May,21,24,0.0,2.0,2.0,0.0,0.0,SC,GBR,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,99.0,0.0,0.0
 City Hotel,0,95.0,2016,October,45,30,2.0,0.0,1.0,0.0,0.0,BB,BRA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,85.5,0.0,1.0
 City Hotel,1,34.0,2016,March,13,25,0.0,2.0,3.0,0.0,0.0,BB,GBR,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,159.3,0.0,0.0
-City Hotel,0,0.0,2016,July,30,19,0.0,3.0,2.0,0.0,0.0,BB,GBR,Direct,Direct,1,0.0,0.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,0.0
+City Hotel,0,0.0,2016,July,30,19,0.0,0.0,2.0,0.0,0.0,BB,GBR,Direct,Direct,1,0.0,0.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,0.0
 City Hotel,0,38.0,2016,March,11,12,2.0,1.0,2.0,0.0,0.0,BB,FRA,Offline TA/TO,TA/TO,0,0.0,0.0,A,E,0.0,No Deposit,28,No company,0.0,Transient,85.0,0.0,0.0
 City Hotel,0,62.0,2016,February,8,15,1.0,3.0,2.0,0.0,0.0,BB,GBR,Online TA,TA/TO,0,0.0,0.0,B,B,0.0,No Deposit,9,No company,0.0,Transient,65.66,0.0,1.0
 City Hotel,0,28.0,2016,October,41,3,1.0,5.0,2.0,0.0,0.0,BB,DEU,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,8,No company,0.0,Transient,137.2,0.0,1.0
@@ -871,7 +871,7 @@ City Hotel,0,3.0,2015,August,36,31,1.0,2.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.
 Resort Hotel,0,95.0,2016,April,15,9,2.0,4.0,2.0,0.0,0.0,BB,FRA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,242,No company,0.0,Transient,52.2,0.0,1.0
 City Hotel,0,118.0,2016,October,44,27,1.0,3.0,3.0,0.0,0.0,BB,DEU,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,7,No company,0.0,Transient,96.78,0.0,1.0
 City Hotel,1,164.0,2015,August,33,14,0.0,1.0,2.0,0.0,0.0,BB,PRT,Groups,TA/TO,0,1.0,0.0,A,A,0.0,Non Refund,1,No company,0.0,Transient,60.0,0.0,0.0
-Resort Hotel,0,0.0,2017,February,6,7,0.0,3.0,1.0,0.0,0.0,BB,PRT,Online TA,TA/TO,1,0.0,0.0,A,A,0.0,No Deposit,314,No company,0.0,Transient,0.0,0.0,0.0
+Resort Hotel,0,0.0,2017,February,6,7,0.0,0.0,1.0,0.0,0.0,BB,PRT,Online TA,TA/TO,1,0.0,0.0,A,A,0.0,No Deposit,314,No company,0.0,Transient,0.0,0.0,0.0
 City Hotel,0,94.0,2017,April,14,3,1.0,3.0,3.0,2.0,0.0,BB,FRA,Direct,Direct,0,0.0,0.0,G,G,0.0,No Deposit,14,No company,0.0,Transient,246.0,0.0,0.0
 City Hotel,0,0.0,2015,November,46,14,0.0,1.0,3.0,0.0,0.0,BB,CHL,Online TA,TA/TO,0,0.0,0.0,D,D,1.0,No Deposit,9,No company,0.0,Contract,107.0,0.0,2.0
 City Hotel,1,71.0,2016,May,19,1,2.0,2.0,2.0,0.0,0.0,BB,ESP,Online TA,TA/TO,0,0.0,0.0,D,D,3.0,No Deposit,9,No company,0.0,Transient,132.6,0.0,0.0
@@ -935,7 +935,7 @@ City Hotel,0,29.0,2015,September,39,24,2.0,4.0,1.0,0.0,0.0,BB,AGO,Direct,Direct,
 Resort Hotel,0,124.0,2017,June,25,24,2.0,5.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient,134.0,1.0,2.0
 City Hotel,0,33.0,2016,November,46,7,1.0,2.0,1.0,0.0,0.0,BB,RUS,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,197.0,0.0,2.0
 City Hotel,1,139.0,2016,July,29,16,4.0,9.0,3.0,0.0,0.0,BB,FRA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,131.36,0.0,0.0
-Resort Hotel,0,1.0,2016,August,32,3,0.0,3.0,2.0,0.0,0.0,BB,ESP,Direct,Direct,0,0.0,0.0,A,E,0.0,No Deposit,250,No company,0.0,Transient,0.0,0.0,1.0
+Resort Hotel,0,1.0,2016,August,32,3,0.0,0.0,2.0,0.0,0.0,BB,ESP,Direct,Direct,0,0.0,0.0,A,E,0.0,No Deposit,250,No company,0.0,Transient,0.0,0.0,1.0
 Resort Hotel,0,354.0,2015,September,38,15,4.0,10.0,2.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,E,1.0,No Deposit,40,No company,0.0,Contract,68.88,0.0,0.0
 City Hotel,0,30.0,2016,May,21,21,0.0,1.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,135.9,0.0,1.0
 City Hotel,1,222.0,2017,August,35,31,0.0,3.0,2.0,0.0,0.0,BB,IRL,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,117.0,0.0,3.0
@@ -1127,7 +1127,7 @@ Resort Hotel,1,47.0,2017,March,13,30,2.0,5.0,2.0,0.0,0.0,BB,NOR,Online TA,TA/TO,
 Resort Hotel,0,70.0,2016,November,45,2,2.0,5.0,2.0,0.0,0.0,HB,DEU,Offline TA/TO,TA/TO,0,0.0,0.0,E,E,0.0,No Deposit,171,No company,0.0,Transient,70.11,0.0,0.0
 City Hotel,0,158.0,2016,July,30,23,2.0,2.0,3.0,2.0,0.0,HB,PRT,Direct,Direct,0,0.0,0.0,G,G,1.0,No Deposit,14,No company,0.0,Transient,294.35,1.0,0.0
 City Hotel,0,78.0,2017,April,16,17,1.0,3.0,2.0,1.0,0.0,HB,ITA,Online TA,TA/TO,0,0.0,0.0,E,E,1.0,No Deposit,9,No company,0.0,Transient,198.0,0.0,2.0
-Resort Hotel,0,8.0,2015,July,28,7,0.0,3.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,1.0
+Resort Hotel,0,8.0,2015,July,28,7,0.0,0.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,1.0
 City Hotel,0,230.0,2017,August,35,31,0.0,3.0,2.0,0.0,0.0,BB,GBR,Offline TA/TO,TA/TO,0,0.0,0.0,E,E,0.0,No Deposit,28,No company,0.0,Transient,109.5,0.0,0.0
 Resort Hotel,1,127.0,2017,June,26,26,2.0,5.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient,125.71,0.0,1.0
 Resort Hotel,0,0.0,2016,January,3,14,0.0,1.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,1,0.0,3.0,A,D,0.0,No Deposit,No agent,No company,0.0,Transient,44.0,1.0,0.0
@@ -1143,7 +1143,7 @@ Resort Hotel,0,2.0,2017,January,4,25,0.0,2.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0,
 Resort Hotel,0,7.0,2016,March,12,19,2.0,2.0,2.0,0.0,0.0,BB,ESP,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,240,No company,0.0,Transient-Party,60.5,0.0,0.0
 City Hotel,1,111.0,2017,April,17,27,1.0,3.0,2.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,Non Refund,31,No company,0.0,Transient,120.0,0.0,0.0
 City Hotel,0,51.0,2016,November,45,1,0.0,3.0,2.0,1.0,0.0,BB,BEL,Online TA,TA/TO,0,0.0,0.0,A,D,0.0,No Deposit,9,No company,0.0,Transient,129.0,0.0,1.0
-City Hotel,0,0.0,2016,November,45,5,0.0,3.0,1.0,0.0,0.0,BB,PRT,Online TA,TA/TO,1,0.0,0.0,A,D,0.0,No Deposit,8,No company,0.0,Transient,0.0,0.0,1.0
+City Hotel,0,0.0,2016,November,45,5,0.0,0.0,1.0,0.0,0.0,BB,PRT,Online TA,TA/TO,1,0.0,0.0,A,D,0.0,No Deposit,8,No company,0.0,Transient,0.0,0.0,1.0
 City Hotel,0,8.0,2017,April,14,8,2.0,1.0,2.0,0.0,0.0,SC,ESP,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,115.0,0.0,0.0
 Resort Hotel,0,0.0,2016,November,46,7,1.0,0.0,2.0,0.0,0.0,BB,MAR,Direct,Direct,0,0.0,0.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient,76.0,1.0,0.0
 City Hotel,1,58.0,2015,December,53,27,2.0,4.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,1.0,0.0,B,B,0.0,No Deposit,9,No company,0.0,Transient-Party,77.35,0.0,1.0
@@ -1285,7 +1285,7 @@ City Hotel,0,12.0,2017,August,34,26,0.0,1.0,3.0,0.0,0.0,BB,USA,Online TA,TA/TO,0
 City Hotel,1,89.0,2017,August,32,7,1.0,2.0,2.0,0.0,0.0,BB,SWE,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,145.0,0.0,0.0
 Resort Hotel,1,236.0,2016,October,42,9,4.0,6.0,2.0,0.0,0.0,HB,PRT,Groups,Direct,0,0.0,0.0,A,A,0.0,No Deposit,273,No company,0.0,Transient-Party,63.45,0.0,0.0
 Resort Hotel,0,156.0,2016,June,25,18,4.0,10.0,2.0,0.0,0.0,BB,NOR,Offline TA/TO,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,253,No company,0.0,Transient,74.0,0.0,0.0
-Resort Hotel,0,182.0,2017,July,28,12,0.0,3.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,E,E,2.0,No Deposit,No agent,No company,0.0,Transient-Party,0.0,0.0,1.0
+Resort Hotel,0,182.0,2017,July,28,12,0.0,0.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,E,E,2.0,No Deposit,No agent,No company,0.0,Transient-Party,0.0,0.0,1.0
 City Hotel,0,0.0,2017,January,4,27,2.0,3.0,2.0,2.0,0.0,BB,BRA,Online TA,TA/TO,0,0.0,0.0,A,A,1.0,No Deposit,9,No company,0.0,Transient,88.4,0.0,2.0
 City Hotel,0,168.0,2016,November,46,7,1.0,3.0,2.0,0.0,0.0,BB,IRL,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,171.9,0.0,1.0
 City Hotel,1,55.0,2017,March,11,15,0.0,3.0,2.0,0.0,0.0,SC,GBR,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,79.2,0.0,1.0
@@ -1307,7 +1307,7 @@ Resort Hotel,0,129.0,2015,July,28,11,2.0,5.0,2.0,1.0,0.0,HB,PRT,Offline TA/TO,TA
 City Hotel,0,6.0,2015,December,49,1,0.0,1.0,1.0,0.0,0.0,BB,USA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,81.0,0.0,1.0
 City Hotel,1,14.0,2017,August,32,7,1.0,4.0,2.0,0.0,0.0,BB,CHE,Direct,Direct,0,0.0,0.0,A,A,1.0,No Deposit,14,No company,0.0,Transient,170.0,0.0,0.0
 City Hotel,1,196.0,2017,July,31,30,2.0,3.0,2.0,0.0,0.0,SC,ESP,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,112.5,0.0,0.0
-Resort Hotel,0,25.0,2016,March,14,30,0.0,3.0,1.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,A,I,0.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,0.0
+Resort Hotel,0,25.0,2016,March,14,30,0.0,0.0,1.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,A,I,0.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,0.0
 Resort Hotel,1,80.0,2015,August,34,22,3.0,6.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,240,No company,0.0,Transient,151.89,0.0,2.0
 City Hotel,1,195.0,2017,August,34,26,2.0,5.0,3.0,0.0,0.0,BB,BEL,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,126.0,0.0,0.0
 City Hotel,1,266.0,2016,September,37,9,0.0,2.0,2.0,0.0,0.0,BB,PRT,Groups,TA/TO,0,0.0,0.0,A,A,0.0,Non Refund,37,No company,32.0,Transient,105.0,0.0,0.0
@@ -1666,7 +1666,7 @@ City Hotel,0,7.0,2017,August,31,2,0.0,2.0,1.0,0.0,0.0,BB,PRT,Corporate,Corporate
 Resort Hotel,1,159.0,2015,August,32,2,2.0,4.0,2.0,1.0,0.0,HB,PRT,Offline TA/TO,TA/TO,0,1.0,0.0,D,D,0.0,No Deposit,15,No company,0.0,Transient,134.1,0.0,1.0
 City Hotel,0,5.0,2016,February,7,10,0.0,1.0,1.0,0.0,0.0,BB,PRT,Corporate,Corporate,1,0.0,10.0,A,A,0.0,No Deposit,No agent,40,0.0,Transient,66.0,0.0,1.0
 Resort Hotel,0,43.0,2017,August,32,7,1.0,3.0,2.0,0.0,0.0,HB,PRT,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,240,No company,0.0,Transient,296.0,0.0,2.0
-City Hotel,0,107.0,2016,June,23,3,3.0,7.0,2.0,0.0,0.0,SC,FRA,Groups,TA/TO,0,0.0,0.0,A,K,3.0,No Deposit,37,No company,0.0,Transient-Party,0.0,0.0,0.0
+City Hotel,0,107.0,2016,June,23,3,3.0,7.0,0.0,0.0,0.0,SC,FRA,Groups,TA/TO,0,0.0,0.0,A,K,3.0,No Deposit,37,No company,0.0,Transient-Party,0.0,0.0,0.0
 City Hotel,0,92.0,2017,June,23,4,2.0,2.0,3.0,0.0,0.0,BB,DEU,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,189.0,0.0,1.0
 City Hotel,0,20.0,2015,September,36,1,2.0,5.0,1.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,B,B,0.0,No Deposit,61,No company,0.0,Transient-Party,85.5,0.0,1.0
 Resort Hotel,0,17.0,2017,February,6,6,1.0,0.0,1.0,0.0,0.0,BB,BRA,Corporate,Corporate,0,0.0,0.0,A,D,0.0,No Deposit,No agent,490,0.0,Transient,36.0,0.0,0.0
@@ -1888,7 +1888,7 @@ City Hotel,0,0.0,2015,October,43,20,0.0,1.0,1.0,0.0,0.0,BB,IRQ,Online TA,TA/TO,0
 City Hotel,0,1.0,2015,September,39,22,0.0,3.0,2.0,0.0,0.0,BB,FRA,Online TA,TA/TO,0,0.0,0.0,A,C,0.0,No Deposit,7,No company,0.0,Transient,111.65,0.0,1.0
 Resort Hotel,0,47.0,2017,February,6,6,2.0,5.0,2.0,0.0,0.0,BB,GBR,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient,48.0,0.0,1.0
 Resort Hotel,0,229.0,2016,September,38,14,1.0,4.0,2.0,0.0,0.0,BB,GBR,Online TA,TA/TO,0,0.0,0.0,E,I,0.0,No Deposit,240,No company,0.0,Transient,114.0,0.0,1.0
-Resort Hotel,0,62.0,2016,December,53,29,0.0,3.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,D,I,0.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,0.0
+Resort Hotel,0,62.0,2016,December,53,29,0.0,0.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,D,I,0.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,0.0
 Resort Hotel,0,6.0,2015,July,29,17,1.0,2.0,2.0,0.0,0.0,BB,GBR,Offline TA/TO,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,142,No company,0.0,Contract,128.27,0.0,0.0
 City Hotel,1,24.0,2017,February,6,10,1.0,2.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,7,No company,0.0,Transient,94.4,0.0,0.0
 Resort Hotel,0,148.0,2015,September,37,8,4.0,10.0,2.0,0.0,0.0,HB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,5,No company,0.0,Transient,52.14,1.0,0.0
@@ -2023,7 +2023,7 @@ Resort Hotel,0,4.0,2016,September,37,10,2.0,2.0,2.0,0.0,0.0,BB,IRL,Direct,Direct
 City Hotel,0,100.0,2017,June,23,4,2.0,3.0,2.0,0.0,0.0,SC,LUX,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,85,No company,0.0,Transient,100.8,0.0,1.0
 City Hotel,1,58.0,2017,February,5,4,2.0,2.0,2.0,0.0,0.0,BB,GBR,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,90.1,0.0,0.0
 City Hotel,0,55.0,2017,July,30,24,1.0,3.0,2.0,0.0,0.0,BB,ESP,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,151.0,0.0,1.0
-Resort Hotel,0,0.0,2016,January,2,4,0.0,3.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,1,0.0,0.0,D,A,0.0,No Deposit,240,No company,0.0,Transient,0.0,0.0,1.0
+Resort Hotel,0,0.0,2016,January,2,4,0.0,0.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,1,0.0,0.0,D,A,0.0,No Deposit,240,No company,0.0,Transient,0.0,0.0,1.0
 City Hotel,1,99.0,2017,May,21,23,0.0,4.0,2.0,0.0,0.0,BB,ISR,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,137.25,0.0,0.0
 Resort Hotel,1,18.0,2017,February,6,9,2.0,7.0,2.0,0.0,0.0,HB,PRT,Online TA,TA/TO,0,0.0,0.0,C,C,0.0,No Deposit,242,No company,0.0,Transient,111.0,0.0,1.0
 City Hotel,0,170.0,2017,March,10,7,0.0,4.0,2.0,0.0,0.0,HB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,1.0,No Deposit,83,No company,0.0,Transient,115.2,0.0,0.0
@@ -2064,7 +2064,7 @@ Resort Hotel,0,17.0,2015,December,53,27,2.0,2.0,2.0,0.0,0.0,BB,ITA,Online TA,TA/
 City Hotel,1,33.0,2017,June,25,18,2.0,1.0,2.0,0.0,0.0,BB,HUN,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,173.33,0.0,2.0
 City Hotel,0,34.0,2015,October,41,7,0.0,3.0,1.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,8,No company,0.0,Transient,85.5,0.0,1.0
 City Hotel,1,307.0,2015,August,34,20,0.0,2.0,2.0,0.0,0.0,BB,PRT,Groups,TA/TO,0,1.0,0.0,A,A,0.0,Non Refund,1,No company,0.0,Contract,62.0,0.0,0.0
-Resort Hotel,0,0.0,2016,March,12,13,0.0,3.0,2.0,1.0,0.0,BB,ITA,Direct,Direct,1,0.0,0.0,G,G,1.0,No Deposit,No agent,No company,0.0,Transient,0.0,1.0,0.0
+Resort Hotel,0,0.0,2016,March,12,13,0.0,0.0,2.0,1.0,0.0,BB,ITA,Direct,Direct,1,0.0,0.0,G,G,1.0,No Deposit,No agent,No company,0.0,Transient,0.0,1.0,0.0
 Resort Hotel,1,161.0,2017,August,34,20,2.0,3.0,2.0,0.0,0.0,HB,ITA,Online TA,TA/TO,0,0.0,0.0,E,E,0.0,No Deposit,240,No company,0.0,Transient,268.0,0.0,0.0
 Resort Hotel,0,29.0,2016,February,9,27,2.0,5.0,2.0,0.0,0.0,BB,GBR,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,115,No company,0.0,Transient,26.1,0.0,0.0
 City Hotel,0,0.0,2016,January,5,29,0.0,2.0,2.0,0.0,0.0,SC,FRA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,79.0,0.0,1.0
@@ -2097,7 +2097,7 @@ Resort Hotel,0,379.0,2016,September,36,1,3.0,8.0,2.0,0.0,0.0,BB,GBR,Offline TA/T
 Resort Hotel,0,336.0,2016,September,38,15,0.0,3.0,2.0,0.0,0.0,BB,GBR,Groups,Direct,0,0.0,0.0,A,E,0.0,No Deposit,No agent,223,0.0,Transient-Party,70.0,0.0,0.0
 Resort Hotel,1,59.0,2017,July,30,27,2.0,5.0,2.0,0.0,0.0,BB,IRL,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient,212.14,0.0,2.0
 Resort Hotel,1,203.0,2016,June,26,21,0.0,5.0,1.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient,67.5,0.0,0.0
-City Hotel,0,1.0,2017,August,35,27,0.0,3.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,0.0
+City Hotel,0,1.0,2017,August,35,27,0.0,0.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,0.0
 City Hotel,1,5.0,2015,August,34,22,1.0,1.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,A,A,0.0,No Deposit,14,No company,0.0,Contract,75.0,0.0,0.0
 City Hotel,1,51.0,2016,March,11,11,2.0,2.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,7,No company,0.0,Transient,54.09,0.0,0.0
 City Hotel,0,90.0,2017,March,10,7,0.0,3.0,2.0,0.0,1.0,BB,BRA,Online TA,TA/TO,0,0.0,0.0,D,D,3.0,No Deposit,9,No company,0.0,Transient,106.2,0.0,3.0
@@ -2569,7 +2569,7 @@ City Hotel,1,56.0,2016,December,52,19,1.0,0.0,2.0,2.0,0.0,BB,AUT,Online TA,TA/TO
 City Hotel,0,41.0,2017,June,23,7,0.0,3.0,2.0,0.0,0.0,BB,DEU,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,27,No company,0.0,Transient,128.7,0.0,1.0
 City Hotel,1,31.0,2016,May,22,22,2.0,0.0,2.0,0.0,0.0,SC,GBR,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,98.1,0.0,0.0
 Resort Hotel,0,41.0,2015,July,30,19,2.0,5.0,2.0,2.0,0.0,HB,ESP,Online TA,TA/TO,0,0.0,0.0,C,C,0.0,No Deposit,241,No company,0.0,Transient,131.37,0.0,1.0
-Resort Hotel,0,0.0,2016,May,19,2,0.0,3.0,2.0,0.0,0.0,BB,ESP,Online TA,TA/TO,1,0.0,0.0,D,I,0.0,No Deposit,240,No company,0.0,Transient,0.0,0.0,1.0
+Resort Hotel,0,0.0,2016,May,19,2,0.0,0.0,2.0,0.0,0.0,BB,ESP,Online TA,TA/TO,1,0.0,0.0,D,I,0.0,No Deposit,240,No company,0.0,Transient,0.0,0.0,1.0
 City Hotel,0,222.0,2017,July,28,13,2.0,4.0,2.0,0.0,0.0,BB,USA,Online TA,TA/TO,0,0.0,0.0,A,D,0.0,No Deposit,8,No company,0.0,Transient,107.1,0.0,0.0
 Resort Hotel,0,12.0,2015,December,52,24,0.0,2.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,D,D,0.0,No Deposit,No agent,No company,0.0,Transient,75.0,0.0,0.0
 Resort Hotel,0,124.0,2016,June,23,1,2.0,9.0,2.0,0.0,0.0,BB,GBR,Offline TA/TO,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,40,No company,0.0,Contract,64.9,0.0,0.0
@@ -2593,7 +2593,7 @@ Resort Hotel,1,53.0,2016,August,33,13,1.0,1.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0
 City Hotel,0,165.0,2017,July,29,20,0.0,3.0,2.0,0.0,0.0,SC,FRA,Online TA,TA/TO,0,0.0,0.0,A,A,2.0,No Deposit,9,No company,0.0,Transient,96.9,0.0,1.0
 City Hotel,1,24.0,2017,April,17,23,2.0,0.0,2.0,0.0,0.0,SC,LBN,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,115.0,0.0,1.0
 City Hotel,0,4.0,2017,July,28,11,0.0,2.0,1.0,0.0,0.0,BB,POL,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,140.0,0.0,2.0
-Resort Hotel,0,3.0,2016,February,9,25,0.0,3.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,I,0.0,No Deposit,240,No company,0.0,Transient,0.0,0.0,2.0
+Resort Hotel,0,3.0,2016,February,9,25,0.0,0.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,I,0.0,No Deposit,240,No company,0.0,Transient,0.0,0.0,2.0
 City Hotel,0,10.0,2015,August,35,24,1.0,2.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Contract,90.0,0.0,2.0
 City Hotel,0,12.0,2016,March,12,19,2.0,2.0,2.0,0.0,0.0,SC,ESP,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,1.0,No Deposit,138,No company,0.0,Transient,71.8,1.0,0.0
 Resort Hotel,0,18.0,2016,October,42,11,0.0,3.0,1.0,0.0,0.0,BB,GBR,Direct,Corporate,0,0.0,0.0,A,C,0.0,No Deposit,No agent,No company,0.0,Transient,63.6,1.0,0.0
@@ -2636,7 +2636,7 @@ City Hotel,1,41.0,2017,March,12,24,1.0,2.0,2.0,0.0,0.0,BB,ITA,Online TA,TA/TO,0,
 Resort Hotel,0,5.0,2015,October,42,11,2.0,5.0,2.0,0.0,0.0,HB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,242,No company,0.0,Transient,92.71,0.0,0.0
 City Hotel,0,40.0,2015,October,41,5,1.0,1.0,1.0,0.0,0.0,BB,ITA,Offline TA/TO,TA/TO,0,0.0,0.0,A,D,1.0,No Deposit,3,No company,40.0,Transient-Party,65.0,0.0,0.0
 Resort Hotel,1,30.0,2016,May,20,12,0.0,2.0,1.0,0.0,0.0,BB,ARG,Online TA,TA/TO,0,0.0,0.0,E,E,0.0,No Deposit,240,No company,0.0,Transient,105.0,0.0,0.0
-City Hotel,0,42.0,2016,August,35,27,8.0,20.0,2.0,0.0,0.0,BB,USA,Online TA,TA/TO,0,0.0,0.0,D,K,2.0,No Deposit,7,No company,0.0,Transient,0.0,0.0,1.0
+City Hotel,0,42.0,2016,August,35,27,8.0,20.0,0.0,0.0,0.0,BB,USA,Online TA,TA/TO,0,0.0,0.0,D,K,2.0,No Deposit,7,No company,0.0,Transient,0.0,0.0,1.0
 Resort Hotel,1,139.0,2016,May,23,29,2.0,5.0,2.0,0.0,0.0,HB,PRT,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,242,No company,0.0,Transient,105.81,0.0,0.0
 City Hotel,0,71.0,2015,October,41,8,1.0,3.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,D,0.0,No Deposit,9,No company,0.0,Contract,90.56,0.0,1.0
 City Hotel,0,11.0,2017,May,18,5,0.0,1.0,1.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,D,F,1.0,No Deposit,14,No company,0.0,Transient,175.0,0.0,0.0
@@ -2849,7 +2849,7 @@ City Hotel,0,38.0,2017,April,15,9,1.0,0.0,3.0,0.0,0.0,BB,DEU,Online TA,TA/TO,0,0
 Resort Hotel,1,98.0,2016,July,30,23,2.0,5.0,2.0,0.0,0.0,HB,GBR,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,240,No company,0.0,Transient,224.43,0.0,0.0
 Resort Hotel,1,102.0,2015,July,28,8,1.0,4.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,66.42,0.0,1.0
 City Hotel,0,103.0,2016,December,53,31,2.0,1.0,2.0,0.0,0.0,BB,ESP,Offline TA/TO,TA/TO,0,0.0,0.0,A,D,0.0,No Deposit,28,No company,0.0,Transient,150.67,0.0,0.0
-City Hotel,0,17.0,2017,June,26,25,0.0,3.0,2.0,2.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,F,F,0.0,No Deposit,9,No company,0.0,Transient,0.0,0.0,0.0
+City Hotel,0,17.0,2017,June,26,25,0.0,0.0,2.0,2.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,F,F,0.0,No Deposit,9,No company,0.0,Transient,0.0,0.0,0.0
 Resort Hotel,0,2.0,2015,December,51,17,0.0,1.0,1.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,1,0.0,1.0,A,A,0.0,No Deposit,314,No company,0.0,Transient,26.0,0.0,0.0
 Resort Hotel,1,178.0,2017,June,26,26,1.0,4.0,2.0,0.0,0.0,HB,GBR,Online TA,TA/TO,0,0.0,0.0,F,F,0.0,No Deposit,241,No company,0.0,Transient,131.67,0.0,0.0
 Resort Hotel,0,19.0,2017,June,26,30,0.0,2.0,2.0,2.0,0.0,BB,GBR,Online TA,TA/TO,0,0.0,0.0,C,C,0.0,No Deposit,240,No company,0.0,Transient,214.0,1.0,1.0
@@ -2879,7 +2879,7 @@ City Hotel,0,6.0,2017,April,17,27,0.0,3.0,2.0,1.0,0.0,BB,NLD,Online TA,TA/TO,0,0
 Resort Hotel,0,0.0,2015,October,41,5,1.0,0.0,2.0,0.0,0.0,BB,POL,Online TA,TA/TO,0,0.0,0.0,A,G,0.0,No Deposit,No agent,No company,0.0,Transient,67.0,0.0,0.0
 City Hotel,1,95.0,2017,May,21,27,0.0,1.0,2.0,0.0,0.0,BB,CN,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,153.0,0.0,0.0
 Resort Hotel,0,251.0,2017,May,19,8,4.0,10.0,2.0,0.0,0.0,BB,GBR,Offline TA/TO,TA/TO,1,0.0,2.0,D,D,0.0,No Deposit,243,No company,0.0,Contract,52.85,0.0,2.0
-City Hotel,0,33.0,2015,October,44,31,0.0,3.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,8,No company,0.0,Transient,0.0,0.0,1.0
+City Hotel,0,33.0,2015,October,44,31,0.0,0.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,8,No company,0.0,Transient,0.0,0.0,1.0
 City Hotel,0,0.0,2016,March,10,1,0.0,1.0,2.0,0.0,0.0,SC,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,89.0,0.0,0.0
 City Hotel,0,11.0,2016,August,34,19,0.0,1.0,2.0,0.0,0.0,BB,BEL,Online TA,TA/TO,0,0.0,0.0,B,B,1.0,No Deposit,9,No company,0.0,Transient,127.6,0.0,1.0
 Resort Hotel,0,0.0,2015,October,43,20,0.0,1.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,E,E,0.0,No Deposit,No agent,No company,0.0,Transient,66.0,0.0,0.0
@@ -3113,10 +3113,10 @@ City Hotel,0,0.0,2016,March,12,19,0.0,1.0,2.0,1.0,0.0,BB,ESP,Direct,Direct,0,0.0
 Resort Hotel,0,111.0,2016,October,43,21,1.0,2.0,2.0,0.0,0.0,BB,IRL,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient,83.0,0.0,1.0
 City Hotel,0,38.0,2016,March,10,4,0.0,2.0,2.0,0.0,0.0,BB,BEL,Offline TA/TO,TA/TO,0,0.0,0.0,B,B,1.0,No Deposit,187,No company,0.0,Transient-Party,73.1,0.0,0.0
 City Hotel,0,34.0,2016,February,8,17,1.0,4.0,2.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,28,No company,0.0,Transient-Party,66.0,0.0,1.0
-Resort Hotel,0,0.0,2016,May,23,30,0.0,3.0,1.0,0.0,0.0,BB,GBR,Groups,Direct,0,0.0,0.0,A,I,0.0,No Deposit,No agent,223,0.0,Transient-Party,0.0,0.0,0.0
+Resort Hotel,0,0.0,2016,May,23,30,0.0,0.0,1.0,0.0,0.0,BB,GBR,Groups,Direct,0,0.0,0.0,A,I,0.0,No Deposit,No agent,223,0.0,Transient-Party,0.0,0.0,0.0
 Resort Hotel,0,39.0,2016,April,16,14,0.0,3.0,1.0,0.0,0.0,BB,FIN,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,36,No company,0.0,Transient,57.6,0.0,0.0
 City Hotel,0,0.0,2015,August,33,11,0.0,1.0,2.0,0.0,0.0,BB,FRA,Direct,Direct,0,0.0,0.0,A,E,0.0,No Deposit,No agent,No company,0.0,Transient,90.0,0.0,1.0
-Resort Hotel,0,0.0,2016,December,53,26,0.0,3.0,2.0,0.0,0.0,BB,PRT,Corporate,Corporate,1,0.0,0.0,D,I,0.0,No Deposit,No agent,270,0.0,Transient,0.0,0.0,1.0
+Resort Hotel,0,0.0,2016,December,53,26,0.0,0.0,2.0,0.0,0.0,BB,PRT,Corporate,Corporate,1,0.0,0.0,D,I,0.0,No Deposit,No agent,270,0.0,Transient,0.0,0.0,1.0
 City Hotel,0,9.0,2017,August,33,13,2.0,1.0,2.0,0.0,0.0,BB,CN,Offline TA/TO,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,3,No company,0.0,Transient,99.0,0.0,2.0
 City Hotel,1,20.0,2016,September,39,18,2.0,2.0,1.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,118,No company,0.0,Transient,90.0,0.0,0.0
 City Hotel,1,157.0,2016,July,28,6,0.0,4.0,2.0,0.0,0.0,BB,GBR,Online TA,TA/TO,0,0.0,0.0,D,D,2.0,No Deposit,9,No company,0.0,Transient,120.7,0.0,2.0
@@ -3332,10 +3332,10 @@ Resort Hotel,0,2.0,2017,March,10,9,0.0,2.0,2.0,0.0,0.0,BB,CHN,Online TA,TA/TO,0,
 City Hotel,0,0.0,2017,January,2,14,2.0,3.0,2.0,0.0,0.0,BB,HRV,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,88.74,0.0,0.0
 City Hotel,0,9.0,2017,May,20,17,0.0,1.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,1.0,No Deposit,9,No company,0.0,Transient,117.9,0.0,1.0
 Resort Hotel,0,0.0,2017,July,30,29,0.0,1.0,2.0,0.0,0.0,BB,GBR,Online TA,TA/TO,1,0.0,0.0,E,E,0.0,Non Refund,No agent,No company,0.0,Transient-Party,245.0,0.0,1.0
-Resort Hotel,0,2.0,2017,February,6,11,0.0,3.0,1.0,0.0,0.0,BB,POL,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient,0.0,0.0,0.0
+Resort Hotel,0,2.0,2017,February,6,11,0.0,0.0,1.0,0.0,0.0,BB,POL,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient,0.0,0.0,0.0
 City Hotel,0,5.0,2016,January,3,13,0.0,3.0,2.0,0.0,0.0,BB,FRA,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,28,No company,0.0,Transient,66.0,0.0,0.0
 Resort Hotel,0,45.0,2015,October,44,30,1.0,2.0,2.0,0.0,0.0,BB,CN,Offline TA/TO,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,96,No company,0.0,Transient,54.0,0.0,1.0
-Resort Hotel,0,49.0,2015,December,52,23,0.0,3.0,2.0,0.0,0.0,HB,PRT,Online TA,TA/TO,0,0.0,0.0,F,F,1.0,No Deposit,242,No company,0.0,Transient,0.0,0.0,0.0
+Resort Hotel,0,49.0,2015,December,52,23,0.0,0.0,2.0,0.0,0.0,HB,PRT,Online TA,TA/TO,0,0.0,0.0,F,F,1.0,No Deposit,242,No company,0.0,Transient,0.0,0.0,0.0
 Resort Hotel,0,27.0,2017,March,11,16,0.0,1.0,2.0,0.0,0.0,BB,FRA,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,No agent,No company,0.0,Transient,68.0,0.0,1.0
 City Hotel,0,11.0,2017,March,10,6,1.0,4.0,2.0,0.0,0.0,BB,AGO,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,No agent,No company,0.0,Transient,102.0,0.0,0.0
 City Hotel,0,13.0,2016,April,16,10,2.0,0.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,118.0,0.0,0.0
@@ -3382,7 +3382,7 @@ City Hotel,1,99.0,2017,May,21,22,1.0,1.0,2.0,0.0,0.0,BB,GBR,Online TA,TA/TO,0,0.
 Resort Hotel,1,16.0,2016,July,32,31,2.0,5.0,2.0,0.0,1.0,BB,DEU,Direct,Direct,0,0.0,0.0,C,C,1.0,No Deposit,250,No company,0.0,Transient,253.57,0.0,2.0
 City Hotel,0,29.0,2017,April,17,29,1.0,1.0,2.0,0.0,0.0,SC,ESP,Online TA,TA/TO,0,0.0,0.0,A,C,0.0,No Deposit,9,No company,0.0,Transient,115.0,0.0,0.0
 City Hotel,0,28.0,2015,October,42,15,0.0,3.0,1.0,0.0,0.0,BB,DEU,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,7,No company,0.0,Transient,82.65,0.0,0.0
-City Hotel,0,0.0,2017,March,10,7,4.0,10.0,2.0,0.0,0.0,SC,PRT,Direct,Direct,0,0.0,0.0,A,K,8.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,1.0
+City Hotel,0,0.0,2017,March,10,7,4.0,10.0,0.0,0.0,0.0,SC,PRT,Direct,Direct,0,0.0,0.0,A,K,8.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,1.0
 Resort Hotel,1,177.0,2017,August,33,18,2.0,7.0,2.0,0.0,0.0,BB,RUS,Online TA,TA/TO,0,0.0,0.0,D,D,2.0,No Deposit,240,No company,0.0,Transient,200.0,0.0,0.0
 City Hotel,0,1.0,2016,December,50,5,1.0,0.0,2.0,0.0,0.0,SC,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,88.0,0.0,1.0
 City Hotel,0,1.0,2016,August,33,7,1.0,0.0,2.0,0.0,0.0,SC,NLD,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,98.0,0.0,1.0
@@ -3603,7 +3603,7 @@ City Hotel,0,105.0,2017,June,26,27,0.0,1.0,2.0,0.0,0.0,HB,GBR,Direct,Direct,0,0.
 Resort Hotel,0,92.0,2016,August,35,22,1.0,3.0,2.0,0.0,0.0,BB,ESP,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient,181.0,0.0,3.0
 City Hotel,0,4.0,2017,June,25,24,0.0,1.0,2.0,0.0,0.0,BB,PRT,Complementary,Direct,0,0.0,0.0,A,D,0.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,1.0
 Resort Hotel,0,13.0,2016,August,34,17,2.0,4.0,2.0,0.0,1.0,HB,ESP,Direct,Direct,0,0.0,0.0,A,A,1.0,No Deposit,250,No company,0.0,Transient,241.0,1.0,1.0
-Resort Hotel,0,0.0,2016,January,2,5,0.0,3.0,2.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,1,0.0,0.0,D,A,0.0,No Deposit,314,No company,0.0,Transient,0.0,0.0,0.0
+Resort Hotel,0,0.0,2016,January,2,5,0.0,0.0,2.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,1,0.0,0.0,D,A,0.0,No Deposit,314,No company,0.0,Transient,0.0,0.0,0.0
 City Hotel,0,0.0,2017,May,22,30,0.0,2.0,1.0,0.0,0.0,BB,PRT,Direct,Direct,1,0.0,4.0,A,A,0.0,No Deposit,No agent,408,0.0,Transient,95.0,0.0,0.0
 Resort Hotel,1,32.0,2015,August,35,29,2.0,3.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,240,No company,0.0,Transient,135.2,0.0,2.0
 City Hotel,1,78.0,2017,April,14,7,0.0,1.0,3.0,0.0,0.0,BB,FRA,Online TA,TA/TO,0,0.0,0.0,D,D,1.0,No Deposit,9,No company,0.0,Transient,162.0,0.0,1.0
@@ -3722,10 +3722,10 @@ Resort Hotel,0,6.0,2016,July,28,5,0.0,4.0,2.0,0.0,0.0,BB,CN,Offline TA/TO,TA/TO,
 Resort Hotel,0,181.0,2016,June,25,17,3.0,7.0,2.0,0.0,0.0,BB,BEL,Offline TA/TO,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,128,No company,0.0,Transient,66.6,0.0,0.0
 City Hotel,0,125.0,2015,October,42,15,2.0,3.0,2.0,0.0,0.0,BB,DEU,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,89.25,0.0,1.0
 City Hotel,0,61.0,2017,February,9,26,2.0,3.0,2.0,0.0,0.0,BB,CHE,Direct,Direct,0,0.0,0.0,D,D,0.0,No Deposit,14,No company,0.0,Transient,94.5,0.0,0.0
-City Hotel,0,19.0,2016,November,48,26,4.0,7.0,2.0,0.0,0.0,SC,USA,Online TA,TA/TO,0,0.0,1.0,A,K,4.0,No Deposit,11,No company,0.0,Group,6.4,0.0,0.0
+City Hotel,0,19.0,2016,November,48,26,4.0,7.0,0.0,0.0,0.0,SC,USA,Online TA,TA/TO,0,0.0,1.0,A,K,4.0,No Deposit,11,No company,0.0,Group,6.4,0.0,0.0
 Resort Hotel,1,16.0,2017,February,7,17,1.0,2.0,2.0,0.0,0.0,BB,PRT,Corporate,Corporate,0,0.0,0.0,A,A,0.0,No Deposit,No agent,498,0.0,Transient-Party,40.0,0.0,0.0
 City Hotel,0,81.0,2015,December,53,30,0.0,4.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Contract,110.8,0.0,3.0
-Resort Hotel,0,46.0,2016,March,11,11,0.0,3.0,1.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,375,No company,0.0,Transient-Party,0.0,0.0,0.0
+Resort Hotel,0,46.0,2016,March,11,11,0.0,0.0,1.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,375,No company,0.0,Transient-Party,0.0,0.0,0.0
 City Hotel,1,92.0,2016,June,23,1,0.0,3.0,2.0,0.0,0.0,BB,ITA,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,140.4,0.0,0.0
 City Hotel,0,1.0,2016,June,27,29,0.0,3.0,2.0,2.0,0.0,BB,ITA,Online TA,TA/TO,0,0.0,0.0,G,G,0.0,No Deposit,7,No company,0.0,Transient,209.1,0.0,2.0
 City Hotel,0,27.0,2016,September,39,20,0.0,1.0,2.0,0.0,0.0,BB,BRA,Direct,Direct,0,0.0,0.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient-Party,95.0,0.0,0.0
@@ -4033,7 +4033,7 @@ City Hotel,0,9.0,2016,May,22,22,1.0,0.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0
 Resort Hotel,0,244.0,2015,September,36,2,2.0,5.0,1.0,0.0,0.0,BB,IRL,Groups,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,96,No company,0.0,Transient,0.0,0.0,0.0
 City Hotel,0,31.0,2017,March,10,9,0.0,3.0,2.0,0.0,0.0,BB,DNK,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,124.67,0.0,0.0
 Resort Hotel,1,67.0,2016,October,44,29,1.0,1.0,2.0,0.0,0.0,BB,ESP,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,240,No company,0.0,Transient,76.5,0.0,3.0
-Resort Hotel,0,65.0,2015,August,32,5,0.0,3.0,2.0,0.0,0.0,HB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,D,I,0.0,No Deposit,261,No company,0.0,Transient,0.0,0.0,0.0
+Resort Hotel,0,65.0,2015,August,32,5,0.0,0.0,2.0,0.0,0.0,HB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,D,I,0.0,No Deposit,261,No company,0.0,Transient,0.0,0.0,0.0
 City Hotel,0,2.0,2016,July,28,3,2.0,0.0,1.0,0.0,0.0,BB,PRT,Corporate,Corporate,1,0.0,5.0,A,A,0.0,No Deposit,No agent,40,0.0,Transient,67.0,1.0,0.0
 City Hotel,1,437.0,2017,June,23,6,0.0,1.0,2.0,0.0,0.0,BB,PRT,Groups,TA/TO,0,0.0,0.0,A,A,0.0,Non Refund,229,No company,0.0,Transient,90.0,0.0,0.0
 City Hotel,1,182.0,2017,May,18,5,2.0,2.0,2.0,0.0,0.0,BB,DEU,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,130.5,0.0,2.0
@@ -4084,7 +4084,7 @@ Resort Hotel,0,4.0,2017,May,22,29,1.0,0.0,1.0,0.0,0.0,BB,PRT,Corporate,Corporate
 City Hotel,1,116.0,2016,February,10,28,2.0,1.0,1.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,134,No company,0.0,Transient-Party,1.0,0.0,0.0
 Resort Hotel,1,80.0,2015,August,33,15,2.0,3.0,3.0,0.0,0.0,HB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,6,No company,0.0,Transient,183.45,0.0,1.0
 Resort Hotel,1,5.0,2017,April,15,11,0.0,1.0,2.0,0.0,0.0,BB,PRT,Corporate,Direct,0,0.0,0.0,A,F,0.0,Non Refund,No agent,No company,0.0,Transient,100.0,0.0,0.0
-Resort Hotel,0,0.0,2017,July,29,18,0.0,3.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,1,0.0,0.0,A,G,0.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,0.0
+Resort Hotel,0,0.0,2017,July,29,18,0.0,0.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,1,0.0,0.0,A,G,0.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,0.0
 Resort Hotel,0,22.0,2015,July,28,10,0.0,2.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient,88.2,0.0,0.0
 City Hotel,1,372.0,2016,July,29,14,0.0,1.0,1.0,0.0,0.0,BB,PRT,Groups,TA/TO,0,0.0,0.0,A,A,0.0,Non Refund,1,No company,0.0,Transient,59.0,0.0,0.0
 Resort Hotel,1,222.0,2017,May,22,28,2.0,3.0,2.0,2.0,0.0,BB,GBR,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient,77.22,0.0,0.0
@@ -4157,7 +4157,7 @@ City Hotel,0,247.0,2016,June,24,6,1.0,1.0,2.0,0.0,0.0,HB,DEU,Offline TA/TO,TA/TO
 Resort Hotel,1,14.0,2016,June,24,8,2.0,4.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient,137.67,0.0,0.0
 City Hotel,0,167.0,2017,July,29,20,1.0,3.0,2.0,0.0,0.0,SC,POL,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,100.8,0.0,4.0
 City Hotel,0,16.0,2016,March,11,11,0.0,1.0,1.0,0.0,0.0,BB,PRT,Corporate,TA/TO,0,0.0,0.0,A,D,1.0,No Deposit,No agent,215,0.0,Transient-Party,75.0,0.0,0.0
-Resort Hotel,0,105.0,2016,May,19,5,0.0,3.0,2.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,D,I,0.0,No Deposit,147,No company,0.0,Transient,0.0,0.0,1.0
+Resort Hotel,0,105.0,2016,May,19,5,0.0,0.0,2.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,D,I,0.0,No Deposit,147,No company,0.0,Transient,0.0,0.0,1.0
 Resort Hotel,0,2.0,2016,November,48,24,0.0,1.0,1.0,0.0,0.0,BB,PRT,Corporate,Corporate,1,0.0,3.0,A,D,0.0,No Deposit,No agent,154,0.0,Transient,27.0,0.0,0.0
 Resort Hotel,1,1.0,2017,February,8,21,1.0,5.0,3.0,0.0,0.0,BB,PRT,Groups,Direct,0,0.0,0.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient-Party,12.0,0.0,0.0
 City Hotel,1,280.0,2017,April,15,12,2.0,6.0,2.0,1.0,0.0,BB,LUX,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,126.0,0.0,1.0
@@ -4268,7 +4268,7 @@ City Hotel,0,29.0,2016,March,11,12,2.0,2.0,2.0,0.0,0.0,BB,FRA,Offline TA/TO,TA/T
 City Hotel,0,12.0,2017,April,16,17,1.0,3.0,1.0,0.0,0.0,BB,ESP,Direct,Direct,0,0.0,0.0,A,A,1.0,No Deposit,14,No company,0.0,Transient,120.0,0.0,1.0
 City Hotel,0,263.0,2017,August,33,17,0.0,3.0,2.0,0.0,0.0,BB,DNK,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,8,No company,0.0,Transient,107.1,0.0,0.0
 City Hotel,1,126.0,2016,August,32,1,2.0,5.0,3.0,0.0,0.0,BB,FRA,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,140.27,0.0,0.0
-Resort Hotel,0,0.0,2017,February,7,13,0.0,3.0,2.0,0.0,0.0,SC,PRT,Direct,Direct,1,0.0,0.0,A,I,1.0,No Deposit,250,No company,0.0,Transient,0.0,1.0,0.0
+Resort Hotel,0,0.0,2017,February,7,13,0.0,0.0,2.0,0.0,0.0,SC,PRT,Direct,Direct,1,0.0,0.0,A,I,1.0,No Deposit,250,No company,0.0,Transient,0.0,1.0,0.0
 City Hotel,0,45.0,2016,December,51,16,1.0,2.0,2.0,0.0,0.0,SC,ITA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,79.2,0.0,1.0
 Resort Hotel,0,84.0,2016,October,45,30,2.0,2.0,2.0,0.0,0.0,BB,GBR,Direct,Direct,0,0.0,0.0,F,F,0.0,No Deposit,250,No company,0.0,Transient,64.8,0.0,0.0
 City Hotel,0,117.0,2015,August,31,1,2.0,1.0,1.0,0.0,0.0,HB,ITA,Offline TA/TO,TA/TO,0,0.0,0.0,A,D,1.0,No Deposit,17,No company,0.0,Transient-Party,72.5,0.0,0.0
@@ -4378,7 +4378,7 @@ Resort Hotel,1,33.0,2016,February,8,18,0.0,1.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/T
 City Hotel,1,111.0,2017,February,5,1,4.0,10.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,D,D,0.0,No Deposit,No agent,No company,0.0,Transient-Party,98.1,0.0,2.0
 City Hotel,0,92.0,2016,February,7,9,0.0,1.0,3.0,0.0,0.0,BB,BRA,Direct,Direct,0,0.0,0.0,D,D,0.0,No Deposit,14,No company,0.0,Transient,133.0,0.0,1.0
 Resort Hotel,0,255.0,2017,June,24,15,4.0,10.0,2.0,0.0,0.0,BB,GBR,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,177,No company,0.0,Transient,59.4,0.0,0.0
-City Hotel,0,0.0,2015,November,48,28,0.0,3.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,1,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Contract,0.0,0.0,1.0
+City Hotel,0,0.0,2015,November,48,28,0.0,0.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,1,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Contract,0.0,0.0,1.0
 Resort Hotel,0,51.0,2015,December,52,24,1.0,3.0,2.0,0.0,0.0,BB,LTU,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient,89.25,0.0,0.0
 City Hotel,0,71.0,2016,February,9,23,0.0,4.0,2.0,0.0,0.0,BB,ITA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,75.95,0.0,0.0
 City Hotel,0,78.0,2016,May,19,7,0.0,1.0,2.0,0.0,0.0,SC,ESP,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,116.1,0.0,1.0
@@ -4485,7 +4485,7 @@ City Hotel,1,79.0,2016,April,15,7,1.0,3.0,1.0,0.0,0.0,BB,PAK,Online TA,TA/TO,0,0
 City Hotel,0,110.0,2016,October,42,9,1.0,0.0,1.0,0.0,0.0,BB,NLD,Offline TA/TO,TA/TO,0,0.0,0.0,A,K,1.0,No Deposit,234,No company,0.0,Transient-Party,120.0,0.0,0.0
 City Hotel,0,5.0,2017,January,2,10,0.0,3.0,1.0,0.0,0.0,BB,PRT,Corporate,Corporate,1,6.0,59.0,A,A,0.0,No Deposit,No agent,40,0.0,Transient,65.0,0.0,2.0
 City Hotel,1,203.0,2016,August,33,9,0.0,3.0,2.0,0.0,0.0,BB,RUS,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,96.3,0.0,0.0
-City Hotel,0,2.0,2016,November,47,16,2.0,8.0,2.0,0.0,0.0,SC,ITA,Offline TA/TO,TA/TO,0,0.0,0.0,A,K,6.0,No Deposit,371,No company,0.0,Transient-Party,0.0,0.0,0.0
+City Hotel,0,2.0,2016,November,47,16,2.0,8.0,0.0,0.0,0.0,SC,ITA,Offline TA/TO,TA/TO,0,0.0,0.0,A,K,6.0,No Deposit,371,No company,0.0,Transient-Party,0.0,0.0,0.0
 Resort Hotel,0,10.0,2016,February,7,12,1.0,2.0,2.0,0.0,1.0,HB,ESP,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,1.0,No Deposit,177,No company,0.0,Transient,73.4,0.0,2.0
 City Hotel,0,0.0,2015,December,51,19,2.0,2.0,2.0,0.0,0.0,BB,BRA,Direct,Direct,0,0.0,0.0,B,B,1.0,No Deposit,No agent,No company,0.0,Transient-Party,87.0,0.0,1.0
 Resort Hotel,0,0.0,2016,April,16,15,0.0,1.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient,67.5,0.0,0.0
@@ -4600,7 +4600,7 @@ City Hotel,0,98.0,2017,July,28,9,2.0,1.0,2.0,0.0,0.0,SC,CHE,Online TA,TA/TO,0,0.
 City Hotel,0,14.0,2016,August,36,31,0.0,1.0,2.0,0.0,0.0,BB,FRA,Online TA,TA/TO,0,0.0,0.0,A,A,1.0,No Deposit,9,No company,0.0,Transient,124.0,0.0,1.0
 City Hotel,0,4.0,2016,March,10,2,0.0,1.0,2.0,0.0,0.0,SC,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,91.0,0.0,1.0
 City Hotel,0,86.0,2017,April,15,9,2.0,1.0,3.0,0.0,0.0,BB,AUT,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,163.8,0.0,0.0
-Resort Hotel,0,4.0,2016,December,50,6,0.0,3.0,1.0,0.0,0.0,BB,PRT,Corporate,Corporate,1,0.0,4.0,A,D,0.0,No Deposit,No agent,154,0.0,Transient,0.0,0.0,0.0
+Resort Hotel,0,4.0,2016,December,50,6,0.0,0.0,1.0,0.0,0.0,BB,PRT,Corporate,Corporate,1,0.0,4.0,A,D,0.0,No Deposit,No agent,154,0.0,Transient,0.0,0.0,0.0
 City Hotel,0,77.0,2016,March,14,30,2.0,4.0,2.0,2.0,0.0,HB,LUX,Direct,Direct,0,0.0,0.0,F,F,1.0,No Deposit,14,No company,0.0,Transient,203.4,0.0,0.0
 Resort Hotel,0,1.0,2016,October,42,10,1.0,3.0,2.0,2.0,0.0,BB,CHE,Online TA,TA/TO,0,0.0,0.0,G,G,0.0,No Deposit,240,No company,0.0,Transient,135.0,1.0,0.0
 City Hotel,1,38.0,2017,May,19,12,2.0,7.0,3.0,1.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,G,G,0.0,No Deposit,7,No company,0.0,Transient,244.86,0.0,1.0
@@ -4731,7 +4731,7 @@ City Hotel,1,67.0,2016,March,13,26,2.0,1.0,2.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/T
 City Hotel,1,141.0,2017,July,28,15,2.0,4.0,2.0,0.0,0.0,HB,ITA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,141.3,0.0,1.0
 City Hotel,1,17.0,2017,April,15,14,0.0,2.0,2.0,0.0,0.0,SC,ESP,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,150.0,0.0,0.0
 City Hotel,1,74.0,2017,May,22,28,2.0,1.0,3.0,0.0,0.0,BB,BRA,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,207.0,0.0,0.0
-Resort Hotel,0,115.0,2016,May,20,13,0.0,3.0,2.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,D,D,1.0,No Deposit,243,No company,0.0,Contract,0.0,0.0,0.0
+Resort Hotel,0,115.0,2016,May,20,13,0.0,0.0,2.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,D,D,1.0,No Deposit,243,No company,0.0,Contract,0.0,0.0,0.0
 Resort Hotel,0,40.0,2016,November,47,14,1.0,5.0,2.0,0.0,0.0,HB,FRA,Online TA,TA/TO,0,0.0,0.0,A,A,1.0,No Deposit,339,No company,0.0,Transient,51.84,0.0,0.0
 Resort Hotel,0,0.0,2016,July,29,10,1.0,0.0,3.0,1.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,H,H,1.0,No Deposit,No agent,No company,0.0,Transient,194.0,0.0,0.0
 City Hotel,1,16.0,2017,January,4,25,4.0,12.0,1.0,0.0,0.0,SC,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,7,No company,0.0,Transient,59.5,0.0,0.0
@@ -4897,7 +4897,7 @@ City Hotel,0,4.0,2017,May,21,27,2.0,1.0,2.0,0.0,0.0,BB,DEU,Offline TA/TO,TA/TO,0
 City Hotel,1,147.0,2016,September,38,13,0.0,1.0,2.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,86,No company,107.0,Transient-Party,130.0,0.0,0.0
 City Hotel,1,165.0,2017,June,24,17,2.0,5.0,2.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,262,No company,0.0,Transient,89.1,0.0,0.0
 Resort Hotel,1,178.0,2017,August,31,4,2.0,5.0,2.0,0.0,0.0,BB,ESP,Direct,Direct,0,0.0,0.0,E,E,0.0,No Deposit,250,No company,0.0,Transient,203.13,0.0,2.0
-Resort Hotel,0,6.0,2016,January,3,12,0.0,3.0,1.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,D,0.0,No Deposit,240,No company,0.0,Transient,0.0,0.0,1.0
+Resort Hotel,0,6.0,2016,January,3,12,0.0,0.0,1.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,D,0.0,No Deposit,240,No company,0.0,Transient,0.0,0.0,1.0
 City Hotel,0,5.0,2017,March,11,15,0.0,1.0,1.0,0.0,0.0,BB,PRT,Complementary,TA/TO,1,0.0,3.0,A,A,0.0,No Deposit,No agent,46,0.0,Transient,65.0,0.0,1.0
 City Hotel,1,110.0,2017,April,16,18,0.0,4.0,2.0,0.0,0.0,BB,DEU,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,126.0,0.0,0.0
 Resort Hotel,0,15.0,2015,November,48,27,0.0,2.0,2.0,0.0,0.0,BB,PRT,Complementary,Corporate,0,0.0,0.0,A,A,1.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,0.0
@@ -4977,7 +4977,7 @@ Resort Hotel,0,167.0,2016,June,27,26,2.0,5.0,2.0,0.0,0.0,BB,IRL,Online TA,TA/TO,
 City Hotel,0,59.0,2016,January,5,28,0.0,1.0,1.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,1.0,No Deposit,87,No company,0.0,Transient-Party,80.0,0.0,0.0
 City Hotel,0,46.0,2016,August,36,29,1.0,4.0,2.0,0.0,0.0,SC,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,100.62,0.0,0.0
 City Hotel,0,2.0,2016,October,44,27,0.0,2.0,2.0,0.0,0.0,SC,ITA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,130.0,0.0,3.0
-Resort Hotel,0,1.0,2016,December,51,15,0.0,3.0,1.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,A,D,0.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,0.0
+Resort Hotel,0,1.0,2016,December,51,15,0.0,0.0,1.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,A,D,0.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,0.0
 City Hotel,1,27.0,2016,June,26,19,2.0,3.0,2.0,0.0,0.0,BB,ARE,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,137.76,0.0,0.0
 City Hotel,1,120.0,2015,July,29,14,0.0,5.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,76.5,0.0,1.0
 City Hotel,0,7.0,2017,April,16,22,2.0,1.0,2.0,0.0,0.0,BB,ITA,Direct,Direct,0,0.0,0.0,D,D,1.0,No Deposit,No agent,No company,0.0,Transient,159.0,0.0,1.0
@@ -5013,7 +5013,7 @@ City Hotel,0,12.0,2017,April,16,17,1.0,4.0,2.0,0.0,0.0,SC,DEU,Online TA,TA/TO,0,
 Resort Hotel,0,39.0,2017,June,25,19,1.0,2.0,2.0,0.0,0.0,HB,ESP,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient,206.0,1.0,1.0
 City Hotel,0,1.0,2017,May,19,9,0.0,1.0,1.0,0.0,0.0,BB,PRT,Offline TA/TO,Corporate,0,0.0,0.0,A,A,0.0,No Deposit,191,No company,0.0,Transient,110.5,0.0,0.0
 City Hotel,0,29.0,2016,March,10,4,1.0,2.0,2.0,0.0,0.0,BB,FRA,Offline TA/TO,TA/TO,0,0.0,0.0,A,D,0.0,No Deposit,28,No company,0.0,Transient,87.0,0.0,0.0
-Resort Hotel,0,143.0,2016,June,24,6,0.0,3.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,B,0.0,No Deposit,240,No company,0.0,Transient,0.0,0.0,1.0
+Resort Hotel,0,143.0,2016,June,24,6,0.0,0.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,B,0.0,No Deposit,240,No company,0.0,Transient,0.0,0.0,1.0
 Resort Hotel,1,52.0,2016,April,18,29,2.0,2.0,2.0,0.0,0.0,BB,ESP,Online TA,TA/TO,0,0.0,0.0,E,E,0.0,No Deposit,240,No company,0.0,Transient,95.0,0.0,0.0
 City Hotel,0,0.0,2016,March,12,17,0.0,1.0,1.0,0.0,0.0,SC,ESP,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,97.0,0.0,1.0
 Resort Hotel,1,25.0,2017,August,34,21,1.0,2.0,2.0,0.0,0.0,BB,CN,Online TA,TA/TO,0,0.0,0.0,E,E,0.0,No Deposit,240,No company,0.0,Transient,270.0,0.0,1.0
@@ -5286,7 +5286,7 @@ Resort Hotel,0,118.0,2016,June,24,8,0.0,1.0,2.0,0.0,0.0,BB,CHE,Offline TA/TO,TA/
 Resort Hotel,0,315.0,2017,August,34,21,2.0,5.0,2.0,1.0,0.0,HB,PRT,Online TA,TA/TO,0,0.0,0.0,E,E,1.0,No Deposit,196,No company,0.0,Transient,282.03,1.0,1.0
 City Hotel,0,3.0,2016,February,9,21,2.0,0.0,2.0,0.0,0.0,BB,NLD,Online TA,Direct,0,0.0,0.0,D,D,0.0,No Deposit,No agent,No company,0.0,Transient,105.0,0.0,0.0
 City Hotel,1,180.0,2017,July,27,5,1.0,4.0,2.0,0.0,0.0,BB,DEU,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,107.1,0.0,0.0
-City Hotel,0,0.0,2015,July,31,28,0.0,3.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,0.0
+City Hotel,0,0.0,2015,July,31,28,0.0,0.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,0.0
 City Hotel,0,71.0,2015,December,49,4,0.0,2.0,3.0,0.0,0.0,BB,DEU,Online TA,TA/TO,0,0.0,0.0,E,E,0.0,No Deposit,15,No company,0.0,Transient,124.44,0.0,1.0
 City Hotel,0,191.0,2016,June,23,3,1.0,2.0,2.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,B,1.0,No Deposit,3,No company,0.0,Transient-Party,132.0,0.0,0.0
 Resort Hotel,1,36.0,2015,November,47,20,0.0,2.0,2.0,0.0,0.0,FB,PRT,Groups,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,38,No company,0.0,Transient-Party,64.0,0.0,0.0
@@ -5401,13 +5401,13 @@ City Hotel,0,12.0,2016,July,28,6,0.0,1.0,1.0,0.0,0.0,BB,ESP,Corporate,Corporate,
 City Hotel,0,130.0,2016,July,31,26,0.0,3.0,3.0,0.0,0.0,BB,DEU,Offline TA/TO,TA/TO,0,0.0,0.0,A,D,1.0,No Deposit,22,No company,0.0,Transient,96.9,0.0,0.0
 City Hotel,0,141.0,2017,August,33,17,2.0,5.0,3.0,0.0,0.0,BB,FRA,Online TA,TA/TO,0,0.0,0.0,D,D,2.0,No Deposit,9,No company,0.0,Transient,195.0,0.0,1.0
 City Hotel,0,89.0,2016,April,15,9,2.0,1.0,2.0,0.0,0.0,SC,ITA,Online TA,TA/TO,0,0.0,0.0,A,A,1.0,No Deposit,9,No company,0.0,Transient,79.5,0.0,0.0
-Resort Hotel,0,2.0,2016,February,7,13,0.0,3.0,3.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,C,1.0,No Deposit,240,No company,0.0,Transient,0.0,0.0,2.0
+Resort Hotel,0,2.0,2016,February,7,13,0.0,0.0,3.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,C,1.0,No Deposit,240,No company,0.0,Transient,0.0,0.0,2.0
 City Hotel,0,6.0,2017,July,28,11,0.0,3.0,1.0,0.0,0.0,BB,PRT,Aviation,Corporate,1,0.0,5.0,D,D,0.0,No Deposit,No agent,153,0.0,Transient,95.0,0.0,2.0
 City Hotel,1,155.0,2017,July,29,17,1.0,1.0,2.0,3.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,G,G,0.0,No Deposit,7,No company,0.0,Transient,215.27,0.0,1.0
 Resort Hotel,0,5.0,2017,May,21,21,2.0,1.0,1.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient,63.9,0.0,0.0
 Resort Hotel,0,120.0,2016,May,22,22,2.0,2.0,2.0,0.0,0.0,BB,GBR,Offline TA/TO,TA/TO,0,0.0,0.0,E,E,0.0,No Deposit,26,No company,0.0,Transient,66.8,0.0,0.0
 City Hotel,0,67.0,2016,April,18,30,1.0,1.0,3.0,0.0,0.0,HB,ESP,Online TA,TA/TO,0,0.0,0.0,D,D,1.0,No Deposit,9,No company,0.0,Transient,219.6,1.0,2.0
-Resort Hotel,0,21.0,2015,August,35,26,0.0,3.0,2.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,C,0.0,No Deposit,171,No company,0.0,Transient,0.0,0.0,0.0
+Resort Hotel,0,21.0,2015,August,35,26,0.0,0.0,2.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,C,0.0,No Deposit,171,No company,0.0,Transient,0.0,0.0,0.0
 City Hotel,0,4.0,2016,October,42,11,0.0,3.0,1.0,0.0,0.0,BB,PRT,Corporate,Corporate,1,1.0,2.0,A,D,0.0,No Deposit,No agent,40,0.0,Transient,65.0,0.0,1.0
 City Hotel,0,0.0,2015,October,43,23,2.0,2.0,1.0,0.0,0.0,BB,USA,Direct,Direct,0,0.0,0.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient,96.0,0.0,0.0
 Resort Hotel,1,311.0,2017,June,26,25,2.0,5.0,2.0,0.0,0.0,BB,IRL,Online TA,TA/TO,0,0.0,0.0,E,E,0.0,No Deposit,240,No company,0.0,Transient,109.03,0.0,1.0
@@ -5528,7 +5528,7 @@ City Hotel,0,91.0,2017,June,23,10,1.0,1.0,2.0,0.0,0.0,SC,FRA,Online TA,TA/TO,0,0
 City Hotel,0,17.0,2016,March,11,9,0.0,2.0,2.0,0.0,0.0,SC,FRA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient-Party,88.0,0.0,1.0
 Resort Hotel,1,18.0,2016,October,44,29,0.0,1.0,2.0,0.0,0.0,BB,PRT,Groups,Direct,0,0.0,0.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,0.0
 City Hotel,1,179.0,2016,October,41,7,0.0,2.0,3.0,0.0,0.0,BB,IRL,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,141.3,0.0,0.0
-Resort Hotel,0,0.0,2015,November,48,26,0.0,3.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,1,0.0,0.0,A,D,0.0,No Deposit,240,No company,0.0,Transient,0.0,0.0,1.0
+Resort Hotel,0,0.0,2015,November,48,26,0.0,0.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,1,0.0,0.0,A,D,0.0,No Deposit,240,No company,0.0,Transient,0.0,0.0,1.0
 Resort Hotel,1,78.0,2016,September,37,4,3.0,5.0,3.0,1.0,0.0,HB,ESP,Online TA,TA/TO,0,0.0,0.0,H,H,0.0,No Deposit,240,No company,0.0,Transient,252.0,0.0,0.0
 City Hotel,1,1.0,2016,April,16,16,0.0,1.0,2.0,1.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient,88.65,0.0,0.0
 City Hotel,0,4.0,2016,July,28,5,0.0,1.0,1.0,0.0,0.0,BB,PRT,Complementary,Corporate,1,0.0,7.0,A,A,0.0,No Deposit,No agent,45,0.0,Transient,0.0,0.0,1.0
@@ -5569,7 +5569,7 @@ City Hotel,0,4.0,2015,August,34,17,1.0,3.0,2.0,0.0,0.0,BB,ESP,Online TA,TA/TO,0,
 City Hotel,0,41.0,2015,October,42,16,1.0,2.0,2.0,0.0,0.0,BB,FRA,Online TA,TA/TO,0,0.0,0.0,A,D,0.0,No Deposit,9,No company,0.0,Transient,105.9,0.0,2.0
 City Hotel,0,75.0,2015,December,50,9,0.0,1.0,1.0,0.0,0.0,BB,PRT,Corporate,Corporate,0,0.0,0.0,A,A,2.0,No Deposit,No agent,40,0.0,Transient,65.0,0.0,1.0
 City Hotel,1,97.0,2017,March,10,6,1.0,1.0,2.0,0.0,0.0,SC,BRA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,79.2,0.0,0.0
-City Hotel,0,0.0,2016,October,43,19,0.0,3.0,2.0,0.0,0.0,SC,PRT,Online TA,TA/TO,1,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,0.0,0.0,2.0
+City Hotel,0,0.0,2016,October,43,19,0.0,0.0,2.0,0.0,0.0,SC,PRT,Online TA,TA/TO,1,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,0.0,0.0,2.0
 City Hotel,0,0.0,2016,December,52,23,0.0,1.0,2.0,0.0,0.0,SC,PRT,Online TA,Direct,1,0.0,6.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,80.0,0.0,0.0
 City Hotel,0,35.0,2015,September,40,29,0.0,4.0,2.0,0.0,0.0,BB,GBR,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,7,No company,0.0,Transient,92.33,0.0,1.0
 Resort Hotel,0,14.0,2016,April,15,7,0.0,3.0,2.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,96,No company,0.0,Transient,47.4,1.0,1.0
@@ -5605,7 +5605,7 @@ City Hotel,0,10.0,2017,May,19,10,0.0,3.0,2.0,0.0,0.0,BB,FRA,Direct,Direct,0,0.0,
 Resort Hotel,0,82.0,2016,April,16,13,2.0,4.0,2.0,0.0,0.0,HB,GBR,Direct,Direct,0,0.0,0.0,A,A,0.0,No Deposit,250,No company,0.0,Transient,79.3,0.0,0.0
 City Hotel,1,0.0,2017,April,16,18,0.0,1.0,1.0,0.0,0.0,BB,PRT,Complementary,Direct,1,0.0,2.0,A,A,0.0,No Deposit,No agent,45,0.0,Transient,0.0,0.0,2.0
 City Hotel,0,0.0,2016,September,38,15,0.0,1.0,2.0,0.0,0.0,SC,USA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,152,No company,0.0,Transient,106.28,0.0,0.0
-Resort Hotel,0,0.0,2016,October,41,6,0.0,3.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,1,0.0,0.0,A,I,0.0,No Deposit,No agent,No company,0.0,Transient-Party,0.0,0.0,0.0
+Resort Hotel,0,0.0,2016,October,41,6,0.0,0.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,1,0.0,0.0,A,I,0.0,No Deposit,No agent,No company,0.0,Transient-Party,0.0,0.0,0.0
 Resort Hotel,1,2.0,2016,June,26,22,0.0,3.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,G,G,0.0,No Deposit,250,No company,0.0,Transient,169.0,0.0,0.0
 City Hotel,0,22.0,2017,August,33,19,1.0,1.0,2.0,2.0,0.0,BB,FRA,Direct,Direct,0,0.0,0.0,E,E,0.0,No Deposit,No agent,No company,0.0,Transient,200.4,0.0,1.0
 City Hotel,0,0.0,2016,June,26,21,0.0,1.0,1.0,0.0,0.0,SC,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,129.0,0.0,1.0
@@ -5655,7 +5655,7 @@ Resort Hotel,1,9.0,2016,December,52,24,1.0,1.0,2.0,0.0,0.0,BB,PRT,Corporate,Corp
 City Hotel,0,28.0,2015,October,44,29,0.0,1.0,1.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,D,0.0,No Deposit,98,No company,0.0,Transient-Party,130.0,0.0,0.0
 Resort Hotel,0,0.0,2017,January,3,19,0.0,1.0,2.0,0.0,0.0,BB,FRA,Direct,Direct,0,0.0,0.0,F,F,0.0,No Deposit,No agent,No company,0.0,Transient,77.0,1.0,0.0
 City Hotel,0,36.0,2015,November,48,25,0.0,4.0,1.0,0.0,0.0,BB,TUR,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Contract,89.89,0.0,2.0
-City Hotel,0,17.0,2015,December,52,25,0.0,3.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,A,A,1.0,No Deposit,14,No company,0.0,Transient,0.0,0.0,0.0
+City Hotel,0,17.0,2015,December,52,25,0.0,0.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,A,A,1.0,No Deposit,14,No company,0.0,Transient,0.0,0.0,0.0
 City Hotel,0,13.0,2016,November,46,8,0.0,2.0,1.0,0.0,0.0,BB,GBR,Corporate,Corporate,0,0.0,0.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient,170.0,0.0,0.0
 City Hotel,1,183.0,2017,February,7,15,0.0,3.0,2.0,1.0,0.0,BB,GBR,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,106.2,0.0,1.0
 Resort Hotel,0,9.0,2016,November,48,25,0.0,2.0,2.0,0.0,0.0,BB,ESP,Online TA,TA/TO,0,0.0,0.0,A,D,0.0,No Deposit,240,No company,0.0,Transient,48.0,0.0,1.0
@@ -5795,7 +5795,7 @@ City Hotel,0,34.0,2017,July,28,9,2.0,0.0,3.0,0.0,0.0,BB,IND,Offline TA/TO,TA/TO,
 City Hotel,0,54.0,2017,April,15,15,1.0,1.0,2.0,0.0,0.0,BB,CHE,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,135.0,0.0,0.0
 Resort Hotel,0,1.0,2016,November,48,22,0.0,1.0,1.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,D,0.0,No Deposit,184,No company,0.0,Transient,55.0,0.0,0.0
 Resort Hotel,0,331.0,2017,June,24,15,4.0,10.0,2.0,0.0,0.0,BB,GBR,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,40,No company,0.0,Contract,58.7,0.0,0.0
-City Hotel,0,21.0,2016,February,8,15,0.0,3.0,2.0,2.0,0.0,BB,BRA,Online TA,Direct,0,0.0,0.0,F,F,0.0,No Deposit,9,No company,0.0,Transient,0.0,0.0,1.0
+City Hotel,0,21.0,2016,February,8,15,0.0,0.0,2.0,2.0,0.0,BB,BRA,Online TA,Direct,0,0.0,0.0,F,F,0.0,No Deposit,9,No company,0.0,Transient,0.0,0.0,1.0
 City Hotel,1,3.0,2015,November,49,30,3.0,8.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,1,1.0,0.0,A,A,0.0,No Deposit,14,No company,0.0,Transient,89.45,0.0,2.0
 City Hotel,1,93.0,2017,March,11,18,0.0,1.0,2.0,0.0,0.0,SC,ESP,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,79.2,0.0,2.0
 City Hotel,0,89.0,2016,March,14,30,0.0,3.0,2.0,0.0,0.0,SC,DEU,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,76.5,0.0,0.0
@@ -6003,8 +6003,8 @@ Resort Hotel,0,17.0,2016,April,18,30,1.0,1.0,2.0,2.0,0.0,HB,ESP,Direct,Direct,0,
 City Hotel,0,20.0,2015,September,38,14,1.0,2.0,2.0,0.0,0.0,BB,BEL,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Contract,105.0,0.0,1.0
 Resort Hotel,0,292.0,2017,May,20,15,2.0,5.0,2.0,0.0,0.0,HB,GBR,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,40,No company,0.0,Contract,72.95,0.0,0.0
 City Hotel,0,25.0,2017,January,2,11,1.0,4.0,2.0,0.0,0.0,HB,DEU,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,7,No company,0.0,Transient,63.82,0.0,1.0
-City Hotel,0,0.0,2016,July,28,8,0.0,3.0,1.0,0.0,0.0,BB,PRT,Aviation,Corporate,1,0.0,0.0,A,K,0.0,No Deposit,No agent,153,0.0,Transient,0.0,0.0,0.0
-City Hotel,0,0.0,2016,December,49,3,0.0,3.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,1,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,0.0,0.0,0.0
+City Hotel,0,0.0,2016,July,28,8,0.0,0.0,1.0,0.0,0.0,BB,PRT,Aviation,Corporate,1,0.0,0.0,A,K,0.0,No Deposit,No agent,153,0.0,Transient,0.0,0.0,0.0
+City Hotel,0,0.0,2016,December,49,3,0.0,0.0,0.0,0.0,0.0,BB,PRT,Online TA,TA/TO,1,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,0.0,0.0,0.0
 City Hotel,0,93.0,2017,August,32,9,0.0,3.0,2.0,0.0,0.0,BB,IRL,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,155.0,0.0,2.0
 City Hotel,1,16.0,2017,April,15,14,0.0,2.0,2.0,0.0,0.0,SC,DNK,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,150.0,0.0,0.0
 City Hotel,1,63.0,2016,September,36,2,1.0,2.0,2.0,1.0,0.0,HB,ESP,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,177.75,0.0,0.0
@@ -6076,7 +6076,7 @@ Resort Hotel,0,55.0,2016,November,45,4,0.0,2.0,2.0,0.0,0.0,BB,FRA,Online TA,TA/T
 City Hotel,0,7.0,2016,May,23,29,2.0,3.0,3.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,141.95,0.0,2.0
 City Hotel,1,263.0,2016,December,53,26,1.0,3.0,2.0,0.0,0.0,SC,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,8,No company,0.0,Transient,63.75,0.0,0.0
 City Hotel,1,30.0,2017,January,4,28,2.0,1.0,2.0,1.0,0.0,BB,USA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,120.33,0.0,0.0
-Resort Hotel,0,0.0,2016,August,35,22,0.0,3.0,2.0,0.0,0.0,HB,ESP,Online TA,TA/TO,1,0.0,0.0,D,I,0.0,No Deposit,240,No company,0.0,Transient,0.0,0.0,1.0
+Resort Hotel,0,0.0,2016,August,35,22,0.0,0.0,2.0,0.0,0.0,HB,ESP,Online TA,TA/TO,1,0.0,0.0,D,I,0.0,No Deposit,240,No company,0.0,Transient,0.0,0.0,1.0
 City Hotel,0,33.0,2016,June,25,15,0.0,3.0,2.0,0.0,0.0,BB,FRA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,8,No company,0.0,Transient,126.9,0.0,1.0
 City Hotel,1,95.0,2016,May,19,6,0.0,2.0,2.0,1.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,6,No company,0.0,Transient,103.29,0.0,1.0
 Resort Hotel,1,145.0,2017,June,26,27,0.0,1.0,2.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,251,No company,0.0,Transient,80.0,0.0,0.0
@@ -6170,7 +6170,7 @@ Resort Hotel,0,35.0,2015,July,31,27,1.0,5.0,2.0,0.0,0.0,HB,ESP,Online TA,TA/TO,0
 Resort Hotel,0,15.0,2017,July,29,17,1.0,4.0,2.0,0.0,0.0,BB,ESP,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient,204.0,0.0,1.0
 City Hotel,0,41.0,2016,April,18,28,0.0,3.0,2.0,0.0,0.0,BB,GBR,Online TA,TA/TO,0,0.0,0.0,A,A,1.0,No Deposit,9,No company,0.0,Transient,120.0,0.0,1.0
 Resort Hotel,0,31.0,2017,August,34,20,2.0,5.0,3.0,0.0,0.0,BB,ROU,Offline TA/TO,TA/TO,0,0.0,0.0,D,D,1.0,No Deposit,11,No company,0.0,Transient,190.35,0.0,1.0
-City Hotel,0,0.0,2016,November,48,26,0.0,3.0,2.0,0.0,0.0,SC,PRT,Online TA,TA/TO,1,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,0.0,0.0,1.0
+City Hotel,0,0.0,2016,November,48,26,0.0,0.0,0.0,0.0,0.0,SC,PRT,Online TA,TA/TO,1,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,0.0,0.0,1.0
 Resort Hotel,0,178.0,2017,July,29,16,2.0,5.0,2.0,1.0,0.0,HB,PRT,Direct,Direct,0,0.0,0.0,A,A,1.0,No Deposit,250,No company,0.0,Transient,180.8,0.0,3.0
 Resort Hotel,1,157.0,2016,August,32,6,2.0,5.0,2.0,1.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient,213.0,0.0,1.0
 City Hotel,1,81.0,2016,October,41,2,2.0,1.0,2.0,0.0,0.0,BB,CHN,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,119.07,0.0,0.0
@@ -6477,14 +6477,14 @@ Resort Hotel,0,21.0,2016,November,49,28,1.0,1.0,2.0,0.0,0.0,BB,POL,Groups,TA/TO,
 Resort Hotel,0,42.0,2017,August,34,21,1.0,3.0,2.0,0.0,0.0,HB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,314,No company,0.0,Transient,242.84,0.0,0.0
 City Hotel,0,7.0,2016,March,11,7,1.0,3.0,2.0,0.0,0.0,BB,FRA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,103.0,0.0,1.0
 City Hotel,1,103.0,2017,August,32,6,2.0,0.0,2.0,0.0,0.0,BB,CN,Online TA,TA/TO,0,0.0,0.0,E,E,3.0,No Deposit,9,No company,0.0,Transient,234.0,0.0,1.0
-Resort Hotel,0,11.0,2016,March,12,18,0.0,3.0,1.0,0.0,0.0,BB,PRT,Corporate,Corporate,0,0.0,0.0,A,A,0.0,No Deposit,No agent,337,0.0,Transient-Party,0.0,0.0,1.0
+Resort Hotel,0,11.0,2016,March,12,18,0.0,0.0,1.0,0.0,0.0,BB,PRT,Corporate,Corporate,0,0.0,0.0,A,A,0.0,No Deposit,No agent,337,0.0,Transient-Party,0.0,0.0,1.0
 Resort Hotel,0,287.0,2016,July,29,12,2.0,5.0,2.0,0.0,0.0,BB,NOR,Offline TA/TO,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,8,No company,0.0,Transient,81.6,0.0,1.0
 City Hotel,0,247.0,2017,July,27,8,1.0,1.0,2.0,0.0,0.0,SC,ITA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,89.1,0.0,1.0
 City Hotel,1,0.0,2017,June,26,29,0.0,2.0,2.0,0.0,0.0,BB,USA,Online TA,TA/TO,0,0.0,0.0,A,D,1.0,No Deposit,9,No company,0.0,Transient-Party,117.0,0.0,1.0
 City Hotel,0,306.0,2017,January,1,2,1.0,3.0,2.0,1.0,0.0,BB,ITA,Online TA,TA/TO,0,0.0,0.0,A,A,1.0,No Deposit,9,No company,0.0,Transient-Party,92.65,0.0,0.0
 Resort Hotel,0,3.0,2016,February,8,14,1.0,0.0,2.0,0.0,0.0,HB,PRT,Online TA,TA/TO,0,0.0,0.0,E,E,0.0,No Deposit,240,No company,0.0,Transient,110.0,0.0,1.0
 Resort Hotel,0,8.0,2016,August,33,10,0.0,1.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,D,E,0.0,No Deposit,250,No company,0.0,Transient,219.0,0.0,0.0
-Resort Hotel,0,0.0,2017,August,31,4,0.0,3.0,2.0,0.0,0.0,BB,USA,Direct,Direct,1,0.0,0.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,0.0
+Resort Hotel,0,0.0,2017,August,31,4,0.0,0.0,2.0,0.0,0.0,BB,USA,Direct,Direct,1,0.0,0.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,0.0
 Resort Hotel,0,0.0,2017,January,3,17,0.0,1.0,1.0,0.0,0.0,BB,ESP,Direct,Direct,1,0.0,1.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient,57.0,0.0,0.0
 City Hotel,1,45.0,2017,August,32,10,0.0,2.0,2.0,0.0,0.0,SC,GBR,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,140.0,0.0,2.0
 City Hotel,1,41.0,2017,April,16,17,1.0,2.0,2.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,85,No company,0.0,Transient,112.0,0.0,1.0
@@ -6559,7 +6559,7 @@ Resort Hotel,0,28.0,2017,February,7,16,4.0,10.0,2.0,0.0,0.0,HB,GBR,Offline TA/TO
 City Hotel,1,45.0,2017,April,16,19,0.0,1.0,2.0,1.0,0.0,BB,AUT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,144.0,0.0,0.0
 City Hotel,0,11.0,2015,December,49,5,2.0,2.0,1.0,0.0,0.0,HB,PRT,Groups,TA/TO,0,0.0,0.0,A,A,1.0,No Deposit,1,No company,0.0,Transient-Party,0.0,0.0,0.0
 City Hotel,0,206.0,2017,July,28,9,2.0,0.0,2.0,0.0,0.0,SC,DEU,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,89.1,0.0,2.0
-City Hotel,0,0.0,2016,February,7,11,0.0,2.0,2.0,0.0,0.0,BB,ESP,Direct,Direct,0,0.0,0.0,A,D,4.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,0.0
+City Hotel,0,0.0,2016,February,7,11,0.0,2.0,0.0,0.0,0.0,BB,ESP,Direct,Direct,0,0.0,0.0,A,D,4.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,0.0
 City Hotel,1,137.0,2017,April,15,9,2.0,2.0,2.0,0.0,0.0,HB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,83,No company,0.0,Transient,122.4,0.0,0.0
 City Hotel,0,16.0,2016,March,10,3,1.0,3.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,8,No company,0.0,Transient,88.8,0.0,2.0
 City Hotel,1,125.0,2017,May,19,10,0.0,2.0,2.0,0.0,0.0,SC,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,8,No company,0.0,Transient,108.0,0.0,1.0
@@ -7267,7 +7267,7 @@ City Hotel,0,72.0,2015,September,37,11,0.0,2.0,1.0,0.0,0.0,HB,PRT,Groups,TA/TO,0
 City Hotel,0,75.0,2017,March,11,18,2.0,5.0,2.0,0.0,0.0,HB,IRL,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,22,No company,0.0,Transient,68.0,0.0,0.0
 Resort Hotel,0,199.0,2016,May,19,2,1.0,1.0,1.0,0.0,0.0,HB,DEU,Groups,TA/TO,0,0.0,0.0,A,A,1.0,No Deposit,298,No company,0.0,Transient-Party,54.5,0.0,0.0
 City Hotel,1,89.0,2017,April,15,10,1.0,3.0,3.0,0.0,0.0,BB,AUT,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,159.38,0.0,0.0
-Resort Hotel,0,18.0,2016,January,5,29,0.0,3.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,I,0.0,No Deposit,240,No company,0.0,Transient-Party,0.0,0.0,0.0
+Resort Hotel,0,18.0,2016,January,5,29,0.0,0.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,I,0.0,No Deposit,240,No company,0.0,Transient-Party,0.0,0.0,0.0
 Resort Hotel,1,132.0,2017,May,22,28,4.0,6.0,2.0,0.0,0.0,HB,BEL,Online TA,TA/TO,0,0.0,0.0,E,E,0.0,No Deposit,240,No company,0.0,Transient,160.0,0.0,0.0
 City Hotel,0,131.0,2016,August,32,5,0.0,2.0,2.0,0.0,0.0,SC,GBR,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,7,No company,0.0,Transient,76.23,0.0,2.0
 Resort Hotel,0,0.0,2017,January,2,9,1.0,0.0,2.0,2.0,0.0,BB,PRT,Online TA,TA/TO,1,0.0,2.0,G,G,0.0,No Deposit,240,No company,0.0,Transient,95.0,1.0,2.0
@@ -7636,12 +7636,12 @@ City Hotel,1,37.0,2016,November,46,6,2.0,3.0,1.0,0.0,0.0,BB,ITA,Online TA,TA/TO,
 City Hotel,1,12.0,2016,December,51,14,0.0,2.0,2.0,0.0,0.0,SC,GBR,Direct,Direct,0,0.0,0.0,A,A,2.0,No Deposit,14,No company,0.0,Transient,98.0,0.0,0.0
 City Hotel,0,25.0,2017,February,6,11,1.0,1.0,2.0,0.0,0.0,BB,FRA,Offline TA/TO,TA/TO,0,0.0,0.0,A,D,0.0,No Deposit,28,No company,0.0,Transient,75.0,0.0,0.0
 Resort Hotel,0,0.0,2015,September,39,23,0.0,3.0,2.0,0.0,0.0,BB,NLD,Direct,Direct,0,0.0,0.0,F,F,0.0,No Deposit,No agent,No company,0.0,Transient,172.33,1.0,0.0
-Resort Hotel,0,20.0,2016,June,26,20,0.0,3.0,2.0,0.0,0.0,BB,IRL,Online TA,TA/TO,0,0.0,0.0,A,C,0.0,No Deposit,240,No company,0.0,Transient,0.0,0.0,0.0
+Resort Hotel,0,20.0,2016,June,26,20,0.0,0.0,2.0,0.0,0.0,BB,IRL,Online TA,TA/TO,0,0.0,0.0,A,C,0.0,No Deposit,240,No company,0.0,Transient,0.0,0.0,0.0
 Resort Hotel,0,6.0,2016,November,45,5,0.0,1.0,2.0,2.0,0.0,HB,PRT,Online TA,TA/TO,0,0.0,0.0,C,C,1.0,No Deposit,314,No company,0.0,Transient,89.1,0.0,0.0
 Resort Hotel,0,94.0,2017,June,23,5,3.0,7.0,2.0,0.0,0.0,HB,CN,Online TA,TA/TO,0,0.0,0.0,F,F,0.0,No Deposit,241,No company,0.0,Transient,153.6,0.0,1.0
 Resort Hotel,0,19.0,2017,August,35,31,0.0,3.0,2.0,0.0,0.0,HB,ESP,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,15,No company,0.0,Transient,165.6,0.0,0.0
 City Hotel,0,118.0,2016,June,24,6,1.0,3.0,1.0,0.0,0.0,BB,HUN,Offline TA/TO,Corporate,0,0.0,0.0,A,A,1.0,No Deposit,191,No company,0.0,Transient-Party,110.0,0.0,0.0
-Resort Hotel,0,1.0,2016,April,16,11,0.0,3.0,1.0,0.0,0.0,BB,PRT,Direct,Direct,1,0.0,1.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,0.0
+Resort Hotel,0,1.0,2016,April,16,11,0.0,0.0,1.0,0.0,0.0,BB,PRT,Direct,Direct,1,0.0,1.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,0.0
 City Hotel,0,78.0,2016,November,48,23,0.0,1.0,1.0,0.0,0.0,BB,CYP,Online TA,TA/TO,0,0.0,0.0,A,A,2.0,No Deposit,9,No company,0.0,Transient,86.4,0.0,2.0
 Resort Hotel,0,173.0,2017,August,31,1,0.0,5.0,2.0,2.0,0.0,BB,GBR,Online TA,TA/TO,0,0.0,0.0,C,C,3.0,No Deposit,314,No company,0.0,Transient,163.2,0.0,2.0
 City Hotel,1,29.0,2016,November,48,23,0.0,4.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,7,No company,0.0,Transient,68.07,0.0,0.0
@@ -7760,7 +7760,7 @@ City Hotel,0,198.0,2017,June,22,2,2.0,2.0,2.0,0.0,0.0,BB,AUT,Online TA,TA/TO,0,0
 City Hotel,0,0.0,2016,June,27,30,0.0,1.0,2.0,0.0,0.0,SC,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,107.0,0.0,0.0
 City Hotel,0,7.0,2017,April,14,6,1.0,3.0,2.0,0.0,0.0,SC,FIN,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,115.0,0.0,1.0
 Resort Hotel,0,117.0,2015,August,34,18,2.0,5.0,2.0,0.0,1.0,FB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,5,No company,0.0,Transient-Party,169.0,0.0,2.0
-Resort Hotel,0,23.0,2016,July,29,15,0.0,3.0,2.0,0.0,0.0,HB,ESP,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient,0.0,0.0,1.0
+Resort Hotel,0,23.0,2016,July,29,15,0.0,0.0,2.0,0.0,0.0,HB,ESP,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient,0.0,0.0,1.0
 City Hotel,0,75.0,2016,June,26,20,1.0,3.0,2.0,0.0,0.0,BB,SWE,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,168,No company,0.0,Transient,80.75,0.0,1.0
 Resort Hotel,0,108.0,2017,July,28,9,4.0,10.0,2.0,0.0,0.0,HB,PRT,Direct,Direct,1,1.0,12.0,E,E,1.0,No Deposit,No agent,No company,0.0,Transient,143.5,1.0,4.0
 Resort Hotel,0,23.0,2017,April,16,20,0.0,2.0,2.0,0.0,0.0,BB,GBR,Groups,Direct,0,0.0,0.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient-Party,99.0,1.0,0.0
@@ -8178,11 +8178,11 @@ City Hotel,0,3.0,2016,April,18,24,1.0,0.0,2.0,0.0,0.0,SC,PRT,Online TA,TA/TO,0,0
 City Hotel,1,77.0,2016,April,15,8,2.0,6.0,1.0,0.0,0.0,BB,USA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,80.75,0.0,0.0
 City Hotel,0,84.0,2016,March,13,24,1.0,3.0,2.0,0.0,0.0,BB,ESP,Online TA,TA/TO,0,0.0,0.0,D,A,0.0,No Deposit,9,No company,0.0,Transient-Party,99.45,0.0,0.0
 Resort Hotel,0,3.0,2016,July,30,23,2.0,1.0,2.0,0.0,0.0,BB,ESP,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient,189.0,0.0,2.0
-Resort Hotel,0,21.0,2016,May,20,10,0.0,3.0,1.0,0.0,0.0,BB,PRT,Corporate,Corporate,0,0.0,0.0,A,A,0.0,No Deposit,No agent,380,0.0,Transient,0.0,0.0,0.0
+Resort Hotel,0,21.0,2016,May,20,10,0.0,0.0,1.0,0.0,0.0,BB,PRT,Corporate,Corporate,0,0.0,0.0,A,A,0.0,No Deposit,No agent,380,0.0,Transient,0.0,0.0,0.0
 Resort Hotel,0,124.0,2015,November,47,21,0.0,1.0,2.0,0.0,0.0,HB,GBR,Online TA,TA/TO,0,0.0,0.0,D,F,0.0,No Deposit,241,No company,0.0,Transient,54.05,0.0,1.0
 City Hotel,1,115.0,2016,October,44,27,0.0,2.0,2.0,0.0,0.0,BB,IRL,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,104.4,0.0,0.0
 City Hotel,1,73.0,2017,August,33,14,1.0,0.0,2.0,0.0,0.0,SC,ESP,Online TA,TA/TO,0,0.0,0.0,A,A,1.0,No Deposit,9,No company,0.0,Transient,130.0,0.0,0.0
-Resort Hotel,0,13.0,2016,August,36,29,0.0,3.0,1.0,0.0,0.0,BB,ITA,Online TA,TA/TO,0,0.0,0.0,A,I,0.0,No Deposit,339,No company,0.0,Transient-Party,0.0,0.0,1.0
+Resort Hotel,0,13.0,2016,August,36,29,0.0,0.0,1.0,0.0,0.0,BB,ITA,Online TA,TA/TO,0,0.0,0.0,A,I,0.0,No Deposit,339,No company,0.0,Transient-Party,0.0,0.0,1.0
 City Hotel,0,47.0,2016,November,46,12,2.0,2.0,2.0,0.0,0.0,BB,SGP,Direct,Direct,0,0.0,0.0,A,A,1.0,No Deposit,14,No company,0.0,Transient,85.75,0.0,1.0
 Resort Hotel,0,152.0,2017,April,14,5,0.0,4.0,3.0,0.0,0.0,BB,GBR,Groups,TA/TO,0,0.0,0.0,A,A,3.0,No Deposit,No agent,223,0.0,Transient-Party,75.0,1.0,1.0
 City Hotel,0,20.0,2016,October,42,12,0.0,2.0,2.0,0.0,0.0,BB,IRL,Direct,Direct,0,0.0,0.0,D,D,0.0,No Deposit,14,No company,0.0,Transient,169.0,0.0,1.0
@@ -8245,7 +8245,7 @@ City Hotel,0,213.0,2017,August,31,4,1.0,2.0,3.0,0.0,0.0,BB,BEL,Online TA,TA/TO,0
 City Hotel,0,152.0,2016,August,32,6,2.0,3.0,2.0,0.0,0.0,HB,FRA,Online TA,TA/TO,0,0.0,0.0,A,A,1.0,No Deposit,9,No company,0.0,Transient,149.25,1.0,1.0
 City Hotel,0,134.0,2016,March,13,22,0.0,4.0,2.0,0.0,0.0,BB,SWE,Direct,Direct,0,0.0,0.0,D,D,0.0,No Deposit,14,No company,0.0,Transient,87.13,0.0,0.0
 City Hotel,0,231.0,2016,December,53,27,0.0,5.0,2.0,0.0,0.0,BB,GBR,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,79,No company,0.0,Transient,64.6,0.0,0.0
-Resort Hotel,0,0.0,2016,March,10,4,0.0,3.0,1.0,0.0,0.0,BB,PRT,Online TA,TA/TO,1,0.0,0.0,A,I,0.0,No Deposit,242,No company,0.0,Transient,0.0,0.0,1.0
+Resort Hotel,0,0.0,2016,March,10,4,0.0,0.0,1.0,0.0,0.0,BB,PRT,Online TA,TA/TO,1,0.0,0.0,A,I,0.0,No Deposit,242,No company,0.0,Transient,0.0,0.0,1.0
 Resort Hotel,0,0.0,2015,December,52,21,1.0,0.0,2.0,0.0,0.0,BB,Unknown,Direct,Direct,0,0.0,0.0,E,E,0.0,No Deposit,No agent,No company,0.0,Transient,69.0,1.0,0.0
 City Hotel,0,6.0,2016,September,39,22,0.0,3.0,2.0,0.0,0.0,BB,GBR,Direct,Direct,0,0.0,0.0,G,G,0.0,No Deposit,14,No company,0.0,Transient,295.0,0.0,0.0
 City Hotel,0,81.0,2016,March,13,25,1.0,2.0,2.0,0.0,0.0,BB,IRL,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,4.0,No Deposit,3,No company,4.0,Transient-Party,65.0,0.0,1.0
@@ -8267,7 +8267,7 @@ City Hotel,1,0.0,2016,October,44,25,0.0,1.0,1.0,0.0,0.0,SC,PRT,Online TA,TA/TO,0
 City Hotel,0,4.0,2015,September,39,21,1.0,0.0,2.0,0.0,0.0,BB,BEL,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Contract,155.0,0.0,1.0
 Resort Hotel,0,3.0,2016,March,11,8,0.0,2.0,1.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,1,0.0,4.0,A,A,0.0,No Deposit,No agent,371,0.0,Transient-Party,30.0,0.0,1.0
 City Hotel,0,59.0,2016,November,46,12,2.0,1.0,2.0,0.0,0.0,BB,FRA,Offline TA/TO,TA/TO,0,0.0,0.0,A,E,0.0,No Deposit,28,No company,0.0,Transient,75.0,0.0,0.0
-Resort Hotel,0,2.0,2017,March,10,9,0.0,3.0,1.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,D,0.0,No Deposit,127,No company,0.0,Transient,0.0,0.0,0.0
+Resort Hotel,0,2.0,2017,March,10,9,0.0,0.0,1.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,D,0.0,No Deposit,127,No company,0.0,Transient,0.0,0.0,0.0
 Resort Hotel,0,0.0,2016,July,30,19,0.0,1.0,1.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,339,No company,0.0,Transient,95.2,0.0,0.0
 Resort Hotel,1,27.0,2016,September,39,23,0.0,1.0,2.0,0.0,0.0,BB,GBR,Online TA,TA/TO,0,0.0,0.0,E,E,0.0,No Deposit,240,No company,0.0,Transient,159.0,0.0,1.0
 City Hotel,0,3.0,2015,September,36,5,2.0,2.0,2.0,0.0,0.0,BB,ESP,Groups,TA/TO,0,0.0,0.0,A,D,0.0,No Deposit,1,No company,0.0,Transient-Party,62.0,0.0,0.0
@@ -8506,12 +8506,12 @@ Resort Hotel,0,12.0,2016,May,21,16,1.0,0.0,1.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,
 City Hotel,0,119.0,2016,June,24,7,0.0,1.0,1.0,0.0,0.0,BB,ESP,Offline TA/TO,Corporate,0,0.0,0.0,A,A,1.0,No Deposit,191,No company,0.0,Transient-Party,110.0,0.0,0.0
 Resort Hotel,0,188.0,2016,July,31,27,2.0,5.0,2.0,0.0,0.0,BB,GBR,Offline TA/TO,TA/TO,0,0.0,0.0,E,E,0.0,No Deposit,40,No company,0.0,Contract,115.05,0.0,1.0
 Resort Hotel,0,75.0,2015,November,48,24,2.0,5.0,1.0,0.0,0.0,BB,GBR,Offline TA/TO,TA/TO,0,0.0,0.0,A,D,0.0,No Deposit,115,No company,0.0,Transient,23.93,0.0,0.0
-City Hotel,0,44.0,2017,July,28,15,1.0,1.0,2.0,0.0,0.0,SC,SWE,Online TA,TA/TO,0,0.0,0.0,A,K,2.0,No Deposit,425,No company,0.0,Transient,73.8,0.0,0.0
+City Hotel,0,44.0,2017,July,28,15,1.0,1.0,0.0,0.0,0.0,SC,SWE,Online TA,TA/TO,0,0.0,0.0,A,K,2.0,No Deposit,425,No company,0.0,Transient,73.8,0.0,0.0
 City Hotel,0,56.0,2017,June,25,23,0.0,2.0,2.0,0.0,0.0,SC,GBR,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,130.0,0.0,3.0
 City Hotel,0,2.0,2017,July,28,13,0.0,1.0,2.0,2.0,0.0,BB,PRT,Online TA,TA/TO,1,0.0,1.0,F,F,1.0,No Deposit,9,No company,0.0,Transient,230.0,0.0,1.0
 City Hotel,0,248.0,2017,May,20,19,2.0,4.0,2.0,0.0,0.0,BB,DEU,Online TA,TA/TO,0,0.0,0.0,A,A,1.0,No Deposit,7,No company,0.0,Transient,101.68,0.0,1.0
 Resort Hotel,0,18.0,2016,October,44,24,1.0,2.0,2.0,0.0,0.0,BB,CN,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,241,No company,0.0,Transient,50.05,0.0,1.0
-City Hotel,0,43.0,2017,March,9,3,0.0,3.0,2.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,K,0.0,No Deposit,28,No company,0.0,Transient,0.0,0.0,0.0
+City Hotel,0,43.0,2017,March,9,3,0.0,0.0,2.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,K,0.0,No Deposit,28,No company,0.0,Transient,0.0,0.0,0.0
 City Hotel,0,289.0,2015,October,42,17,0.0,1.0,2.0,0.0,0.0,BB,SWE,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,21,No company,0.0,Transient-Party,67.0,0.0,0.0
 City Hotel,1,0.0,2015,August,34,21,1.0,2.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,E,0.0,No Deposit,9,No company,0.0,Transient,90.0,0.0,0.0
 City Hotel,0,19.0,2017,March,13,26,2.0,2.0,1.0,0.0,0.0,BB,SAU,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,106.68,0.0,0.0
@@ -8552,7 +8552,7 @@ Resort Hotel,0,2.0,2016,April,17,20,0.0,1.0,1.0,0.0,0.0,BB,PRT,Corporate,Corpora
 City Hotel,0,12.0,2017,May,18,1,1.0,2.0,1.0,1.0,0.0,BB,NLD,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,7,No company,0.0,Transient,117.88,0.0,1.0
 Resort Hotel,1,42.0,2017,February,7,18,0.0,1.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,240,No company,0.0,Transient,58.0,0.0,1.0
 City Hotel,1,172.0,2017,June,26,27,0.0,3.0,2.0,0.0,0.0,SC,IRL,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,99.0,0.0,2.0
-Resort Hotel,0,213.0,2017,May,21,23,0.0,3.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,D,I,0.0,No Deposit,240,No company,0.0,Transient,0.0,0.0,1.0
+Resort Hotel,0,213.0,2017,May,21,23,0.0,0.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,D,I,0.0,No Deposit,240,No company,0.0,Transient,0.0,0.0,1.0
 City Hotel,0,24.0,2016,September,37,10,2.0,2.0,2.0,1.0,0.0,BB,BRA,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,1.0,No Deposit,39,No company,0.0,Transient-Party,128.0,0.0,2.0
 City Hotel,0,13.0,2016,February,9,22,1.0,0.0,1.0,0.0,0.0,SC,CHE,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,10,No company,0.0,Transient,66.7,0.0,0.0
 City Hotel,0,169.0,2016,September,36,1,1.0,3.0,1.0,0.0,0.0,BB,DEU,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,27,No company,0.0,Transient,76.5,0.0,0.0
@@ -8785,7 +8785,7 @@ City Hotel,1,21.0,2016,August,34,15,2.0,5.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0,0
 City Hotel,1,6.0,2015,October,43,18,1.0,0.0,1.0,0.0,0.0,BB,FRA,Direct,Direct,0,1.0,0.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient,95.0,0.0,1.0
 City Hotel,1,209.0,2016,August,34,20,8.0,18.0,2.0,1.0,0.0,BB,AGO,Online TA,TA/TO,0,0.0,0.0,A,A,3.0,No Deposit,9,No company,0.0,Transient,127.99,0.0,1.0
 City Hotel,0,3.0,2017,February,9,27,1.0,1.0,1.0,0.0,0.0,SC,ZAF,Online TA,TA/TO,0,0.0,0.0,A,A,1.0,No Deposit,9,No company,0.0,Transient,88.0,0.0,2.0
-Resort Hotel,0,121.0,2017,January,4,22,0.0,3.0,1.0,0.0,0.0,HB,PRT,Groups,TA/TO,0,0.0,0.0,A,A,1.0,No Deposit,273,No company,0.0,Transient-Party,0.0,0.0,0.0
+Resort Hotel,0,121.0,2017,January,4,22,0.0,0.0,1.0,0.0,0.0,HB,PRT,Groups,TA/TO,0,0.0,0.0,A,A,1.0,No Deposit,273,No company,0.0,Transient-Party,0.0,0.0,0.0
 Resort Hotel,0,21.0,2016,December,49,3,1.0,1.0,2.0,0.0,0.0,BB,BEL,Online TA,TA/TO,0,0.0,0.0,E,E,0.0,No Deposit,240,No company,0.0,Transient,75.0,0.0,2.0
 City Hotel,1,244.0,2017,July,28,13,0.0,3.0,2.0,2.0,0.0,BB,BRA,Online TA,TA/TO,0,0.0,0.0,F,F,0.0,No Deposit,9,No company,0.0,Transient,179.1,0.0,0.0
 City Hotel,0,51.0,2017,July,30,28,0.0,2.0,2.0,0.0,0.0,SC,GBR,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,8,No company,0.0,Transient,140.0,0.0,1.0
@@ -8875,13 +8875,13 @@ City Hotel,0,112.0,2016,July,30,17,2.0,2.0,2.0,0.0,0.0,SC,PRT,Online TA,TA/TO,0,
 City Hotel,0,34.0,2016,November,49,27,2.0,1.0,1.0,0.0,0.0,BB,ITA,Groups,TA/TO,0,0.0,0.0,A,D,1.0,No Deposit,No agent,No company,0.0,Transient-Party,65.0,0.0,0.0
 Resort Hotel,0,132.0,2017,June,24,13,2.0,9.0,2.0,0.0,0.0,BB,AUT,Online TA,TA/TO,0,0.0,0.0,E,E,0.0,No Deposit,240,No company,0.0,Transient,155.82,1.0,1.0
 Resort Hotel,0,152.0,2017,April,14,5,0.0,4.0,2.0,0.0,0.0,BB,GBR,Groups,TA/TO,0,0.0,0.0,A,A,2.0,No Deposit,No agent,223,0.0,Transient-Party,48.0,0.0,0.0
-City Hotel,0,17.0,2017,March,9,3,3.0,7.0,2.0,0.0,0.0,SC,FRA,Online TA,TA/TO,0,0.0,0.0,E,K,1.0,No Deposit,354,No company,0.0,Transient,0.0,0.0,0.0
+City Hotel,0,17.0,2017,March,9,3,3.0,7.0,0.0,0.0,0.0,SC,FRA,Online TA,TA/TO,0,0.0,0.0,E,K,1.0,No Deposit,354,No company,0.0,Transient,0.0,0.0,0.0
 City Hotel,1,42.0,2016,November,48,22,0.0,3.0,2.0,0.0,0.0,BB,NLD,Direct,Direct,0,0.0,0.0,D,D,0.0,No Deposit,14,No company,0.0,Transient,95.38,0.0,1.0
 City Hotel,0,64.0,2017,March,10,5,2.0,2.0,2.0,0.0,0.0,BB,GBR,Online TA,TA/TO,0,0.0,0.0,A,D,0.0,No Deposit,7,No company,0.0,Transient,70.69,0.0,2.0
 City Hotel,1,65.0,2016,March,13,20,2.0,3.0,3.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,D,0.0,No Deposit,85,No company,0.0,Transient,124.0,0.0,1.0
 City Hotel,1,161.0,2017,August,35,28,1.0,3.0,2.0,0.0,0.0,HB,ITA,Online TA,TA/TO,0,0.0,0.0,D,D,2.0,No Deposit,9,No company,0.0,Transient,178.53,0.0,0.0
 City Hotel,1,78.0,2017,August,34,26,1.0,1.0,1.0,0.0,0.0,SC,PRT,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,85,No company,0.0,Transient,116.0,0.0,0.0
-Resort Hotel,0,23.0,2017,February,6,8,0.0,3.0,2.0,0.0,0.0,BB,CHE,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient,0.0,0.0,1.0
+Resort Hotel,0,23.0,2017,February,6,8,0.0,0.0,2.0,0.0,0.0,BB,CHE,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient,0.0,0.0,1.0
 Resort Hotel,0,1.0,2015,December,51,15,0.0,4.0,1.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,D,D,1.0,No Deposit,240,No company,0.0,Transient,34.0,0.0,1.0
 City Hotel,1,46.0,2016,September,36,3,2.0,1.0,2.0,2.0,0.0,BB,ESP,Online TA,TA/TO,0,0.0,0.0,F,F,0.0,No Deposit,9,No company,0.0,Transient,181.8,0.0,0.0
 Resort Hotel,1,6.0,2016,July,31,29,1.0,2.0,1.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,A,C,0.0,No Deposit,No agent,No company,0.0,Transient-Party,182.0,0.0,1.0
@@ -9006,7 +9006,7 @@ City Hotel,0,23.0,2016,December,49,1,1.0,3.0,2.0,0.0,0.0,SC,FRA,Online TA,TA/TO,
 Resort Hotel,0,2.0,2016,February,6,5,0.0,2.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,A,E,0.0,No Deposit,No agent,No company,0.0,Transient,35.0,0.0,1.0
 City Hotel,0,100.0,2016,October,44,24,1.0,3.0,2.0,1.0,0.0,HB,DEU,Online TA,TA/TO,0,0.0,0.0,A,D,0.0,No Deposit,9,No company,0.0,Transient,132.08,0.0,0.0
 City Hotel,0,46.0,2016,March,12,18,2.0,2.0,2.0,0.0,0.0,BB,CHE,Offline TA/TO,TA/TO,0,0.0,0.0,B,B,0.0,No Deposit,118,No company,0.0,Transient-Party,74.8,0.0,0.0
-City Hotel,0,36.0,2016,August,35,27,3.0,6.0,2.0,0.0,0.0,SC,ESP,Online TA,TA/TO,0,0.0,0.0,A,K,2.0,No Deposit,9,No company,0.0,Transient,89.2,0.0,2.0
+City Hotel,0,36.0,2016,August,35,27,3.0,6.0,0.0,0.0,0.0,SC,ESP,Online TA,TA/TO,0,0.0,0.0,A,K,2.0,No Deposit,9,No company,0.0,Transient,89.2,0.0,2.0
 City Hotel,1,44.0,2016,November,47,19,1.0,1.0,1.0,0.0,0.0,SC,DEU,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,87.2,0.0,0.0
 Resort Hotel,1,85.0,2016,June,25,16,1.0,3.0,2.0,2.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,G,G,0.0,No Deposit,240,No company,0.0,Transient,176.0,0.0,0.0
 City Hotel,0,0.0,2016,April,16,16,0.0,1.0,2.0,0.0,0.0,SC,MLI,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,89.0,0.0,1.0
@@ -9080,7 +9080,7 @@ Resort Hotel,0,39.0,2015,July,31,26,2.0,5.0,2.0,1.0,0.0,BB,GBR,Offline TA/TO,TA/
 Resort Hotel,0,117.0,2016,August,32,1,1.0,5.0,2.0,0.0,0.0,HB,ITA,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,240,No company,0.0,Transient,253.0,1.0,1.0
 Resort Hotel,1,156.0,2016,August,32,5,2.0,5.0,3.0,0.0,1.0,BB,PRT,Direct,Direct,0,0.0,0.0,C,C,0.0,No Deposit,No agent,No company,0.0,Transient,187.7,0.0,1.0
 Resort Hotel,0,1.0,2016,May,20,10,0.0,1.0,1.0,0.0,0.0,BB,PRT,Corporate,Corporate,1,0.0,3.0,A,A,0.0,No Deposit,No agent,399,0.0,Transient,56.0,0.0,1.0
-Resort Hotel,0,0.0,2016,March,12,14,0.0,3.0,1.0,0.0,0.0,HB,PRT,Offline TA/TO,TA/TO,1,0.0,0.0,A,I,0.0,No Deposit,196,No company,0.0,Transient,0.0,0.0,0.0
+Resort Hotel,0,0.0,2016,March,12,14,0.0,0.0,1.0,0.0,0.0,HB,PRT,Offline TA/TO,TA/TO,1,0.0,0.0,A,I,0.0,No Deposit,196,No company,0.0,Transient,0.0,0.0,0.0
 City Hotel,0,15.0,2016,February,7,12,1.0,2.0,2.0,0.0,0.0,HB,ESP,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,1.0,No Deposit,83,No company,0.0,Transient,111.8,1.0,0.0
 City Hotel,0,1.0,2016,October,45,31,1.0,0.0,2.0,0.0,0.0,SC,AUS,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,140.0,0.0,0.0
 City Hotel,0,110.0,2017,April,17,27,2.0,3.0,2.0,0.0,0.0,BB,GBR,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,118.8,0.0,1.0
@@ -9711,7 +9711,7 @@ Resort Hotel,0,40.0,2017,February,9,26,2.0,1.0,1.0,0.0,0.0,BB,PRT,Direct,Direct,
 City Hotel,1,25.0,2016,February,7,13,0.0,1.0,2.0,0.0,0.0,BB,FRA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,91.0,0.0,0.0
 City Hotel,0,1.0,2015,October,44,25,2.0,0.0,3.0,0.0,0.0,BB,FRA,Direct,Direct,0,0.0,0.0,A,D,0.0,No Deposit,No agent,No company,0.0,Transient,163.0,0.0,2.0
 Resort Hotel,0,112.0,2017,May,22,28,2.0,1.0,2.0,0.0,0.0,BB,USA,Online TA,TA/TO,0,0.0,0.0,E,E,0.0,No Deposit,240,No company,0.0,Transient,117.0,0.0,1.0
-City Hotel,0,0.0,2015,October,42,14,0.0,1.0,2.0,0.0,0.0,BB,PRT,Direct,Corporate,1,0.0,0.0,A,B,1.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,0.0
+City Hotel,0,0.0,2015,October,42,14,0.0,1.0,0.0,0.0,0.0,BB,PRT,Direct,Corporate,1,0.0,0.0,A,B,1.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,0.0
 City Hotel,0,5.0,2016,May,22,24,0.0,2.0,1.0,0.0,0.0,BB,COL,Corporate,Corporate,0,0.0,0.0,A,A,1.0,No Deposit,No agent,78,0.0,Transient-Party,100.0,0.0,0.0
 City Hotel,1,217.0,2017,June,25,18,1.0,0.0,2.0,0.0,0.0,BB,CN,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,117.0,0.0,0.0
 City Hotel,0,104.0,2016,December,53,25,2.0,1.0,0.0,2.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,B,A,1.0,No Deposit,9,No company,0.0,Transient,91.6,0.0,2.0
@@ -9758,7 +9758,7 @@ Resort Hotel,0,14.0,2016,October,41,3,1.0,2.0,2.0,0.0,0.0,BB,PRT,Offline TA/TO,T
 City Hotel,1,414.0,2015,December,49,5,2.0,1.0,1.0,0.0,0.0,BB,PRT,Groups,TA/TO,0,1.0,0.0,A,A,0.0,Non Refund,1,No company,0.0,Transient,60.0,0.0,0.0
 Resort Hotel,0,142.0,2015,July,31,29,2.0,7.0,2.0,0.0,0.0,BB,IRL,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,156,No company,0.0,Contract,96.3,0.0,1.0
 City Hotel,0,6.0,2015,August,33,13,2.0,6.0,2.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,27,No company,0.0,Transient,57.75,0.0,0.0
-City Hotel,0,2.0,2017,January,4,27,0.0,3.0,2.0,0.0,0.0,BB,RUS,Groups,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient-Party,0.0,0.0,0.0
+City Hotel,0,2.0,2017,January,4,27,0.0,0.0,2.0,0.0,0.0,BB,RUS,Groups,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient-Party,0.0,0.0,0.0
 City Hotel,1,231.0,2017,June,25,22,1.0,3.0,2.0,0.0,0.0,BB,HRV,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,130.5,0.0,2.0
 Resort Hotel,1,137.0,2016,August,34,20,2.0,5.0,2.0,1.0,0.0,HB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,241,No company,0.0,Transient,189.42,0.0,0.0
 City Hotel,0,87.0,2016,May,22,22,2.0,5.0,2.0,0.0,0.0,SC,GBR,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,138,No company,0.0,Transient,85.0,0.0,0.0
@@ -9830,7 +9830,7 @@ Resort Hotel,0,91.0,2017,January,1,6,2.0,2.0,2.0,0.0,0.0,BB,GBR,Online TA,TA/TO,
 City Hotel,1,69.0,2017,July,27,8,0.0,1.0,2.0,0.0,0.0,BB,ESP,Online TA,TA/TO,0,0.0,0.0,E,E,0.0,No Deposit,9,No company,0.0,Transient,180.0,0.0,1.0
 Resort Hotel,0,145.0,2017,June,25,18,1.0,0.0,2.0,0.0,0.0,BB,NZL,Offline TA/TO,TA/TO,0,0.0,0.0,E,E,0.0,No Deposit,171,No company,0.0,Transient,83.7,1.0,0.0
 City Hotel,0,18.0,2016,July,30,17,2.0,1.0,2.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,138,No company,0.0,Transient,85.0,0.0,0.0
-City Hotel,0,0.0,2016,July,28,6,0.0,3.0,3.0,0.0,0.0,BB,PRT,Direct,Direct,1,0.0,0.0,A,C,0.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,0.0
+City Hotel,0,0.0,2016,July,28,6,0.0,0.0,3.0,0.0,0.0,BB,PRT,Direct,Direct,1,0.0,0.0,A,C,0.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,0.0
 City Hotel,0,73.0,2016,May,22,25,0.0,2.0,3.0,0.0,0.0,BB,ESP,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,159.3,0.0,2.0
 Resort Hotel,0,185.0,2016,August,33,13,2.0,2.0,2.0,0.0,0.0,BB,ITA,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,175,No company,0.0,Transient-Party,114.0,0.0,0.0
 City Hotel,0,124.0,2016,May,19,6,1.0,2.0,2.0,0.0,0.0,BB,DEU,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,114.3,0.0,0.0
@@ -9913,7 +9913,7 @@ Resort Hotel,0,11.0,2015,October,43,23,0.0,2.0,1.0,0.0,0.0,BB,ESP,Complementary,
 Resort Hotel,0,1.0,2016,August,32,3,0.0,1.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,E,E,0.0,No Deposit,240,No company,0.0,Transient,199.0,0.0,1.0
 City Hotel,0,91.0,2016,January,1,1,2.0,5.0,2.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,27,No company,0.0,Transient,43.43,0.0,0.0
 Resort Hotel,0,6.0,2016,April,18,30,1.0,1.0,2.0,0.0,0.0,BB,ESP,Online TA,TA/TO,0,0.0,0.0,E,E,0.0,No Deposit,240,No company,0.0,Transient,95.0,0.0,2.0
-City Hotel,0,0.0,2016,November,48,23,0.0,3.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,1,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,0.0,0.0,1.0
+City Hotel,0,0.0,2016,November,48,23,0.0,0.0,0.0,0.0,0.0,BB,PRT,Online TA,TA/TO,1,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,0.0,0.0,1.0
 City Hotel,0,177.0,2016,July,29,10,2.0,1.0,3.0,2.0,0.0,BB,NOR,Direct,Direct,0,0.0,0.0,G,G,0.0,No Deposit,No agent,No company,0.0,Transient,225.9,0.0,0.0
 City Hotel,0,40.0,2017,February,7,12,2.0,3.0,2.0,0.0,0.0,SC,GBR,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,74.8,0.0,0.0
 Resort Hotel,0,5.0,2015,October,41,10,0.0,1.0,2.0,0.0,0.0,BB,ESP,Online TA,TA/TO,0,0.0,0.0,A,E,0.0,No Deposit,240,No company,0.0,Transient,60.3,0.0,1.0
@@ -9975,7 +9975,7 @@ City Hotel,0,46.0,2016,April,17,21,0.0,2.0,2.0,0.0,0.0,BB,BEL,Online TA,TA/TO,0,
 Resort Hotel,1,4.0,2015,August,33,14,0.0,1.0,4.0,0.0,0.0,BB,PRT,Direct,Direct,1,1.0,0.0,G,G,1.0,No Deposit,No agent,No company,0.0,Transient,16.0,0.0,0.0
 City Hotel,0,233.0,2016,September,36,3,1.0,1.0,2.0,0.0,0.0,HB,PRT,Groups,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,1,No company,0.0,Transient-Party,96.0,0.0,1.0
 Resort Hotel,0,28.0,2015,August,35,28,2.0,3.0,3.0,0.0,0.0,BB,GBR,Online TA,TA/TO,0,0.0,0.0,A,A,1.0,No Deposit,241,No company,0.0,Transient,108.34,0.0,1.0
-City Hotel,0,1.0,2016,August,32,3,2.0,5.0,2.0,0.0,0.0,SC,FRA,Online TA,TA/TO,0,0.0,0.0,A,K,4.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,0.0
+City Hotel,0,1.0,2016,August,32,3,2.0,5.0,0.0,0.0,0.0,SC,FRA,Online TA,TA/TO,0,0.0,0.0,A,K,4.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,0.0
 Resort Hotel,0,103.0,2015,October,43,24,2.0,5.0,2.0,0.0,0.0,HB,GBR,Online TA,TA/TO,0,0.0,0.0,E,E,1.0,No Deposit,241,No company,0.0,Transient,76.12,0.0,0.0
 City Hotel,1,92.0,2017,March,11,13,1.0,1.0,2.0,0.0,0.0,SC,CN,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,79.2,0.0,1.0
 City Hotel,0,89.0,2016,December,50,10,1.0,1.0,2.0,0.0,0.0,BB,ITA,Online TA,TA/TO,0,0.0,0.0,A,D,0.0,No Deposit,9,No company,0.0,Transient,104.0,0.0,2.0
@@ -10115,7 +10115,7 @@ Resort Hotel,0,0.0,2016,January,2,4,1.0,0.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0,0
 City Hotel,0,77.0,2016,July,31,26,2.0,7.0,2.0,2.0,0.0,BB,FRA,Direct,Direct,0,0.0,0.0,E,E,1.0,No Deposit,No agent,No company,0.0,Transient,160.7,0.0,2.0
 Resort Hotel,0,2.0,2016,November,46,10,0.0,1.0,2.0,0.0,0.0,BB,SWE,Online TA,TA/TO,0,0.0,0.0,E,E,0.0,No Deposit,240,No company,0.0,Transient-Party,90.0,0.0,1.0
 City Hotel,0,6.0,2015,November,48,22,2.0,1.0,1.0,0.0,0.0,BB,DEU,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,1.0,No Deposit,27,No company,0.0,Transient,37.33,0.0,0.0
-Resort Hotel,0,182.0,2016,April,15,4,0.0,3.0,2.0,1.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,D,I,0.0,No Deposit,156,No company,0.0,Transient,0.0,0.0,1.0
+Resort Hotel,0,182.0,2016,April,15,4,0.0,0.0,2.0,1.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,D,I,0.0,No Deposit,156,No company,0.0,Transient,0.0,0.0,1.0
 City Hotel,0,51.0,2016,March,11,7,1.0,3.0,2.0,0.0,0.0,BB,FRA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,75.95,0.0,1.0
 City Hotel,0,0.0,2017,June,23,7,0.0,1.0,1.0,0.0,0.0,BB,PRT,Aviation,Corporate,1,0.0,2.0,A,A,0.0,No Deposit,No agent,153,0.0,Transient,144.0,0.0,2.0
 Resort Hotel,0,67.0,2015,August,35,23,4.0,6.0,2.0,0.0,0.0,HB,PRT,Direct,Direct,0,0.0,0.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient,137.65,0.0,1.0
@@ -10461,7 +10461,7 @@ City Hotel,0,67.0,2015,September,37,6,2.0,2.0,2.0,0.0,0.0,HB,FRA,Direct,Direct,0
 City Hotel,0,29.0,2017,May,19,10,0.0,2.0,1.0,0.0,0.0,BB,GBR,Groups,TA/TO,0,0.0,0.0,A,A,4.0,No Deposit,39,No company,0.0,Transient-Party,130.0,0.0,0.0
 Resort Hotel,1,75.0,2015,December,53,29,0.0,4.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient,66.83,0.0,1.0
 Resort Hotel,1,241.0,2017,June,22,2,2.0,5.0,2.0,0.0,0.0,BB,IRL,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,240,No company,0.0,Transient,93.6,0.0,1.0
-City Hotel,0,1.0,2016,October,40,1,0.0,3.0,1.0,0.0,0.0,SC,PRT,Online TA,TA/TO,0,0.0,0.0,A,G,0.0,No Deposit,89,No company,0.0,Transient,0.0,0.0,0.0
+City Hotel,0,1.0,2016,October,40,1,0.0,0.0,1.0,0.0,0.0,SC,PRT,Online TA,TA/TO,0,0.0,0.0,A,G,0.0,No Deposit,89,No company,0.0,Transient,0.0,0.0,0.0
 City Hotel,0,151.0,2016,December,53,26,1.0,3.0,3.0,0.0,0.0,HB,FRA,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,164.05,0.0,2.0
 City Hotel,1,45.0,2016,June,27,30,1.0,3.0,2.0,0.0,1.0,BB,CN,Online TA,TA/TO,0,0.0,0.0,A,A,2.0,No Deposit,9,No company,0.0,Transient,126.9,0.0,1.0
 City Hotel,0,17.0,2016,February,9,23,0.0,4.0,2.0,2.0,0.0,BB,GBR,Online TA,TA/TO,0,0.0,0.0,F,F,0.0,No Deposit,9,No company,0.0,Transient,171.0,0.0,0.0
@@ -10514,7 +10514,7 @@ City Hotel,0,137.0,2016,June,24,10,1.0,2.0,2.0,0.0,1.0,BB,PRT,Direct,Direct,0,0.
 City Hotel,1,12.0,2016,September,37,9,0.0,1.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,154.0,0.0,0.0
 City Hotel,0,115.0,2016,May,19,4,1.0,4.0,2.0,0.0,0.0,BB,DEU,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient-Party,99.45,0.0,1.0
 Resort Hotel,0,146.0,2017,March,11,16,4.0,12.0,2.0,0.0,0.0,HB,PRT,Groups,TA/TO,0,0.0,0.0,D,D,3.0,No Deposit,440,No company,0.0,Transient,65.0,0.0,0.0
-City Hotel,0,2.0,2017,March,10,6,0.0,3.0,2.0,0.0,0.0,SC,PRT,Online TA,TA/TO,0,0.0,0.0,D,K,0.0,No Deposit,9,No company,0.0,Transient,0.0,0.0,0.0
+City Hotel,0,2.0,2017,March,10,6,0.0,0.0,0.0,0.0,0.0,SC,PRT,Online TA,TA/TO,0,0.0,0.0,D,K,0.0,No Deposit,9,No company,0.0,Transient,0.0,0.0,0.0
 City Hotel,0,53.0,2015,August,35,24,1.0,1.0,1.0,0.0,0.0,BB,PRT,Groups,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,1,No company,0.0,Transient-Party,0.0,0.0,0.0
 Resort Hotel,0,28.0,2016,February,7,12,0.0,2.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,D,0.0,No Deposit,240,No company,0.0,Transient,58.0,0.0,1.0
 City Hotel,1,195.0,2016,August,35,24,0.0,4.0,2.0,0.0,0.0,SC,IRL,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,89.25,0.0,1.0
@@ -10675,7 +10675,7 @@ City Hotel,1,67.0,2016,September,37,6,0.0,2.0,2.0,0.0,0.0,BB,ESP,Online TA,TA/TO
 Resort Hotel,0,10.0,2017,February,7,12,1.0,0.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient,48.0,0.0,1.0
 Resort Hotel,1,1.0,2015,September,37,9,1.0,4.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient,124.4,0.0,0.0
 City Hotel,0,24.0,2015,September,38,17,0.0,3.0,2.0,0.0,0.0,BB,ESP,Online TA,TA/TO,0,0.0,0.0,A,E,0.0,No Deposit,9,No company,0.0,Contract,117.67,0.0,2.0
-Resort Hotel,0,1.0,2017,June,25,18,2.0,5.0,2.0,0.0,0.0,BB,GBR,Direct,Direct,0,0.0,0.0,A,I,6.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,0.0
+Resort Hotel,0,1.0,2017,June,25,18,2.0,5.0,0.0,0.0,0.0,BB,GBR,Direct,Direct,0,0.0,0.0,A,I,6.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,0.0
 City Hotel,0,157.0,2016,October,41,7,0.0,1.0,3.0,0.0,0.0,BB,BRA,Offline TA/TO,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,86,No company,0.0,Transient,133.6,0.0,0.0
 City Hotel,0,40.0,2015,August,33,15,2.0,2.0,1.0,0.0,0.0,BB,ESP,Groups,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,1,No company,0.0,Transient-Party,60.0,0.0,0.0
 City Hotel,1,482.0,2016,November,45,3,0.0,1.0,1.0,0.0,0.0,BB,PRT,Groups,TA/TO,0,0.0,0.0,A,A,0.0,Non Refund,1,No company,0.0,Transient,51.4,0.0,0.0
@@ -10732,7 +10732,7 @@ City Hotel,0,132.0,2016,June,24,10,2.0,3.0,2.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/T
 City Hotel,0,4.0,2017,August,32,7,1.0,0.0,1.0,0.0,0.0,BB,PRT,Corporate,Corporate,0,0.0,0.0,A,A,0.0,No Deposit,No agent,40,0.0,Transient,67.0,0.0,2.0
 Resort Hotel,0,48.0,2015,August,32,6,2.0,3.0,3.0,0.0,0.0,BB,CHE,Direct,Direct,0,0.0,0.0,A,A,2.0,No Deposit,250,No company,0.0,Transient,183.0,0.0,0.0
 City Hotel,1,329.0,2017,August,34,24,0.0,3.0,2.0,0.0,0.0,SC,DEU,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,101.1,0.0,1.0
-Resort Hotel,0,30.0,2016,July,28,8,0.0,3.0,1.0,0.0,0.0,BB,PRT,Corporate,Corporate,0,0.0,0.0,A,A,0.0,No Deposit,No agent,154,0.0,Transient,0.0,0.0,0.0
+Resort Hotel,0,30.0,2016,July,28,8,0.0,0.0,1.0,0.0,0.0,BB,PRT,Corporate,Corporate,0,0.0,0.0,A,A,0.0,No Deposit,No agent,154,0.0,Transient,0.0,0.0,0.0
 City Hotel,1,74.0,2015,November,48,28,2.0,1.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,1.0,0.0,D,D,1.0,No Deposit,9,No company,0.0,Contract,81.9,0.0,1.0
 Resort Hotel,0,16.0,2016,February,9,27,1.0,1.0,2.0,0.0,0.0,BB,ESP,Online TA,TA/TO,0,0.0,0.0,A,D,0.0,No Deposit,240,No company,0.0,Transient,48.0,0.0,1.0
 Resort Hotel,0,78.0,2015,July,28,10,2.0,5.0,2.0,0.0,0.0,HB,PRT,Online TA,TA/TO,0,0.0,0.0,E,E,1.0,No Deposit,240,No company,0.0,Transient,144.43,1.0,2.0
@@ -10817,7 +10817,7 @@ City Hotel,0,56.0,2015,December,53,30,1.0,4.0,2.0,0.0,0.0,SC,ESP,Online TA,TA/TO
 City Hotel,1,79.0,2017,April,15,9,2.0,2.0,2.0,0.0,0.0,SC,IRL,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,99.0,0.0,2.0
 Resort Hotel,0,15.0,2017,August,32,6,2.0,4.0,2.0,0.0,0.0,BB,ESP,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient,214.0,0.0,3.0
 Resort Hotel,0,364.0,2016,October,42,12,1.0,4.0,1.0,0.0,0.0,BB,GBR,Groups,Corporate,0,0.0,0.0,A,A,2.0,No Deposit,No agent,223,0.0,Transient-Party,64.8,0.0,0.0
-City Hotel,0,110.0,2015,July,30,25,2.0,2.0,2.0,0.0,0.0,HB,ITA,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,2.0,No Deposit,17,No company,0.0,Transient-Party,0.0,0.0,0.0
+City Hotel,0,110.0,2015,July,30,25,2.0,2.0,0.0,0.0,0.0,HB,ITA,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,2.0,No Deposit,17,No company,0.0,Transient-Party,0.0,0.0,0.0
 City Hotel,0,11.0,2017,May,22,28,1.0,0.0,2.0,0.0,0.0,BB,PRT,Complementary,Direct,0,0.0,0.0,A,D,0.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,1.0
 City Hotel,1,317.0,2017,June,23,10,2.0,2.0,2.0,2.0,0.0,BB,SVN,Online TA,TA/TO,0,0.0,0.0,F,F,0.0,No Deposit,9,No company,0.0,Transient,181.8,0.0,1.0
 Resort Hotel,0,153.0,2016,July,32,31,2.0,4.0,2.0,1.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,A,A,0.0,No Deposit,250,No company,0.0,Transient-Party,166.5,1.0,0.0
@@ -10866,7 +10866,7 @@ City Hotel,0,1.0,2017,March,9,2,0.0,1.0,1.0,0.0,0.0,BB,DEU,Online TA,TA/TO,0,0.0
 Resort Hotel,1,12.0,2016,July,29,12,0.0,2.0,2.0,0.0,0.0,BB,ESP,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,240,No company,0.0,Transient,184.0,0.0,0.0
 Resort Hotel,0,11.0,2016,July,31,30,2.0,5.0,3.0,0.0,0.0,FB,ESP,Direct,Direct,0,0.0,0.0,D,D,1.0,No Deposit,250,No company,0.0,Transient,340.71,0.0,0.0
 City Hotel,0,29.0,2017,June,24,11,1.0,0.0,2.0,0.0,0.0,SC,USA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,120.0,0.0,1.0
-City Hotel,0,0.0,2016,October,41,5,0.0,3.0,2.0,0.0,0.0,SC,PRT,Online TA,TA/TO,1,0.0,0.0,A,K,0.0,No Deposit,9,No company,0.0,Transient,0.0,0.0,1.0
+City Hotel,0,0.0,2016,October,41,5,0.0,0.0,2.0,0.0,0.0,SC,PRT,Online TA,TA/TO,1,0.0,0.0,A,K,0.0,No Deposit,9,No company,0.0,Transient,0.0,0.0,1.0
 City Hotel,1,123.0,2016,August,33,11,0.0,3.0,2.0,1.0,0.0,BB,ESP,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,139.5,0.0,2.0
 Resort Hotel,0,54.0,2016,July,32,31,2.0,3.0,2.0,0.0,0.0,BB,GBR,Online TA,TA/TO,0,0.0,0.0,F,F,0.0,No Deposit,241,No company,0.0,Transient,168.98,0.0,1.0
 City Hotel,0,21.0,2015,October,41,7,0.0,1.0,1.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,6,No company,0.0,Transient,77.0,0.0,1.0
@@ -11363,7 +11363,7 @@ Resort Hotel,0,85.0,2017,August,32,10,2.0,5.0,2.0,0.0,0.0,HB,PRT,Online TA,TA/TO
 Resort Hotel,0,226.0,2017,March,12,25,2.0,2.0,2.0,0.0,0.0,BB,IRL,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,314,No company,0.0,Transient-Party,30.24,0.0,1.0
 City Hotel,0,101.0,2017,April,16,20,0.0,3.0,2.0,0.0,0.0,BB,GBR,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,139.5,0.0,0.0
 Resort Hotel,0,2.0,2015,October,43,21,0.0,1.0,1.0,0.0,0.0,BB,PRT,Corporate,Corporate,1,0.0,5.0,A,A,0.0,No Deposit,No agent,270,0.0,Transient,48.0,0.0,0.0
-City Hotel,0,57.0,2016,April,14,1,0.0,3.0,3.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,D,D,1.0,No Deposit,9,No company,0.0,Transient,0.0,0.0,2.0
+City Hotel,0,57.0,2016,April,14,1,0.0,0.0,3.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,D,D,1.0,No Deposit,9,No company,0.0,Transient,0.0,0.0,2.0
 City Hotel,1,25.0,2017,April,18,30,4.0,8.0,1.0,0.0,0.0,SC,AGO,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,150.42,0.0,0.0
 Resort Hotel,1,41.0,2015,August,35,23,2.0,3.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient,164.4,0.0,0.0
 City Hotel,1,30.0,2017,May,21,22,1.0,1.0,1.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient-Party,144.0,0.0,0.0
@@ -11378,7 +11378,7 @@ City Hotel,0,0.0,2016,February,8,20,0.0,1.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0,0
 City Hotel,0,81.0,2016,February,9,24,0.0,3.0,3.0,0.0,0.0,BB,IRL,Offline TA/TO,TA/TO,0,0.0,0.0,A,D,0.0,No Deposit,22,No company,0.0,Transient,92.1,0.0,0.0
 Resort Hotel,1,9.0,2015,October,43,24,2.0,1.0,2.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,171,No company,0.0,Transient,54.0,0.0,0.0
 Resort Hotel,1,0.0,2017,February,9,27,1.0,1.0,1.0,0.0,0.0,BB,PRT,Corporate,Corporate,1,0.0,10.0,A,D,0.0,No Deposit,No agent,380,0.0,Transient,35.0,0.0,0.0
-Resort Hotel,0,11.0,2016,January,5,26,0.0,3.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,I,0.0,No Deposit,240,No company,0.0,Transient-Party,0.0,0.0,2.0
+Resort Hotel,0,11.0,2016,January,5,26,0.0,0.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,I,0.0,No Deposit,240,No company,0.0,Transient-Party,0.0,0.0,2.0
 City Hotel,1,177.0,2017,July,27,4,2.0,5.0,2.0,0.0,0.0,SC,GBR,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,89.1,0.0,0.0
 Resort Hotel,1,110.0,2016,January,2,9,2.0,1.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient,36.45,0.0,0.0
 City Hotel,0,6.0,2016,November,48,23,0.0,2.0,1.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,53,No company,0.0,Transient-Party,75.0,0.0,0.0
@@ -11432,7 +11432,7 @@ City Hotel,0,106.0,2017,July,29,19,0.0,1.0,3.0,0.0,0.0,BB,BRA,Online TA,TA/TO,0,
 Resort Hotel,0,1.0,2017,April,16,18,0.0,1.0,2.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,D,0.0,No Deposit,330,No company,0.0,Transient-Party,50.0,0.0,1.0
 Resort Hotel,0,39.0,2016,November,45,1,0.0,2.0,2.0,0.0,0.0,BB,ESP,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient-Party,37.8,0.0,3.0
 City Hotel,0,61.0,2016,November,47,17,0.0,3.0,2.0,0.0,0.0,SC,FRA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,79.2,0.0,1.0
-City Hotel,0,0.0,2016,April,18,29,0.0,3.0,1.0,0.0,0.0,BB,PRT,Direct,Direct,1,0.0,0.0,B,B,1.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,0.0
+City Hotel,0,0.0,2016,April,18,29,0.0,0.0,1.0,0.0,0.0,BB,PRT,Direct,Direct,1,0.0,0.0,B,B,1.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,0.0
 Resort Hotel,0,0.0,2016,May,19,2,1.0,0.0,2.0,0.0,0.0,BB,BRA,Direct,Direct,0,0.0,0.0,A,B,0.0,No Deposit,No agent,No company,0.0,Transient,79.0,1.0,0.0
 City Hotel,1,61.0,2016,August,34,17,0.0,2.0,3.0,0.0,0.0,BB,GBR,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,168.3,0.0,0.0
 City Hotel,0,88.0,2017,July,29,20,0.0,1.0,2.0,1.0,0.0,BB,CHE,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,159.0,0.0,2.0
@@ -11509,7 +11509,7 @@ Resort Hotel,0,26.0,2016,March,13,20,2.0,3.0,2.0,0.0,0.0,BB,GBR,Online TA,TA/TO,
 City Hotel,0,0.0,2015,August,35,24,1.0,2.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,B,B,1.0,No Deposit,No agent,No company,0.0,Transient-Party,67.5,0.0,0.0
 City Hotel,0,15.0,2016,May,23,31,0.0,3.0,2.0,0.0,0.0,SC,TUR,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,109.0,0.0,1.0
 City Hotel,0,5.0,2015,December,50,8,0.0,1.0,2.0,0.0,0.0,SC,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,84.0,1.0,1.0
-Resort Hotel,0,0.0,2016,December,51,14,0.0,3.0,1.0,0.0,0.0,BB,Unknown,Corporate,Corporate,1,0.0,0.0,A,A,0.0,No Deposit,No agent,178,0.0,Transient,0.0,0.0,0.0
+Resort Hotel,0,0.0,2016,December,51,14,0.0,0.0,1.0,0.0,0.0,BB,Unknown,Corporate,Corporate,1,0.0,0.0,A,A,0.0,No Deposit,No agent,178,0.0,Transient,0.0,0.0,0.0
 Resort Hotel,0,226.0,2016,September,37,4,2.0,5.0,2.0,0.0,0.0,HB,GBR,Offline TA/TO,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,40,No company,0.0,Contract,96.0,0.0,0.0
 Resort Hotel,0,221.0,2015,October,41,10,1.0,1.0,1.0,0.0,0.0,HB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,208,No company,0.0,Transient-Party,64.0,0.0,0.0
 City Hotel,1,96.0,2016,September,40,27,0.0,3.0,2.0,0.0,0.0,BB,CHN,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,122.31,0.0,1.0
@@ -11674,7 +11674,7 @@ Resort Hotel,0,12.0,2017,March,10,5,2.0,2.0,2.0,0.0,0.0,BB,GBR,Offline TA/TO,TA/
 City Hotel,1,17.0,2016,February,7,13,0.0,1.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,D,D,0.0,No Deposit,14,No company,0.0,Transient,95.0,0.0,2.0
 Resort Hotel,1,64.0,2017,August,34,20,2.0,2.0,2.0,0.0,0.0,BB,GBR,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,240,No company,0.0,Transient,250.0,0.0,1.0
 Resort Hotel,0,0.0,2015,August,31,1,0.0,1.0,2.0,0.0,0.0,BB,Unknown,Direct,Direct,0,0.0,1.0,G,G,0.0,No Deposit,No agent,No company,0.0,Transient,200.0,1.0,1.0
-City Hotel,0,0.0,2016,October,44,29,0.0,3.0,1.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,1,0.0,3.0,A,D,0.0,No Deposit,94,No company,0.0,Transient,0.0,0.0,1.0
+City Hotel,0,0.0,2016,October,44,29,0.0,0.0,1.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,1,0.0,3.0,A,D,0.0,No Deposit,94,No company,0.0,Transient,0.0,0.0,1.0
 City Hotel,0,217.0,2017,August,31,4,1.0,2.0,2.0,0.0,0.0,BB,BEL,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,180.0,0.0,0.0
 Resort Hotel,0,4.0,2016,January,3,11,1.0,1.0,1.0,0.0,0.0,BB,PRT,Direct,Direct,1,0.0,2.0,A,A,1.0,No Deposit,No agent,338,0.0,Transient,44.0,1.0,0.0
 Resort Hotel,1,23.0,2016,March,12,19,2.0,3.0,2.0,0.0,0.0,HB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient,80.0,0.0,1.0
@@ -11954,7 +11954,7 @@ Resort Hotel,1,95.0,2017,February,6,6,1.0,1.0,2.0,0.0,0.0,BB,FRA,Online TA,TA/TO
 City Hotel,1,14.0,2017,July,30,23,2.0,1.0,1.0,0.0,0.0,BB,ITA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,136.0,0.0,1.0
 Resort Hotel,1,216.0,2017,August,32,7,1.0,4.0,2.0,0.0,0.0,HB,ITA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient,198.0,0.0,0.0
 Resort Hotel,1,209.0,2017,July,27,8,2.0,5.0,2.0,1.0,0.0,BB,ROU,Direct,Direct,0,0.0,0.0,A,A,0.0,No Deposit,250,No company,0.0,Transient,127.24,0.0,0.0
-Resort Hotel,0,321.0,2017,June,26,27,0.0,3.0,2.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,I,0.0,No Deposit,40,No company,0.0,Contract,0.0,0.0,0.0
+Resort Hotel,0,321.0,2017,June,26,27,0.0,0.0,2.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,I,0.0,No Deposit,40,No company,0.0,Contract,0.0,0.0,0.0
 City Hotel,1,31.0,2016,July,30,18,1.0,3.0,3.0,0.0,0.0,HB,FRA,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,210.6,0.0,1.0
 Resort Hotel,0,42.0,2015,December,53,30,0.0,3.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,E,F,0.0,No Deposit,No agent,No company,0.0,Transient,192.33,0.0,0.0
 Resort Hotel,1,51.0,2015,July,28,10,2.0,3.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,E,E,0.0,No Deposit,240,No company,0.0,Transient,123.0,0.0,0.0
@@ -12064,7 +12064,7 @@ City Hotel,0,6.0,2017,June,22,2,1.0,2.0,2.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,1
 Resort Hotel,0,27.0,2017,March,10,8,0.0,3.0,2.0,0.0,0.0,BB,GBR,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,240,No company,0.0,Transient,68.0,1.0,1.0
 City Hotel,0,27.0,2017,June,24,12,1.0,3.0,1.0,0.0,0.0,BB,FRA,Online TA,TA/TO,0,0.0,0.0,A,A,1.0,No Deposit,9,No company,0.0,Transient,131.75,0.0,1.0
 City Hotel,0,34.0,2017,July,30,24,1.0,0.0,2.0,0.0,0.0,SC,GBR,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,140.0,0.0,1.0
-Resort Hotel,0,0.0,2016,August,32,1,0.0,3.0,2.0,1.0,0.0,HB,PRT,Online TA,TA/TO,1,0.0,0.0,A,I,0.0,No Deposit,242,No company,0.0,Transient,0.0,0.0,0.0
+Resort Hotel,0,0.0,2016,August,32,1,0.0,0.0,2.0,1.0,0.0,HB,PRT,Online TA,TA/TO,1,0.0,0.0,A,I,0.0,No Deposit,242,No company,0.0,Transient,0.0,0.0,0.0
 City Hotel,0,71.0,2016,November,45,3,0.0,3.0,2.0,0.0,0.0,BB,FRA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,7,No company,0.0,Transient,68.47,0.0,1.0
 City Hotel,0,21.0,2016,September,40,29,0.0,1.0,2.0,0.0,0.0,SC,BRA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,7,No company,0.0,Transient,99.33,0.0,1.0
 City Hotel,1,94.0,2017,July,30,28,3.0,7.0,2.0,0.0,0.0,HB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,42,No company,0.0,Transient,146.4,0.0,0.0
@@ -12222,7 +12222,7 @@ City Hotel,1,105.0,2017,May,22,29,1.0,2.0,2.0,0.0,0.0,SC,GBR,Online TA,TA/TO,0,0
 City Hotel,0,59.0,2016,September,36,1,0.0,2.0,3.0,0.0,0.0,BB,FRA,Online TA,TA/TO,0,0.0,0.0,D,F,0.0,No Deposit,9,No company,0.0,Transient,142.2,0.0,0.0
 City Hotel,1,206.0,2016,October,41,6,2.0,5.0,2.0,0.0,0.0,BB,DEU,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,102.85,0.0,0.0
 City Hotel,1,90.0,2015,July,28,7,5.0,15.0,1.0,0.0,0.0,SC,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,11,No company,0.0,Transient,48.6,0.0,0.0
-Resort Hotel,0,0.0,2016,November,46,9,0.0,3.0,2.0,0.0,0.0,HB,GBR,Online TA,TA/TO,1,0.0,0.0,F,I,0.0,No Deposit,241,No company,0.0,Transient,0.0,0.0,2.0
+Resort Hotel,0,0.0,2016,November,46,9,0.0,0.0,2.0,0.0,0.0,HB,GBR,Online TA,TA/TO,1,0.0,0.0,F,I,0.0,No Deposit,241,No company,0.0,Transient,0.0,0.0,2.0
 Resort Hotel,0,119.0,2015,August,32,7,0.0,2.0,2.0,0.0,0.0,BB,Unknown,Online TA,TA/TO,0,0.0,1.0,E,E,0.0,No Deposit,240,No company,0.0,Transient,164.0,1.0,2.0
 Resort Hotel,0,165.0,2017,July,29,22,2.0,5.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,1,0.0,1.0,A,A,0.0,No Deposit,250,No company,0.0,Transient,139.5,0.0,0.0
 City Hotel,0,2.0,2017,June,25,20,0.0,3.0,2.0,0.0,0.0,BB,NLD,Direct,Direct,0,0.0,0.0,G,G,0.0,No Deposit,14,No company,0.0,Transient,333.67,0.0,0.0
@@ -12333,7 +12333,7 @@ Resort Hotel,0,105.0,2016,June,25,16,2.0,4.0,2.0,2.0,0.0,SC,PRT,Direct,Direct,0,
 Resort Hotel,0,171.0,2016,July,27,2,2.0,5.0,2.0,0.0,0.0,HB,GBR,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,241,No company,0.0,Transient,94.94,0.0,3.0
 Resort Hotel,0,0.0,2017,July,27,6,0.0,1.0,2.0,0.0,0.0,BB,CN,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,241,No company,0.0,Transient,96.0,0.0,1.0
 City Hotel,0,0.0,2017,July,27,3,1.0,0.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,118.0,0.0,1.0
-Resort Hotel,0,0.0,2016,May,19,2,0.0,3.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,1,0.0,0.0,D,I,0.0,No Deposit,240,No company,0.0,Transient,0.0,0.0,0.0
+Resort Hotel,0,0.0,2016,May,19,2,0.0,0.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,1,0.0,0.0,D,I,0.0,No Deposit,240,No company,0.0,Transient,0.0,0.0,0.0
 Resort Hotel,0,7.0,2016,April,18,25,1.0,1.0,2.0,0.0,0.0,BB,ESP,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient,65.0,0.0,1.0
 Resort Hotel,0,16.0,2016,June,23,4,1.0,1.0,3.0,1.0,0.0,BB,POL,Online TA,TA/TO,0,0.0,0.0,H,H,0.0,No Deposit,240,No company,0.0,Transient,186.0,1.0,0.0
 City Hotel,1,178.0,2016,August,33,10,0.0,4.0,2.0,0.0,0.0,SC,BEL,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,89.25,0.0,0.0
@@ -12413,7 +12413,7 @@ City Hotel,0,8.0,2016,November,47,15,0.0,2.0,2.0,0.0,0.0,BB,ITA,Direct,Direct,0,
 City Hotel,1,182.0,2016,August,33,10,2.0,7.0,2.0,0.0,0.0,BB,FRA,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,112.2,0.0,2.0
 Resort Hotel,0,36.0,2015,July,27,2,1.0,3.0,3.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,241,No company,0.0,Transient,108.8,0.0,1.0
 City Hotel,0,193.0,2017,July,29,20,0.0,2.0,3.0,0.0,0.0,HB,USA,Online TA,TA/TO,0,0.0,0.0,E,E,0.0,No Deposit,9,No company,0.0,Transient,188.1,0.0,2.0
-City Hotel,0,0.0,2016,January,2,9,0.0,3.0,2.0,0.0,0.0,SC,PRT,Direct,Direct,1,0.0,0.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,0.0
+City Hotel,0,0.0,2016,January,2,9,0.0,0.0,2.0,0.0,0.0,SC,PRT,Direct,Direct,1,0.0,0.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,0.0
 Resort Hotel,0,11.0,2015,December,50,7,1.0,4.0,2.0,0.0,0.0,BB,ESP,Offline TA/TO,TA/TO,0,0.0,0.0,A,D,0.0,No Deposit,6,No company,0.0,Transient,26.0,0.0,0.0
 City Hotel,1,17.0,2016,June,25,13,1.0,3.0,2.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,1.0,No Deposit,118,No company,0.0,Transient,95.0,0.0,0.0
 Resort Hotel,0,211.0,2016,May,20,14,1.0,1.0,1.0,0.0,0.0,HB,DEU,Groups,TA/TO,0,0.0,0.0,A,A,1.0,No Deposit,298,No company,0.0,Transient-Party,54.5,0.0,0.0
@@ -12491,8 +12491,8 @@ Resort Hotel,1,60.0,2016,March,13,25,2.0,5.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,
 Resort Hotel,1,78.0,2015,September,37,9,2.0,7.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,242,No company,0.0,Transient,92.67,0.0,1.0
 City Hotel,0,4.0,2016,July,29,16,0.0,1.0,2.0,0.0,0.0,SC,BEL,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,139.0,0.0,1.0
 Resort Hotel,1,46.0,2016,March,12,15,0.0,1.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,2.0,No Deposit,240,No company,0.0,Transient,56.0,0.0,1.0
-City Hotel,0,1.0,2016,November,47,18,1.0,2.0,2.0,0.0,0.0,SC,FRA,Online TA,TA/TO,0,0.0,0.0,A,K,1.0,No Deposit,9,No company,0.0,Transient,92.67,0.0,2.0
-Resort Hotel,0,33.0,2015,August,34,19,0.0,3.0,3.0,0.0,0.0,HB,PRT,Online TA,TA/TO,0,0.0,0.0,D,A,0.0,No Deposit,242,No company,0.0,Transient,0.0,0.0,1.0
+City Hotel,0,1.0,2016,November,47,18,1.0,2.0,0.0,0.0,0.0,SC,FRA,Online TA,TA/TO,0,0.0,0.0,A,K,1.0,No Deposit,9,No company,0.0,Transient,92.67,0.0,2.0
+Resort Hotel,0,33.0,2015,August,34,19,0.0,0.0,3.0,0.0,0.0,HB,PRT,Online TA,TA/TO,0,0.0,0.0,D,A,0.0,No Deposit,242,No company,0.0,Transient,0.0,0.0,1.0
 City Hotel,0,4.0,2017,February,9,26,2.0,0.0,2.0,0.0,0.0,SC,ESP,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,97.0,0.0,1.0
 City Hotel,0,1.0,2016,April,15,4,1.0,0.0,2.0,0.0,0.0,BB,FRA,Direct,Direct,0,0.0,0.0,D,D,0.0,No Deposit,No agent,No company,0.0,Transient,112.0,0.0,0.0
 City Hotel,1,80.0,2016,September,40,26,1.0,2.0,2.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,21,No company,0.0,Transient-Party,75.0,0.0,0.0
@@ -12532,7 +12532,7 @@ Resort Hotel,0,65.0,2015,September,36,3,2.0,8.0,2.0,0.0,0.0,BB,IRL,Offline TA/TO
 City Hotel,0,153.0,2016,June,23,4,2.0,1.0,2.0,0.0,0.0,BB,FRA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,115.2,1.0,1.0
 City Hotel,0,0.0,2015,November,45,5,0.0,1.0,1.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,2,No company,0.0,Transient,0.0,0.0,1.0
 City Hotel,0,151.0,2016,January,4,19,0.0,2.0,2.0,0.0,0.0,BB,ESP,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,4.0,No Deposit,19,No company,63.0,Transient-Party,86.5,0.0,0.0
-City Hotel,0,88.0,2016,October,41,7,6.0,16.0,2.0,0.0,0.0,SC,POL,Corporate,Corporate,0,0.0,0.0,A,K,7.0,No Deposit,193,No company,0.0,Transient-Party,0.0,0.0,1.0
+City Hotel,0,88.0,2016,October,41,7,6.0,16.0,0.0,0.0,0.0,SC,POL,Corporate,Corporate,0,0.0,0.0,A,K,7.0,No Deposit,193,No company,0.0,Transient-Party,0.0,0.0,1.0
 City Hotel,1,86.0,2017,May,19,7,2.0,3.0,2.0,0.0,0.0,BB,FRA,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,135.0,0.0,0.0
 City Hotel,0,36.0,2016,November,47,14,1.0,4.0,2.0,0.0,0.0,BB,FRA,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,96.9,0.0,3.0
 Resort Hotel,0,284.0,2017,March,12,21,2.0,5.0,2.0,0.0,0.0,BB,GBR,Groups,Direct,1,0.0,4.0,D,D,0.0,No Deposit,273,No company,43.0,Transient-Party,45.51,0.0,0.0
@@ -12768,7 +12768,7 @@ Resort Hotel,0,112.0,2016,May,21,19,2.0,5.0,2.0,0.0,0.0,BB,GBR,Offline TA/TO,TA/
 Resort Hotel,0,3.0,2015,October,44,30,0.0,2.0,2.0,0.0,0.0,BB,PRT,Groups,Direct,0,0.0,0.0,A,D,0.0,No Deposit,No agent,No company,0.0,Transient,36.0,0.0,1.0
 Resort Hotel,0,113.0,2017,May,19,7,4.0,7.0,2.0,0.0,0.0,BB,GBR,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,40,No company,0.0,Contract,40.95,0.0,2.0
 Resort Hotel,0,23.0,2016,November,48,21,1.0,5.0,2.0,0.0,0.0,BB,ESP,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,240,No company,0.0,Transient,62.0,1.0,1.0
-Resort Hotel,0,285.0,2015,October,42,13,0.0,3.0,2.0,0.0,0.0,BB,GBR,Groups,Corporate,0,0.0,0.0,A,I,1.0,No Deposit,No agent,223,0.0,Transient-Party,0.0,0.0,0.0
+Resort Hotel,0,285.0,2015,October,42,13,0.0,0.0,2.0,0.0,0.0,BB,GBR,Groups,Corporate,0,0.0,0.0,A,I,1.0,No Deposit,No agent,223,0.0,Transient-Party,0.0,0.0,0.0
 Resort Hotel,0,0.0,2016,April,17,18,1.0,0.0,1.0,0.0,0.0,BB,PRT,Direct,Direct,1,0.0,1.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient,58.5,0.0,0.0
 City Hotel,1,166.0,2016,July,31,24,2.0,2.0,1.0,0.0,0.0,HB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,6,No company,0.0,Transient-Party,85.01,0.0,0.0
 City Hotel,0,7.0,2017,April,15,13,0.0,2.0,2.0,0.0,0.0,SC,ESP,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,160.0,0.0,2.0
@@ -12793,7 +12793,7 @@ City Hotel,0,27.0,2016,March,11,6,2.0,3.0,2.0,0.0,0.0,BB,FRA,Offline TA/TO,TA/TO
 Resort Hotel,0,153.0,2017,April,15,12,0.0,4.0,2.0,0.0,0.0,BB,ESP,Online TA,TA/TO,0,0.0,0.0,E,E,0.0,No Deposit,240,No company,0.0,Transient,90.0,0.0,2.0
 Resort Hotel,1,1.0,2017,February,8,21,0.0,5.0,2.0,0.0,0.0,BB,PRT,Groups,Direct,0,0.0,0.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient-Party,42.0,0.0,0.0
 City Hotel,0,96.0,2016,July,29,12,0.0,4.0,3.0,0.0,0.0,HB,FRA,Online TA,TA/TO,0,0.0,0.0,D,A,0.0,No Deposit,9,No company,0.0,Transient,189.0,0.0,2.0
-City Hotel,0,165.0,2016,October,44,28,0.0,1.0,2.0,0.0,0.0,BB,DEU,Offline TA/TO,TA/TO,0,0.0,1.0,A,K,3.0,No Deposit,21,No company,92.0,Transient-Party,0.0,0.0,0.0
+City Hotel,0,165.0,2016,October,44,28,0.0,1.0,0.0,0.0,0.0,BB,DEU,Offline TA/TO,TA/TO,0,0.0,1.0,A,K,3.0,No Deposit,21,No company,92.0,Transient-Party,0.0,0.0,0.0
 Resort Hotel,0,0.0,2016,October,44,28,0.0,1.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,E,E,0.0,No Deposit,250,No company,0.0,Transient,85.0,0.0,0.0
 Resort Hotel,0,9.0,2016,November,46,6,2.0,2.0,2.0,0.0,0.0,HB,ESP,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,No agent,No company,0.0,Transient,70.56,0.0,1.0
 City Hotel,1,159.0,2017,July,28,15,2.0,3.0,1.0,0.0,0.0,BB,FRA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,98.1,0.0,0.0
@@ -12961,7 +12961,7 @@ Resort Hotel,0,336.0,2016,September,38,15,1.0,3.0,2.0,0.0,0.0,BB,GBR,Groups,Dire
 City Hotel,0,1.0,2016,May,20,9,1.0,1.0,2.0,0.0,0.0,SC,CRI,Online TA,TA/TO,0,0.0,0.0,A,A,3.0,No Deposit,9,No company,0.0,Transient,89.0,0.0,0.0
 City Hotel,0,12.0,2016,August,33,13,2.0,1.0,3.0,0.0,0.0,BB,ESP,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,200.0,1.0,1.0
 City Hotel,1,450.0,2017,July,28,11,0.0,1.0,2.0,0.0,0.0,BB,PRT,Groups,TA/TO,0,0.0,0.0,A,A,0.0,Non Refund,229,No company,0.0,Transient,90.0,0.0,0.0
-City Hotel,0,33.0,2017,May,19,9,0.0,1.0,2.0,0.0,0.0,SC,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,E,G,3.0,No Deposit,87,No company,0.0,Transient,200.0,0.0,0.0
+City Hotel,0,33.0,2017,May,19,9,0.0,1.0,0.0,0.0,0.0,SC,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,E,G,3.0,No Deposit,87,No company,0.0,Transient,200.0,0.0,0.0
 Resort Hotel,0,117.0,2016,February,9,22,3.0,7.0,1.0,0.0,0.0,BB,GBR,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,2,No company,0.0,Contract,24.5,0.0,1.0
 Resort Hotel,0,213.0,2016,September,38,16,0.0,1.0,2.0,0.0,1.0,BB,NLD,Direct,Direct,0,0.0,0.0,F,F,1.0,No Deposit,250,No company,0.0,Transient,132.9,1.0,1.0
 City Hotel,0,11.0,2016,November,47,18,0.0,2.0,2.0,0.0,0.0,SC,ITA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,104.0,1.0,1.0
@@ -13200,7 +13200,7 @@ City Hotel,0,70.0,2016,January,5,27,2.0,5.0,2.0,0.0,0.0,BB,DEU,Offline TA/TO,TA/
 City Hotel,0,170.0,2016,August,33,10,2.0,5.0,2.0,0.0,0.0,BB,GBR,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,22,No company,0.0,Transient,72.25,0.0,0.0
 Resort Hotel,0,128.0,2016,July,28,7,3.0,8.0,2.0,0.0,0.0,HB,PRT,Direct,Direct,1,1.0,7.0,E,E,1.0,No Deposit,No agent,No company,0.0,Transient,112.5,1.0,4.0
 Resort Hotel,0,98.0,2016,May,19,2,1.0,4.0,2.0,0.0,0.0,BB,GBR,Offline TA/TO,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,40,No company,0.0,Contract,48.75,0.0,1.0
-Resort Hotel,0,60.0,2016,October,41,5,0.0,3.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,I,0.0,No Deposit,240,No company,0.0,Transient,0.0,0.0,1.0
+Resort Hotel,0,60.0,2016,October,41,5,0.0,0.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,I,0.0,No Deposit,240,No company,0.0,Transient,0.0,0.0,1.0
 City Hotel,1,170.0,2017,August,32,8,0.0,4.0,2.0,0.0,0.0,BB,FRA,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,175.5,0.0,0.0
 City Hotel,1,34.0,2017,July,28,11,0.0,2.0,2.0,0.0,0.0,BB,FRA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,140.0,0.0,2.0
 Resort Hotel,0,2.0,2016,December,50,4,2.0,0.0,2.0,0.0,0.0,BB,ESP,Online TA,TA/TO,0,0.0,0.0,D,E,0.0,No Deposit,240,No company,0.0,Transient,80.5,1.0,1.0
@@ -13291,7 +13291,7 @@ City Hotel,1,13.0,2017,March,12,20,1.0,3.0,2.0,0.0,0.0,BB,FRA,Online TA,TA/TO,0,
 Resort Hotel,0,61.0,2015,August,34,18,4.0,13.0,2.0,0.0,0.0,BB,ARG,Offline TA/TO,TA/TO,0,0.0,0.0,E,E,0.0,No Deposit,66,No company,0.0,Transient,102.0,0.0,0.0
 City Hotel,1,247.0,2017,June,23,5,1.0,2.0,2.0,0.0,0.0,SC,GBR,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,107.1,0.0,1.0
 City Hotel,0,50.0,2016,December,49,3,2.0,2.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,1.0,No Deposit,7,No company,0.0,Transient,68.07,0.0,1.0
-City Hotel,0,1.0,2017,February,7,12,5.0,10.0,2.0,0.0,0.0,SC,GBR,Online TA,TA/TO,0,0.0,0.0,D,K,8.0,No Deposit,9,No company,0.0,Transient,35.81,0.0,0.0
+City Hotel,0,1.0,2017,February,7,12,5.0,10.0,0.0,0.0,0.0,SC,GBR,Online TA,TA/TO,0,0.0,0.0,D,K,8.0,No Deposit,9,No company,0.0,Transient,35.81,0.0,0.0
 City Hotel,1,248.0,2017,February,7,14,0.0,5.0,1.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,7,No company,0.0,Transient,80.75,0.0,0.0
 Resort Hotel,0,322.0,2017,August,32,7,1.0,3.0,3.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient,180.75,0.0,1.0
 City Hotel,0,14.0,2016,June,27,26,1.0,0.0,2.0,0.0,0.0,BB,HUN,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,101.0,0.0,1.0
@@ -13546,7 +13546,7 @@ City Hotel,0,9.0,2017,July,28,12,0.0,4.0,2.0,2.0,0.0,BB,FRA,Online TA,TA/TO,0,0.
 City Hotel,0,71.0,2016,March,12,14,1.0,4.0,2.0,0.0,0.0,BB,FRA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,7,No company,0.0,Transient,58.25,0.0,1.0
 Resort Hotel,1,24.0,2016,July,31,25,1.0,0.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,E,E,0.0,No Deposit,196,No company,0.0,Transient,209.0,0.0,0.0
 City Hotel,0,2.0,2016,January,2,4,1.0,3.0,2.0,0.0,0.0,SC,ITA,Online TA,TA/TO,0,0.0,0.0,A,D,0.0,No Deposit,9,No company,0.0,Transient,75.0,0.0,0.0
-Resort Hotel,0,0.0,2016,December,51,14,0.0,3.0,1.0,0.0,0.0,BB,Unknown,Corporate,Corporate,0,0.0,1.0,A,A,0.0,No Deposit,No agent,178,0.0,Transient,0.0,0.0,0.0
+Resort Hotel,0,0.0,2016,December,51,14,0.0,0.0,1.0,0.0,0.0,BB,Unknown,Corporate,Corporate,0,0.0,1.0,A,A,0.0,No Deposit,No agent,178,0.0,Transient,0.0,0.0,0.0
 City Hotel,0,16.0,2017,June,22,1,0.0,3.0,2.0,0.0,0.0,BB,ITA,Direct,Direct,0,0.0,0.0,A,A,1.0,No Deposit,14,No company,0.0,Transient,143.33,0.0,0.0
 City Hotel,1,167.0,2017,July,28,9,1.0,0.0,3.0,0.0,0.0,BB,GBR,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,107.1,0.0,1.0
 City Hotel,0,115.0,2016,February,9,27,2.0,3.0,1.0,0.0,0.0,BB,MOZ,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,1.0,No Deposit,134,No company,0.0,Transient-Party,76.0,0.0,0.0
@@ -13622,7 +13622,7 @@ City Hotel,1,23.0,2016,September,37,9,2.0,2.0,2.0,0.0,0.0,BB,CHL,Online TA,TA/TO
 City Hotel,1,283.0,2017,July,29,22,1.0,1.0,2.0,0.0,0.0,SC,GBR,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,89.1,0.0,1.0
 City Hotel,0,100.0,2016,June,27,27,1.0,4.0,2.0,0.0,0.0,BB,BEL,Direct,Direct,0,0.0,0.0,D,D,3.0,No Deposit,14,No company,0.0,Transient,134.4,1.0,0.0
 Resort Hotel,1,302.0,2017,May,19,9,0.0,4.0,2.0,0.0,0.0,HB,PRT,Groups,Direct,0,0.0,0.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient-Party,81.0,0.0,0.0
-Resort Hotel,0,138.0,2016,August,33,10,0.0,3.0,2.0,0.0,0.0,BB,GBR,Online TA,TA/TO,0,0.0,0.0,E,I,0.0,No Deposit,240,No company,0.0,Transient,0.0,0.0,1.0
+Resort Hotel,0,138.0,2016,August,33,10,0.0,0.0,2.0,0.0,0.0,BB,GBR,Online TA,TA/TO,0,0.0,0.0,E,I,0.0,No Deposit,240,No company,0.0,Transient,0.0,0.0,1.0
 Resort Hotel,0,164.0,2016,December,53,29,0.0,3.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,1.0,A,A,0.0,No Deposit,250,No company,0.0,Group,63.1,1.0,1.0
 Resort Hotel,1,112.0,2017,March,11,15,0.0,3.0,1.0,0.0,0.0,BB,PRT,Corporate,Corporate,0,0.0,0.0,A,A,0.0,No Deposit,No agent,477,0.0,Transient-Party,40.0,0.0,0.0
 City Hotel,0,0.0,2015,September,36,5,0.0,1.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,A,A,0.0,No Deposit,14,No company,0.0,Group,143.0,0.0,1.0
@@ -13672,7 +13672,7 @@ Resort Hotel,0,244.0,2017,June,25,24,2.0,5.0,2.0,0.0,0.0,BB,GBR,Online TA,TA/TO,
 Resort Hotel,1,270.0,2015,November,47,16,1.0,3.0,2.0,0.0,0.0,HB,PRT,Online TA,TA/TO,0,1.0,0.0,A,E,1.0,No Deposit,240,No company,0.0,Transient-Party,59.4,0.0,1.0
 Resort Hotel,0,0.0,2015,October,44,27,0.0,1.0,1.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,314,No company,0.0,Transient,31.2,0.0,0.0
 City Hotel,0,25.0,2015,November,47,16,1.0,0.0,1.0,0.0,0.0,BB,FRA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,7,No company,0.0,Transient,77.77,0.0,0.0
-City Hotel,0,125.0,2016,August,35,25,4.0,10.0,2.0,0.0,0.0,SC,PRT,Direct,Direct,0,0.0,0.0,A,K,4.0,No Deposit,No agent,No company,0.0,Transient-Party,0.0,0.0,1.0
+City Hotel,0,125.0,2016,August,35,25,4.0,10.0,0.0,0.0,0.0,SC,PRT,Direct,Direct,0,0.0,0.0,A,K,4.0,No Deposit,No agent,No company,0.0,Transient-Party,0.0,0.0,1.0
 Resort Hotel,0,0.0,2016,April,16,15,2.0,4.0,1.0,0.0,0.0,BB,BEL,Direct,Direct,0,0.0,0.0,A,A,0.0,No Deposit,250,No company,0.0,Group,41.65,0.0,0.0
 City Hotel,0,68.0,2016,November,47,19,1.0,1.0,2.0,0.0,0.0,BB,IRL,Direct,Direct,0,0.0,0.0,A,A,1.0,No Deposit,14,No company,0.0,Transient,85.75,0.0,0.0
 Resort Hotel,0,3.0,2016,April,15,4,1.0,2.0,1.0,0.0,0.0,BB,PRT,Corporate,Corporate,1,0.0,3.0,A,D,1.0,No Deposit,No agent,154,0.0,Transient,39.0,0.0,0.0
@@ -13732,7 +13732,7 @@ City Hotel,0,12.0,2016,May,21,16,1.0,0.0,1.0,0.0,0.0,BB,NLD,Corporate,Corporate,
 Resort Hotel,1,313.0,2017,April,14,8,2.0,5.0,2.0,0.0,0.0,BB,PRT,Groups,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,298,No company,0.0,Transient-Party,48.0,0.0,0.0
 Resort Hotel,0,1.0,2016,December,50,7,0.0,2.0,1.0,0.0,0.0,BB,PRT,Complementary,Direct,0,0.0,0.0,A,D,1.0,No Deposit,No agent,No company,0.0,Transient,62.0,1.0,2.0
 City Hotel,1,155.0,2015,July,27,2,2.0,5.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,1.0,0.0,A,A,1.0,No Deposit,9,No company,0.0,Transient,76.5,0.0,1.0
-City Hotel,0,0.0,2015,October,42,15,0.0,3.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,1,0.0,1.0,A,E,0.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,0.0
+City Hotel,0,0.0,2015,October,42,15,0.0,0.0,0.0,0.0,0.0,BB,PRT,Direct,Direct,1,0.0,1.0,A,E,0.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,0.0
 Resort Hotel,0,85.0,2015,September,38,15,2.0,5.0,2.0,0.0,0.0,BB,GBR,Online TA,TA/TO,0,0.0,0.0,E,E,0.0,No Deposit,241,No company,0.0,Transient,78.87,0.0,1.0
 Resort Hotel,0,125.0,2016,May,23,29,4.0,10.0,2.0,0.0,0.0,BB,IRL,Offline TA/TO,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,8,No company,0.0,Transient,67.0,0.0,1.0
 City Hotel,0,117.0,2015,August,31,1,2.0,1.0,1.0,1.0,0.0,HB,ITA,Offline TA/TO,TA/TO,0,0.0,0.0,B,B,2.0,No Deposit,17,No company,0.0,Transient-Party,80.75,0.0,1.0
@@ -13804,7 +13804,7 @@ City Hotel,0,20.0,2016,October,41,6,0.0,1.0,2.0,0.0,0.0,BB,GBR,Online TA,TA/TO,0
 Resort Hotel,0,49.0,2017,July,30,29,2.0,5.0,2.0,2.0,0.0,BB,ESP,Online TA,TA/TO,0,0.0,0.0,G,G,0.0,No Deposit,240,No company,0.0,Transient,305.0,0.0,2.0
 Resort Hotel,1,337.0,2017,August,34,20,2.0,1.0,2.0,0.0,0.0,HB,ESP,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient,185.75,0.0,0.0
 Resort Hotel,1,125.0,2016,June,24,7,2.0,5.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,240,No company,0.0,Transient,109.86,0.0,1.0
-City Hotel,0,83.0,2015,December,51,17,0.0,3.0,1.0,0.0,0.0,BB,PRT,Corporate,Corporate,0,0.0,0.0,A,A,0.0,No Deposit,No agent,40,0.0,Transient,0.0,0.0,1.0
+City Hotel,0,83.0,2015,December,51,17,0.0,0.0,1.0,0.0,0.0,BB,PRT,Corporate,Corporate,0,0.0,0.0,A,A,0.0,No Deposit,No agent,40,0.0,Transient,0.0,0.0,1.0
 City Hotel,0,163.0,2016,August,34,14,2.0,1.0,2.0,0.0,0.0,BB,ROU,Direct,Direct,0,0.0,0.0,A,A,1.0,No Deposit,14,No company,0.0,Transient,114.5,0.0,1.0
 Resort Hotel,0,2.0,2016,April,18,26,0.0,2.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,D,0.0,No Deposit,240,No company,0.0,Transient-Party,74.0,0.0,0.0
 City Hotel,0,77.0,2016,July,28,3,3.0,5.0,3.0,0.0,0.0,BB,FIN,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,149.4,0.0,2.0
@@ -13817,7 +13817,7 @@ City Hotel,0,3.0,2017,January,1,3,0.0,3.0,2.0,0.0,0.0,BB,FRA,Online TA,TA/TO,0,0
 Resort Hotel,0,7.0,2016,April,18,28,1.0,3.0,3.0,1.0,0.0,HB,ESP,Online TA,TA/TO,0,0.0,0.0,H,H,0.0,No Deposit,240,No company,0.0,Transient,186.5,1.0,1.0
 City Hotel,0,55.0,2017,April,15,15,2.0,2.0,3.0,0.0,0.0,BB,CHE,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,175.5,0.0,0.0
 City Hotel,0,120.0,2016,May,19,2,1.0,1.0,2.0,0.0,0.0,SC,FRA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient-Party,94.5,0.0,1.0
-Resort Hotel,0,0.0,2016,February,9,22,0.0,3.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,1,0.0,0.0,E,I,0.0,No Deposit,241,No company,0.0,Transient,0.0,0.0,1.0
+Resort Hotel,0,0.0,2016,February,9,22,0.0,0.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,1,0.0,0.0,E,I,0.0,No Deposit,241,No company,0.0,Transient,0.0,0.0,1.0
 Resort Hotel,0,94.0,2015,August,33,15,2.0,3.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,G,G,0.0,No Deposit,240,No company,0.0,Transient,233.0,0.0,0.0
 City Hotel,0,6.0,2017,March,11,13,1.0,0.0,1.0,0.0,0.0,SC,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,1.0,No Deposit,9,No company,0.0,Transient,98.0,0.0,1.0
 City Hotel,0,4.0,2015,September,36,2,0.0,2.0,2.0,0.0,0.0,SC,FRA,Online TA,TA/TO,0,0.0,0.0,A,D,0.0,No Deposit,7,No company,0.0,Group,73.92,0.0,1.0
@@ -13845,7 +13845,7 @@ City Hotel,0,6.0,2016,February,8,18,2.0,3.0,2.0,0.0,0.0,BB,FRA,Direct,Direct,0,0
 Resort Hotel,1,291.0,2016,June,25,18,2.0,6.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,E,E,0.0,No Deposit,240,No company,0.0,Transient,99.0,0.0,2.0
 City Hotel,0,51.0,2016,February,7,7,2.0,1.0,1.0,0.0,0.0,BB,FRA,Direct,Direct,0,0.0,0.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient,68.5,0.0,2.0
 Resort Hotel,0,11.0,2015,October,44,30,1.0,2.0,2.0,0.0,0.0,BB,ESP,Offline TA/TO,TA/TO,0,0.0,0.0,E,E,0.0,No Deposit,177,No company,0.0,Transient-Party,56.0,1.0,1.0
-Resort Hotel,0,105.0,2016,May,19,6,0.0,3.0,2.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,D,I,0.0,No Deposit,243,No company,0.0,Contract,0.0,0.0,0.0
+Resort Hotel,0,105.0,2016,May,19,6,0.0,0.0,2.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,D,I,0.0,No Deposit,243,No company,0.0,Contract,0.0,0.0,0.0
 City Hotel,0,216.0,2016,December,50,4,2.0,1.0,2.0,0.0,0.0,BB,ITA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,78.3,0.0,1.0
 City Hotel,1,33.0,2016,September,38,12,1.0,4.0,2.0,0.0,0.0,BB,SAU,Online TA,TA/TO,0,0.0,0.0,B,B,1.0,No Deposit,9,No company,0.0,Transient,124.25,0.0,0.0
 City Hotel,0,154.0,2017,January,4,27,2.0,4.0,2.0,2.0,0.0,BB,BRA,Online TA,TA/TO,0,0.0,0.0,F,F,0.0,No Deposit,7,No company,0.0,Transient,143.84,0.0,1.0
@@ -13891,7 +13891,7 @@ Resort Hotel,1,27.0,2016,August,34,18,0.0,3.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0
 Resort Hotel,0,3.0,2016,November,47,19,0.0,1.0,2.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,F,0.0,No Deposit,330,No company,0.0,Transient-Party,34.0,0.0,1.0
 City Hotel,0,17.0,2016,March,12,19,0.0,1.0,2.0,0.0,0.0,SC,ESP,Online TA,TA/TO,0,0.0,0.0,A,B,1.0,No Deposit,9,No company,0.0,Transient-Party,97.0,0.0,0.0
 Resort Hotel,0,144.0,2017,March,10,5,4.0,10.0,1.0,0.0,0.0,BB,GBR,Offline TA/TO,TA/TO,0,0.0,0.0,E,E,2.0,No Deposit,40,No company,0.0,Transient,51.76,0.0,2.0
-City Hotel,0,0.0,2016,November,48,24,0.0,3.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,1,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,0.0,0.0,2.0
+City Hotel,0,0.0,2016,November,48,24,0.0,0.0,0.0,0.0,0.0,BB,PRT,Online TA,TA/TO,1,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,0.0,0.0,2.0
 City Hotel,1,271.0,2017,May,18,3,0.0,3.0,2.0,0.0,0.0,BB,PRT,Groups,TA/TO,0,0.0,0.0,A,A,0.0,Non Refund,58,No company,5.0,Transient,100.0,0.0,0.0
 City Hotel,0,133.0,2017,April,15,15,1.0,1.0,2.0,0.0,0.0,BB,FRA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,130.5,0.0,1.0
 Resort Hotel,1,7.0,2015,October,43,23,0.0,2.0,2.0,1.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,G,G,0.0,No Deposit,No agent,No company,0.0,Transient,106.0,0.0,2.0
@@ -13930,7 +13930,7 @@ Resort Hotel,0,542.0,2016,September,40,26,2.0,5.0,2.0,0.0,0.0,HB,GBR,Groups,TA/T
 City Hotel,1,177.0,2017,January,1,3,0.0,1.0,2.0,2.0,0.0,BB,GBR,Online TA,TA/TO,0,0.0,0.0,F,F,0.0,No Deposit,9,No company,0.0,Transient,153.0,0.0,2.0
 City Hotel,1,311.0,2015,August,35,24,1.0,1.0,2.0,0.0,0.0,BB,PRT,Groups,TA/TO,0,1.0,0.0,A,A,0.0,Non Refund,1,No company,0.0,Transient-Party,62.0,0.0,0.0
 City Hotel,0,2.0,2017,February,5,1,0.0,1.0,1.0,0.0,0.0,SC,USA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,88.0,0.0,1.0
-City Hotel,0,182.0,2016,October,42,12,0.0,3.0,1.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,C,0.0,No Deposit,234,No company,0.0,Transient-Party,0.0,0.0,0.0
+City Hotel,0,182.0,2016,October,42,12,0.0,0.0,1.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,C,0.0,No Deposit,234,No company,0.0,Transient-Party,0.0,0.0,0.0
 City Hotel,0,75.0,2016,June,25,16,0.0,3.0,1.0,0.0,0.0,BB,BEL,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,130.5,0.0,1.0
 City Hotel,0,138.0,2017,April,15,9,2.0,3.0,3.0,0.0,0.0,BB,DNK,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,168.3,0.0,3.0
 Resort Hotel,0,0.0,2017,January,1,7,1.0,1.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,E,E,3.0,No Deposit,No agent,No company,0.0,Transient,64.0,1.0,0.0
@@ -13943,7 +13943,7 @@ City Hotel,1,73.0,2017,March,12,22,0.0,4.0,2.0,0.0,0.0,BB,DEU,Online TA,TA/TO,0,
 Resort Hotel,0,31.0,2016,March,11,7,1.0,1.0,2.0,0.0,0.0,BB,GBR,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,95,No company,0.0,Transient,25.0,0.0,0.0
 Resort Hotel,0,153.0,2016,June,25,14,2.0,7.0,2.0,0.0,1.0,BB,IRL,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,2.0,No Deposit,115,No company,0.0,Transient,57.6,0.0,0.0
 City Hotel,0,37.0,2016,February,8,15,1.0,5.0,2.0,0.0,0.0,BB,HUN,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,79.8,0.0,1.0
-Resort Hotel,0,158.0,2016,June,25,13,0.0,3.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,I,0.0,No Deposit,240,No company,0.0,Transient,0.0,0.0,0.0
+Resort Hotel,0,158.0,2016,June,25,13,0.0,0.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,I,0.0,No Deposit,240,No company,0.0,Transient,0.0,0.0,0.0
 Resort Hotel,1,50.0,2015,July,30,25,2.0,5.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,E,E,0.0,No Deposit,240,No company,0.0,Transient,164.0,0.0,0.0
 City Hotel,0,21.0,2016,November,47,19,2.0,2.0,2.0,2.0,0.0,BB,BEL,Online TA,TA/TO,0,0.0,0.0,F,F,0.0,No Deposit,9,No company,0.0,Transient,147.9,0.0,2.0
 City Hotel,0,8.0,2017,May,20,14,2.0,1.0,2.0,0.0,0.0,BB,BRA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,7,No company,0.0,Transient,121.6,0.0,1.0
@@ -13964,7 +13964,7 @@ City Hotel,0,18.0,2017,January,1,1,2.0,2.0,2.0,0.0,0.0,HB,BEL,Online TA,TA/TO,0,
 City Hotel,1,256.0,2017,January,3,21,2.0,2.0,2.0,0.0,0.0,BB,BRA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,77.35,0.0,0.0
 Resort Hotel,1,137.0,2015,August,32,8,2.0,2.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient,108.54,0.0,1.0
 City Hotel,0,1.0,2015,October,40,2,1.0,2.0,2.0,1.0,0.0,BB,CHN,Online TA,TA/TO,0,0.0,0.0,F,F,0.0,No Deposit,9,No company,0.0,Contract,226.17,0.0,1.0
-City Hotel,0,88.0,2016,August,34,16,0.0,4.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,D,K,5.0,No Deposit,9,No company,0.0,Transient,32.85,0.0,2.0
+City Hotel,0,88.0,2016,August,34,16,0.0,4.0,0.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,D,K,5.0,No Deposit,9,No company,0.0,Transient,32.85,0.0,2.0
 Resort Hotel,1,62.0,2016,December,53,26,1.0,1.0,2.0,2.0,0.0,HB,PRT,Online TA,TA/TO,0,0.0,0.0,G,G,0.0,No Deposit,240,No company,0.0,Transient,136.0,0.0,1.0
 City Hotel,0,22.0,2016,November,46,10,0.0,3.0,2.0,0.0,0.0,BB,GBR,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,7,No company,0.0,Transient,118.07,0.0,1.0
 Resort Hotel,1,36.0,2016,February,9,26,1.0,2.0,2.0,0.0,0.0,HB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient,78.0,0.0,2.0
@@ -13995,7 +13995,7 @@ City Hotel,1,19.0,2016,March,10,4,1.0,2.0,2.0,0.0,0.0,BB,ITA,Online TA,TA/TO,0,0
 City Hotel,0,48.0,2016,August,32,3,0.0,2.0,2.0,0.0,0.0,BB,BEL,Direct,Direct,0,0.0,0.0,A,A,0.0,No Deposit,14,No company,0.0,Transient,125.1,0.0,2.0
 City Hotel,1,127.0,2016,August,35,26,0.0,2.0,3.0,0.0,0.0,BB,USA,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,128.7,0.0,0.0
 City Hotel,1,40.0,2017,June,23,7,0.0,2.0,1.0,0.0,0.0,SC,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,10,No company,0.0,Transient,95.0,0.0,0.0
-Resort Hotel,0,2.0,2016,March,10,2,0.0,3.0,1.0,0.0,0.0,BB,PRT,Corporate,Corporate,0,0.0,0.0,A,A,0.0,No Deposit,No agent,195,0.0,Transient,0.0,0.0,0.0
+Resort Hotel,0,2.0,2016,March,10,2,0.0,0.0,1.0,0.0,0.0,BB,PRT,Corporate,Corporate,0,0.0,0.0,A,A,0.0,No Deposit,No agent,195,0.0,Transient,0.0,0.0,0.0
 Resort Hotel,0,78.0,2015,July,27,4,2.0,5.0,2.0,0.0,1.0,HB,PRT,Online TA,TA/TO,0,0.0,0.0,E,F,0.0,No Deposit,240,No company,0.0,Transient,139.0,0.0,2.0
 City Hotel,1,96.0,2017,April,16,21,0.0,2.0,2.0,0.0,0.0,BB,GBR,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,136.8,0.0,0.0
 Resort Hotel,0,0.0,2017,February,7,17,0.0,2.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,1,0.0,0.0,A,D,0.0,No Deposit,250,No company,0.0,Transient,60.0,0.0,1.0
@@ -14012,7 +14012,7 @@ City Hotel,0,0.0,2016,July,30,22,0.0,2.0,2.0,0.0,1.0,BB,PRT,Complementary,Direct
 Resort Hotel,0,25.0,2015,July,29,17,1.0,2.0,2.0,0.0,0.0,HB,ESP,Direct,Direct,0,0.0,0.0,A,D,0.0,No Deposit,250,No company,0.0,Transient,145.0,0.0,0.0
 City Hotel,0,5.0,2017,February,6,6,1.0,1.0,1.0,0.0,0.0,BB,FRA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,8,No company,0.0,Transient,98.0,0.0,1.0
 Resort Hotel,0,243.0,2016,October,41,6,2.0,3.0,2.0,0.0,0.0,BB,IRL,Groups,TA/TO,0,0.0,0.0,D,D,1.0,No Deposit,91,No company,0.0,Transient-Party,55.1,0.0,0.0
-City Hotel,0,0.0,2016,June,26,22,0.0,3.0,2.0,0.0,0.0,BB,PRT,Complementary,Direct,0,0.0,0.0,A,F,0.0,No Deposit,No agent,45,0.0,Transient,0.0,0.0,1.0
+City Hotel,0,0.0,2016,June,26,22,0.0,0.0,2.0,0.0,0.0,BB,PRT,Complementary,Direct,0,0.0,0.0,A,F,0.0,No Deposit,No agent,45,0.0,Transient,0.0,0.0,1.0
 City Hotel,0,4.0,2016,August,32,2,0.0,1.0,2.0,0.0,0.0,SC,USA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,7,No company,0.0,Transient,92.93,0.0,0.0
 City Hotel,0,25.0,2017,March,10,11,1.0,1.0,2.0,0.0,0.0,BB,FRA,Offline TA/TO,TA/TO,0,0.0,0.0,A,F,1.0,No Deposit,28,No company,0.0,Contract,68.0,0.0,0.0
 City Hotel,1,87.0,2015,August,33,13,2.0,3.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,76.5,0.0,0.0
@@ -14063,7 +14063,7 @@ City Hotel,1,95.0,2016,November,45,5,0.0,1.0,1.0,0.0,0.0,BB,PRT,Groups,TA/TO,0,0
 City Hotel,1,98.0,2016,May,21,17,0.0,2.0,3.0,0.0,0.0,BB,ISR,Online TA,TA/TO,0,0.0,0.0,D,D,2.0,No Deposit,9,No company,0.0,Transient,168.3,0.0,0.0
 City Hotel,1,197.0,2017,May,20,15,1.0,0.0,2.0,0.0,0.0,BB,BRA,Online TA,TA/TO,0,0.0,0.0,D,D,2.0,No Deposit,9,No company,0.0,Transient,138.6,0.0,1.0
 Resort Hotel,0,48.0,2016,June,27,26,2.0,0.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient-Party,120.0,0.0,0.0
-City Hotel,0,0.0,2015,December,52,24,0.0,3.0,2.0,0.0,0.0,BB,FRA,Offline TA/TO,TA/TO,1,0.0,0.0,D,K,0.0,No Deposit,28,No company,0.0,Transient,0.0,0.0,1.0
+City Hotel,0,0.0,2015,December,52,24,0.0,0.0,0.0,0.0,0.0,BB,FRA,Offline TA/TO,TA/TO,1,0.0,0.0,D,K,0.0,No Deposit,28,No company,0.0,Transient,0.0,0.0,1.0
 Resort Hotel,0,167.0,2016,June,27,26,2.0,5.0,2.0,0.0,0.0,BB,IRL,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient-Party,76.57,0.0,0.0
 Resort Hotel,0,2.0,2016,April,18,25,1.0,1.0,2.0,0.0,0.0,BB,ESP,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient,65.0,0.0,1.0
 City Hotel,0,168.0,2017,August,33,13,2.0,0.0,2.0,0.0,0.0,BB,FRA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,130.5,0.0,0.0
@@ -14268,7 +14268,7 @@ Resort Hotel,0,225.0,2015,September,39,23,2.0,6.0,2.0,0.0,0.0,BB,IRL,Offline TA/
 Resort Hotel,1,101.0,2015,September,38,18,1.0,2.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient,83.0,0.0,0.0
 City Hotel,0,25.0,2016,February,9,26,2.0,2.0,3.0,0.0,0.0,BB,FRA,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,7,No company,0.0,Transient,106.88,0.0,2.0
 Resort Hotel,0,124.0,2017,June,24,15,0.0,3.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient,110.0,0.0,4.0
-Resort Hotel,0,90.0,2016,May,21,18,0.0,3.0,2.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,D,I,0.0,No Deposit,314,No company,0.0,Transient,0.0,0.0,0.0
+Resort Hotel,0,90.0,2016,May,21,18,0.0,0.0,2.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,D,I,0.0,No Deposit,314,No company,0.0,Transient,0.0,0.0,0.0
 City Hotel,0,0.0,2017,April,18,30,1.0,0.0,2.0,0.0,0.0,SC,PRT,Direct,Direct,0,0.0,0.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient,160.0,0.0,0.0
 Resort Hotel,0,154.0,2015,October,44,30,0.0,2.0,2.0,0.0,0.0,BB,PRT,Groups,Direct,0,0.0,0.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient,42.0,1.0,0.0
 City Hotel,1,168.0,2015,August,34,18,0.0,1.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,1.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,76.5,0.0,0.0
@@ -14501,7 +14501,7 @@ City Hotel,0,1.0,2016,July,31,30,2.0,1.0,2.0,1.0,1.0,BB,PRT,Direct,Direct,0,0.0,
 City Hotel,1,629.0,2017,March,13,30,0.0,1.0,1.0,0.0,0.0,BB,PRT,Groups,TA/TO,0,0.0,0.0,A,A,0.0,Non Refund,1,No company,0.0,Transient,59.0,0.0,0.0
 City Hotel,0,4.0,2017,February,6,10,0.0,2.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,1.0,No Deposit,9,No company,0.0,Transient,108.0,0.0,0.0
 City Hotel,0,215.0,2016,November,48,21,1.0,1.0,1.0,0.0,0.0,BB,DNK,Groups,Corporate,0,0.0,0.0,A,D,1.0,No Deposit,No agent,233,0.0,Transient,75.0,0.0,0.0
-Resort Hotel,0,229.0,2016,May,23,30,0.0,3.0,2.0,0.0,0.0,BB,PRT,Groups,Direct,0,0.0,0.0,A,D,5.0,No Deposit,No agent,223,0.0,Transient-Party,0.0,0.0,0.0
+Resort Hotel,0,229.0,2016,May,23,30,0.0,0.0,2.0,0.0,0.0,BB,PRT,Groups,Direct,0,0.0,0.0,A,D,5.0,No Deposit,No agent,223,0.0,Transient-Party,0.0,0.0,0.0
 Resort Hotel,0,169.0,2016,March,14,31,0.0,3.0,2.0,0.0,0.0,BB,GBR,Groups,Direct,0,0.0,0.0,A,A,2.0,Refundable,No agent,223,0.0,Transient-Party,72.0,1.0,0.0
 City Hotel,0,154.0,2016,August,33,11,2.0,5.0,2.0,0.0,0.0,SC,GBR,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,132,No company,0.0,Transient,63.75,0.0,0.0
 City Hotel,1,18.0,2017,February,7,17,2.0,2.0,2.0,0.0,0.0,BB,FRA,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,96.9,0.0,0.0
@@ -14950,7 +14950,7 @@ City Hotel,0,114.0,2016,September,39,23,1.0,2.0,2.0,0.0,0.0,BB,FRA,Online TA,TA/
 City Hotel,0,41.0,2017,April,17,23,1.0,0.0,1.0,0.0,0.0,BB,GBR,Direct,Direct,0,0.0,0.0,A,A,1.0,No Deposit,14,No company,0.0,Transient,116.1,0.0,0.0
 City Hotel,0,123.0,2017,August,31,2,2.0,5.0,2.0,2.0,0.0,BB,GBR,Online TA,TA/TO,0,0.0,0.0,F,F,0.0,No Deposit,8,No company,0.0,Transient,235.0,0.0,0.0
 City Hotel,0,56.0,2016,May,20,13,0.0,2.0,2.0,0.0,0.0,BB,IRL,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,140.4,0.0,1.0
-City Hotel,0,2.0,2016,May,19,1,0.0,3.0,2.0,0.0,0.0,SC,PRT,Online TA,TA/TO,0,0.0,0.0,A,D,0.0,No Deposit,9,No company,0.0,Transient,0.0,0.0,0.0
+City Hotel,0,2.0,2016,May,19,1,0.0,0.0,2.0,0.0,0.0,SC,PRT,Online TA,TA/TO,0,0.0,0.0,A,D,0.0,No Deposit,9,No company,0.0,Transient,0.0,0.0,0.0
 City Hotel,0,73.0,2016,April,18,29,1.0,2.0,2.0,0.0,0.0,BB,CHE,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,11,No company,0.0,Transient,91.36,0.0,0.0
 City Hotel,0,38.0,2016,March,12,14,1.0,3.0,2.0,0.0,0.0,SC,DEU,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,71.1,0.0,0.0
 City Hotel,0,30.0,2016,July,29,12,0.0,2.0,2.0,0.0,0.0,BB,AUT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,144.9,1.0,1.0
@@ -15044,7 +15044,7 @@ City Hotel,0,19.0,2015,October,40,1,1.0,3.0,2.0,0.0,0.0,BB,GBR,Online TA,TA/TO,0
 Resort Hotel,1,49.0,2016,October,44,29,2.0,5.0,2.0,0.0,0.0,BB,IRL,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient,48.86,0.0,1.0
 City Hotel,0,123.0,2017,August,33,16,0.0,3.0,2.0,0.0,0.0,BB,CHE,Online TA,TA/TO,0,0.0,0.0,E,E,0.0,No Deposit,9,No company,0.0,Transient,185.0,0.0,0.0
 Resort Hotel,0,17.0,2015,November,48,26,0.0,3.0,2.0,0.0,0.0,BB,GBR,Offline TA/TO,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,314,No company,0.0,Transient,46.4,0.0,0.0
-City Hotel,0,56.0,2015,September,39,25,0.0,3.0,1.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,K,1.0,No Deposit,44,No company,0.0,Transient-Party,0.0,0.0,0.0
+City Hotel,0,56.0,2015,September,39,25,0.0,0.0,1.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,K,1.0,No Deposit,44,No company,0.0,Transient-Party,0.0,0.0,0.0
 City Hotel,0,2.0,2016,July,29,10,2.0,1.0,1.0,0.0,0.0,BB,PRT,Corporate,Corporate,1,3.0,37.0,A,A,1.0,No Deposit,No agent,40,0.0,Transient,65.0,0.0,0.0
 City Hotel,0,1.0,2015,December,53,27,2.0,0.0,2.0,0.0,0.0,SC,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,11,No company,0.0,Transient,68.0,0.0,0.0
 Resort Hotel,0,2.0,2017,August,33,18,0.0,2.0,1.0,0.0,0.0,BB,ZAF,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,240,No company,0.0,Transient,219.0,0.0,2.0
@@ -15084,7 +15084,7 @@ Resort Hotel,0,83.0,2015,August,36,30,2.0,4.0,2.0,0.0,0.0,BB,ROU,Online TA,TA/TO
 City Hotel,0,99.0,2015,October,41,10,2.0,1.0,2.0,0.0,0.0,BB,FRA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,8,No company,0.0,Transient,89.25,0.0,3.0
 Resort Hotel,1,125.0,2017,June,24,11,2.0,2.0,2.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,410,No company,0.0,Transient,63.0,0.0,0.0
 City Hotel,1,57.0,2016,September,36,1,0.0,3.0,2.0,0.0,0.0,BB,GBR,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,123.3,0.0,1.0
-Resort Hotel,0,164.0,2016,October,44,29,0.0,3.0,1.0,0.0,0.0,BB,PRT,Direct,Direct,1,0.0,1.0,H,H,0.0,No Deposit,250,No company,0.0,Transient,0.0,0.0,2.0
+Resort Hotel,0,164.0,2016,October,44,29,0.0,0.0,1.0,0.0,0.0,BB,PRT,Direct,Direct,1,0.0,1.0,H,H,0.0,No Deposit,250,No company,0.0,Transient,0.0,0.0,2.0
 City Hotel,1,1.0,2015,August,35,27,0.0,1.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,E,E,0.0,No Deposit,No agent,No company,0.0,Transient,160.0,0.0,0.0
 City Hotel,0,66.0,2017,March,13,27,1.0,2.0,2.0,0.0,0.0,BB,AUT,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,7,No company,0.0,Transient,77.69,0.0,1.0
 City Hotel,0,142.0,2017,July,31,31,1.0,2.0,2.0,1.0,0.0,BB,USA,Direct,Direct,0,0.0,0.0,D,D,0.0,No Deposit,14,No company,0.0,Transient,164.0,0.0,1.0
@@ -15132,7 +15132,7 @@ Resort Hotel,0,0.0,2016,February,9,25,0.0,1.0,1.0,0.0,0.0,BB,PRT,Direct,Direct,0
 City Hotel,0,0.0,2016,June,24,6,1.0,0.0,2.0,0.0,0.0,BB,IRL,Online TA,TA/TO,0,0.0,0.0,A,G,0.0,No Deposit,89,No company,0.0,Transient,96.12,0.0,0.0
 Resort Hotel,0,29.0,2016,September,39,19,1.0,1.0,2.0,0.0,0.0,BB,CHE,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient,86.0,0.0,1.0
 Resort Hotel,0,2.0,2015,August,32,5,0.0,1.0,1.0,0.0,0.0,BB,PRT,Corporate,Corporate,0,0.0,0.0,A,D,0.0,No Deposit,No agent,103,0.0,Transient,114.0,0.0,0.0
-Resort Hotel,0,33.0,2016,April,16,11,0.0,3.0,2.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,E,I,0.0,No Deposit,171,No company,0.0,Transient,0.0,0.0,0.0
+Resort Hotel,0,33.0,2016,April,16,11,0.0,0.0,2.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,E,I,0.0,No Deposit,171,No company,0.0,Transient,0.0,0.0,0.0
 Resort Hotel,0,14.0,2017,June,22,2,2.0,2.0,2.0,0.0,0.0,BB,CHE,Direct,Direct,0,0.0,0.0,F,F,0.0,No Deposit,250,No company,0.0,Transient,159.5,0.0,0.0
 City Hotel,0,37.0,2016,March,11,7,1.0,3.0,2.0,0.0,0.0,BB,FRA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,83.9,0.0,1.0
 Resort Hotel,0,317.0,2016,July,28,6,2.0,5.0,2.0,0.0,0.0,BB,GBR,Online TA,TA/TO,0,0.0,0.0,A,D,1.0,No Deposit,240,No company,0.0,Transient,101.0,0.0,3.0
@@ -15242,7 +15242,7 @@ City Hotel,1,122.0,2015,July,28,9,0.0,1.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,1
 Resort Hotel,0,250.0,2016,March,12,16,2.0,9.0,2.0,0.0,0.0,BB,CN,Direct,Direct,0,0.0,0.0,F,F,1.0,No Deposit,250,No company,0.0,Transient,60.74,0.0,1.0
 Resort Hotel,0,200.0,2016,July,31,29,3.0,7.0,2.0,0.0,0.0,BB,NLD,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,240,No company,0.0,Transient,146.0,0.0,1.0
 Resort Hotel,0,215.0,2017,August,32,8,2.0,8.0,2.0,0.0,0.0,BB,DEU,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,163,No company,0.0,Transient,116.5,0.0,1.0
-Resort Hotel,0,121.0,2015,October,43,21,0.0,3.0,1.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,I,0.0,No Deposit,240,No company,0.0,Transient,0.0,0.0,2.0
+Resort Hotel,0,121.0,2015,October,43,21,0.0,0.0,1.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,I,0.0,No Deposit,240,No company,0.0,Transient,0.0,0.0,2.0
 City Hotel,0,28.0,2016,November,46,8,1.0,5.0,1.0,0.0,0.0,BB,USA,Direct,Direct,0,0.0,0.0,D,D,0.0,No Deposit,14,No company,0.0,Transient,147.15,0.0,0.0
 City Hotel,0,165.0,2016,August,33,9,6.0,18.0,1.0,0.0,0.0,BB,PRT,Corporate,Corporate,0,0.0,0.0,E,K,4.0,No Deposit,No agent,51,0.0,Transient,106.0,0.0,0.0
 City Hotel,0,4.0,2017,August,35,30,0.0,3.0,1.0,0.0,0.0,BB,JPN,Direct,Direct,0,0.0,0.0,D,D,1.0,No Deposit,14,No company,0.0,Transient,140.7,0.0,0.0
@@ -15353,7 +15353,7 @@ Resort Hotel,0,155.0,2015,August,31,1,4.0,6.0,2.0,0.0,0.0,HB,PRT,Online TA,TA/TO
 City Hotel,0,2.0,2017,January,2,12,0.0,3.0,2.0,0.0,0.0,BB,DEU,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,85.57,0.0,1.0
 City Hotel,1,85.0,2016,January,4,22,0.0,1.0,2.0,0.0,0.0,BB,PRT,Groups,TA/TO,0,1.0,0.0,A,A,0.0,Non Refund,29,No company,0.0,Transient,85.0,0.0,0.0
 Resort Hotel,0,52.0,2016,March,12,14,1.0,5.0,2.0,0.0,0.0,BB,FIN,Online TA,TA/TO,0,0.0,0.0,E,E,0.0,No Deposit,241,No company,0.0,Transient,50.51,1.0,1.0
-City Hotel,0,0.0,2016,July,29,10,0.0,3.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,1,0.0,0.0,D,A,0.0,No Deposit,14,No company,0.0,Transient,0.0,0.0,0.0
+City Hotel,0,0.0,2016,July,29,10,0.0,0.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,1,0.0,0.0,D,A,0.0,No Deposit,14,No company,0.0,Transient,0.0,0.0,0.0
 Resort Hotel,0,210.0,2015,July,31,31,2.0,4.0,2.0,0.0,0.0,BB,IRL,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,156,No company,0.0,Contract,90.95,0.0,1.0
 City Hotel,1,159.0,2016,October,44,26,1.0,4.0,3.0,0.0,0.0,BB,FRA,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,123.3,0.0,1.0
 City Hotel,0,82.0,2017,February,7,12,2.0,1.0,2.0,0.0,0.0,BB,FRA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,7,No company,0.0,Transient,68.47,0.0,1.0
@@ -15521,7 +15521,7 @@ City Hotel,0,31.0,2016,September,37,6,0.0,1.0,2.0,0.0,0.0,SC,DEU,Online TA,TA/TO
 Resort Hotel,0,295.0,2017,March,11,15,2.0,4.0,1.0,0.0,0.0,BB,DEU,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,314,No company,0.0,Transient,26.64,0.0,1.0
 City Hotel,1,31.0,2017,April,16,21,2.0,3.0,2.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,21,No company,0.0,Transient-Party,85.0,0.0,0.0
 City Hotel,0,256.0,2017,March,11,17,0.0,2.0,2.0,0.0,0.0,SC,CHE,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,79.2,0.0,2.0
-Resort Hotel,0,113.0,2015,December,51,18,0.0,3.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,I,0.0,No Deposit,240,No company,0.0,Transient,0.0,0.0,2.0
+Resort Hotel,0,113.0,2015,December,51,18,0.0,0.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,I,0.0,No Deposit,240,No company,0.0,Transient,0.0,0.0,2.0
 City Hotel,1,278.0,2015,July,30,22,0.0,2.0,2.0,0.0,0.0,BB,PRT,Groups,TA/TO,0,1.0,0.0,A,A,0.0,Non Refund,1,No company,0.0,Transient-Party,62.0,0.0,0.0
 City Hotel,0,8.0,2016,February,8,17,0.0,4.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,8,No company,0.0,Transient,93.5,0.0,1.0
 Resort Hotel,0,5.0,2016,January,2,4,1.0,3.0,2.0,0.0,0.0,HB,PRT,Groups,Corporate,0,0.0,0.0,A,A,0.0,No Deposit,No agent,174,0.0,Transient-Party,68.0,1.0,0.0
@@ -15584,7 +15584,7 @@ City Hotel,0,31.0,2016,April,17,23,2.0,1.0,2.0,0.0,0.0,BB,USA,Offline TA/TO,TA/T
 City Hotel,0,0.0,2016,October,42,13,0.0,1.0,2.0,0.0,0.0,SC,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,120.0,0.0,0.0
 City Hotel,0,144.0,2016,July,28,5,0.0,5.0,2.0,0.0,0.0,SC,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,28,No company,0.0,Transient,63.75,0.0,0.0
 City Hotel,0,20.0,2016,May,20,11,0.0,4.0,2.0,0.0,0.0,BB,GBR,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,138,No company,0.0,Transient,95.0,0.0,0.0
-Resort Hotel,0,287.0,2015,October,42,15,0.0,3.0,2.0,0.0,0.0,BB,GBR,Groups,Corporate,0,0.0,1.0,A,I,2.0,No Deposit,No agent,223,0.0,Transient-Party,0.0,0.0,0.0
+Resort Hotel,0,287.0,2015,October,42,15,0.0,0.0,2.0,0.0,0.0,BB,GBR,Groups,Corporate,0,0.0,1.0,A,I,2.0,No Deposit,No agent,223,0.0,Transient-Party,0.0,0.0,0.0
 City Hotel,1,9.0,2016,April,16,12,0.0,5.0,2.0,0.0,0.0,BB,GEO,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,143.6,0.0,0.0
 Resort Hotel,1,42.0,2016,August,35,27,2.0,2.0,2.0,2.0,0.0,BB,MAR,Online TA,TA/TO,0,0.0,0.0,G,G,0.0,No Deposit,240,No company,0.0,Transient,269.0,0.0,0.0
 City Hotel,0,107.0,2016,August,32,5,1.0,2.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,111.3,0.0,1.0
@@ -15622,7 +15622,7 @@ Resort Hotel,1,18.0,2016,February,6,5,2.0,5.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO
 Resort Hotel,0,29.0,2016,September,40,28,0.0,2.0,2.0,0.0,0.0,BB,CHE,Online TA,TA/TO,0,0.0,0.0,D,E,0.0,No Deposit,240,No company,0.0,Transient,137.0,0.0,1.0
 Resort Hotel,1,43.0,2016,October,44,26,2.0,5.0,2.0,0.0,0.0,BB,JEY,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,240,No company,0.0,Transient,70.0,0.0,0.0
 Resort Hotel,0,3.0,2016,January,4,21,0.0,1.0,1.0,0.0,0.0,BB,PRT,Corporate,Corporate,0,0.0,0.0,A,D,0.0,No Deposit,No agent,47,0.0,Transient,30.0,0.0,0.0
-City Hotel,0,0.0,2015,October,40,2,0.0,3.0,3.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,1,0.0,0.0,D,K,0.0,No Deposit,28,No company,0.0,Transient,0.0,0.0,1.0
+City Hotel,0,0.0,2015,October,40,2,0.0,0.0,3.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO,1,0.0,0.0,D,K,0.0,No Deposit,28,No company,0.0,Transient,0.0,0.0,1.0
 City Hotel,0,208.0,2017,August,33,14,1.0,4.0,2.0,1.0,0.0,BB,FRA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,148.5,0.0,3.0
 City Hotel,0,23.0,2015,December,49,4,2.0,2.0,2.0,0.0,0.0,BB,ESP,Corporate,Corporate,0,0.0,0.0,A,A,0.0,No Deposit,No agent,143,0.0,Transient-Party,50.0,0.0,0.0
 City Hotel,0,69.0,2017,March,10,6,1.0,3.0,2.0,0.0,0.0,BB,DEU,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,132,No company,0.0,Transient,81.0,0.0,0.0
@@ -15779,7 +15779,7 @@ Resort Hotel,0,38.0,2016,February,10,28,2.0,5.0,3.0,0.0,0.0,BB,PRT,Offline TA/TO
 City Hotel,0,14.0,2017,May,21,23,0.0,2.0,2.0,2.0,0.0,BB,GBR,Online TA,TA/TO,0,0.0,0.0,F,F,1.0,No Deposit,9,No company,0.0,Transient,249.0,0.0,0.0
 City Hotel,0,6.0,2015,August,34,18,0.0,3.0,1.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,A,D,0.0,No Deposit,14,No company,0.0,Transient,67.0,0.0,0.0
 City Hotel,0,66.0,2016,July,31,29,0.0,1.0,3.0,0.0,0.0,BB,BRA,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,137.7,0.0,0.0
-City Hotel,0,247.0,2016,June,24,6,0.0,3.0,2.0,0.0,0.0,HB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,D,0.0,No Deposit,6,No company,0.0,Transient-Party,0.0,0.0,1.0
+City Hotel,0,247.0,2016,June,24,6,0.0,0.0,2.0,0.0,0.0,HB,PRT,Offline TA/TO,TA/TO,0,0.0,0.0,A,D,0.0,No Deposit,6,No company,0.0,Transient-Party,0.0,0.0,1.0
 City Hotel,0,11.0,2017,February,6,11,2.0,3.0,2.0,0.0,0.0,SC,HRV,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,74.8,0.0,1.0
 Resort Hotel,0,0.0,2016,June,24,6,1.0,0.0,1.0,0.0,0.0,BB,PRT,Corporate,Corporate,0,0.0,0.0,A,A,0.0,No Deposit,No agent,413,0.0,Transient,75.0,0.0,0.0
 Resort Hotel,0,48.0,2017,February,9,28,0.0,1.0,2.0,0.0,0.0,BB,FIN,Online TA,TA/TO,0,0.0,0.0,E,E,0.0,No Deposit,241,No company,0.0,Transient,49.74,0.0,1.0
@@ -15991,7 +15991,7 @@ City Hotel,1,113.0,2017,May,20,20,2.0,1.0,1.0,0.0,0.0,BB,PRT,Offline TA/TO,TA/TO
 City Hotel,0,169.0,2017,July,28,10,1.0,0.0,2.0,0.0,0.0,BB,BRA,Online TA,TA/TO,0,0.0,0.0,A,A,1.0,No Deposit,9,No company,0.0,Transient,125.1,0.0,2.0
 City Hotel,0,41.0,2015,November,46,8,2.0,2.0,2.0,0.0,0.0,BB,FRA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,7,No company,0.0,Transient,81.77,0.0,1.0
 Resort Hotel,0,1.0,2017,August,32,7,1.0,0.0,2.0,2.0,0.0,BB,MAR,Direct,TA/TO,1,0.0,0.0,C,C,0.0,No Deposit,No agent,No company,0.0,Transient,245.0,0.0,2.0
-Resort Hotel,0,35.0,2015,October,44,26,0.0,3.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,242,No company,0.0,Transient,0.0,0.0,0.0
+Resort Hotel,0,35.0,2015,October,44,26,0.0,0.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,242,No company,0.0,Transient,0.0,0.0,0.0
 City Hotel,0,32.0,2017,May,19,8,1.0,1.0,1.0,0.0,0.0,BB,AUS,Direct,Direct,0,0.0,0.0,A,A,4.0,No Deposit,14,No company,0.0,Transient,154.5,0.0,0.0
 City Hotel,0,54.0,2016,June,23,4,1.0,1.0,2.0,0.0,0.0,BB,AUS,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,126.9,0.0,1.0
 City Hotel,1,12.0,2017,August,34,24,1.0,3.0,2.0,2.0,0.0,BB,TUN,Direct,Direct,0,0.0,0.0,F,F,0.0,No Deposit,14,No company,0.0,Transient,222.0,0.0,0.0
@@ -16020,7 +16020,7 @@ City Hotel,0,162.0,2017,June,24,12,1.0,1.0,2.0,0.0,0.0,BB,GBR,Online TA,TA/TO,0,
 City Hotel,0,113.0,2016,March,14,29,0.0,4.0,2.0,0.0,0.0,SC,GBR,Online TA,TA/TO,0,0.0,0.0,A,B,1.0,No Deposit,7,No company,0.0,Transient,55.63,0.0,0.0
 City Hotel,0,0.0,2016,January,5,28,1.0,3.0,2.0,0.0,0.0,BB,ESP,Direct,Direct,0,0.0,0.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient,90.0,0.0,0.0
 Resort Hotel,1,47.0,2017,July,27,3,3.0,6.0,2.0,0.0,0.0,BB,NLD,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient,180.67,0.0,2.0
-Resort Hotel,0,21.0,2016,January,2,5,0.0,3.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,F,F,0.0,No Deposit,250,No company,0.0,Transient,0.0,0.0,1.0
+Resort Hotel,0,21.0,2016,January,2,5,0.0,0.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,F,F,0.0,No Deposit,250,No company,0.0,Transient,0.0,0.0,1.0
 Resort Hotel,0,46.0,2016,March,11,11,0.0,1.0,1.0,0.0,0.0,BB,ESP,Offline TA/TO,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,375,No company,0.0,Transient-Party,25.0,0.0,0.0
 City Hotel,0,29.0,2015,September,38,15,0.0,1.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,D,5.0,No Deposit,9,No company,0.0,Contract,105.0,0.0,1.0
 City Hotel,0,8.0,2017,June,25,20,0.0,1.0,1.0,0.0,0.0,BB,DEU,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,7,No company,0.0,Transient,148.0,0.0,1.0
@@ -16094,7 +16094,7 @@ City Hotel,1,67.0,2016,April,15,9,1.0,1.0,2.0,0.0,0.0,BB,GBR,Online TA,TA/TO,0,0
 City Hotel,1,3.0,2016,April,14,1,0.0,2.0,3.0,0.0,0.0,BB,CPV,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,147.0,0.0,0.0
 Resort Hotel,0,79.0,2016,November,47,17,1.0,3.0,2.0,0.0,0.0,BB,NLD,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient,37.8,0.0,2.0
 Resort Hotel,1,242.0,2017,July,28,14,2.0,6.0,2.0,1.0,0.0,HB,PRT,Online TA,TA/TO,0,0.0,0.0,E,E,0.0,No Deposit,242,No company,0.0,Transient,233.1,0.0,1.0
-Resort Hotel,0,237.0,2016,May,20,13,0.0,3.0,1.0,0.0,0.0,BB,PRT,Groups,TA/TO,0,0.0,0.0,A,A,2.0,No Deposit,315,No company,0.0,Transient-Party,0.0,0.0,0.0
+Resort Hotel,0,237.0,2016,May,20,13,0.0,0.0,1.0,0.0,0.0,BB,PRT,Groups,TA/TO,0,0.0,0.0,A,A,2.0,No Deposit,315,No company,0.0,Transient-Party,0.0,0.0,0.0
 City Hotel,0,2.0,2016,May,19,4,0.0,1.0,1.0,0.0,0.0,BB,PRT,Aviation,Corporate,0,0.0,0.0,A,A,0.0,No Deposit,No agent,153,0.0,Transient,95.0,0.0,0.0
 City Hotel,0,97.0,2017,August,33,15,0.0,2.0,2.0,0.0,0.0,SC,CHE,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,125.0,0.0,1.0
 Resort Hotel,0,3.0,2016,November,47,14,1.0,2.0,1.0,0.0,0.0,BB,PRT,Corporate,Corporate,0,0.0,0.0,A,D,1.0,No Deposit,No agent,83,0.0,Transient,30.0,0.0,0.0
@@ -16239,7 +16239,7 @@ City Hotel,0,25.0,2017,January,1,6,0.0,2.0,2.0,0.0,0.0,BB,GBR,Direct,Direct,0,0.
 City Hotel,0,91.0,2016,September,38,14,0.0,2.0,1.0,0.0,0.0,BB,PRT,Corporate,Corporate,1,1.0,2.0,A,D,1.0,No Deposit,No agent,40,0.0,Transient,65.0,0.0,0.0
 Resort Hotel,0,0.0,2016,August,34,18,0.0,1.0,2.0,0.0,0.0,BB,ESP,Online TA,TA/TO,0,0.0,0.0,A,A,1.0,No Deposit,240,No company,0.0,Transient,209.0,0.0,1.0
 City Hotel,0,75.0,2017,May,20,20,2.0,1.0,1.0,0.0,0.0,BB,AUS,Groups,TA/TO,0,0.0,0.0,A,A,1.0,No Deposit,229,No company,0.0,Transient-Party,91.33,0.0,0.0
-Resort Hotel,0,46.0,2015,July,31,31,0.0,3.0,2.0,0.0,0.0,HB,PRT,Online TA,TA/TO,0,0.0,0.0,E,I,0.0,No Deposit,240,No company,0.0,Transient,0.0,1.0,0.0
+Resort Hotel,0,46.0,2015,July,31,31,0.0,0.0,2.0,0.0,0.0,HB,PRT,Online TA,TA/TO,0,0.0,0.0,E,I,0.0,No Deposit,240,No company,0.0,Transient,0.0,1.0,0.0
 City Hotel,0,56.0,2016,November,47,14,1.0,2.0,2.0,0.0,0.0,BB,FRA,Offline TA/TO,TA/TO,0,0.0,0.0,A,D,0.0,No Deposit,28,No company,0.0,Transient,75.0,0.0,0.0
 Resort Hotel,0,38.0,2016,December,49,1,0.0,2.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,F,F,0.0,No Deposit,250,No company,0.0,Transient,67.2,1.0,1.0
 City Hotel,0,9.0,2015,August,34,21,1.0,2.0,2.0,2.0,0.0,BB,RUS,Online TA,TA/TO,0,0.0,0.0,F,F,1.0,No Deposit,9,No company,0.0,Contract,115.67,0.0,3.0
@@ -16357,7 +16357,7 @@ Resort Hotel,0,0.0,2015,December,49,2,0.0,1.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0
 Resort Hotel,0,43.0,2016,January,5,28,0.0,3.0,2.0,2.0,0.0,BB,POL,Direct,Direct,0,0.0,0.0,C,C,2.0,No Deposit,250,No company,0.0,Transient,56.0,0.0,0.0
 Resort Hotel,0,108.0,2016,May,19,2,3.0,6.0,2.0,0.0,0.0,BB,GBR,Offline TA/TO,TA/TO,0,0.0,0.0,A,C,0.0,No Deposit,115,No company,0.0,Transient,44.07,1.0,0.0
 Resort Hotel,0,14.0,2017,February,6,6,1.0,4.0,3.0,0.0,0.0,SC,PRT,Complementary,Corporate,0,0.0,0.0,A,I,4.0,No Deposit,No agent,507,4.0,Transient-Party,48.0,0.0,0.0
-City Hotel,0,16.0,2016,March,11,11,14.0,35.0,2.0,0.0,0.0,BB,PRT,Corporate,TA/TO,0,0.0,0.0,A,K,21.0,No Deposit,No agent,215,0.0,Transient-Party,0.0,0.0,0.0
+City Hotel,0,16.0,2016,March,11,11,14.0,35.0,0.0,0.0,0.0,BB,PRT,Corporate,TA/TO,0,0.0,0.0,A,K,21.0,No Deposit,No agent,215,0.0,Transient-Party,0.0,0.0,0.0
 City Hotel,0,54.0,2016,October,42,9,2.0,1.0,3.0,0.0,0.0,BB,BRA,Online TA,TA/TO,0,0.0,0.0,F,F,0.0,No Deposit,7,No company,0.0,Transient,146.92,0.0,2.0
 Resort Hotel,0,230.0,2016,November,46,7,1.0,5.0,2.0,0.0,0.0,HB,FRA,Online TA,TA/TO,0,0.0,0.0,A,C,2.0,No Deposit,240,No company,0.0,Transient,64.9,1.0,3.0
 Resort Hotel,1,191.0,2017,July,30,27,2.0,5.0,2.0,2.0,0.0,HB,NLD,Online TA,TA/TO,0,0.0,0.0,G,G,0.0,No Deposit,240,No company,0.0,Transient,292.0,0.0,0.0
@@ -16381,7 +16381,7 @@ City Hotel,0,29.0,2017,March,9,4,2.0,2.0,2.0,1.0,0.0,BB,ESP,Online TA,TA/TO,0,0.
 City Hotel,0,0.0,2015,September,38,18,0.0,1.0,2.0,0.0,0.0,SC,PRT,Online TA,TA/TO,0,0.0,0.0,D,D,1.0,No Deposit,9,No company,0.0,Contract,115.0,0.0,2.0
 City Hotel,1,155.0,2016,September,36,2,1.0,2.0,2.0,0.0,0.0,BB,GBR,Online TA,TA/TO,0,0.0,0.0,A,A,3.0,No Deposit,9,No company,0.0,Transient,126.9,0.0,1.0
 City Hotel,0,238.0,2017,June,25,18,2.0,2.0,2.0,0.0,0.0,BB,GBR,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,117.0,0.0,1.0
-City Hotel,0,0.0,2016,August,35,23,0.0,3.0,1.0,0.0,0.0,BB,PRT,Online TA,TA/TO,1,0.0,0.0,A,K,0.0,No Deposit,9,No company,0.0,Transient,0.0,0.0,1.0
+City Hotel,0,0.0,2016,August,35,23,0.0,0.0,1.0,0.0,0.0,BB,PRT,Online TA,TA/TO,1,0.0,0.0,A,K,0.0,No Deposit,9,No company,0.0,Transient,0.0,0.0,1.0
 City Hotel,0,119.0,2016,June,26,19,2.0,3.0,2.0,0.0,0.0,BB,GBR,Direct,Direct,0,0.0,0.0,A,A,1.0,No Deposit,14,No company,0.0,Transient,105.74,0.0,1.0
 City Hotel,0,33.0,2016,June,26,20,1.0,1.0,2.0,0.0,0.0,SC,FRA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,89.1,0.0,1.0
 Resort Hotel,0,253.0,2017,April,17,23,2.0,5.0,1.0,0.0,0.0,HB,GBR,Groups,TA/TO,0,0.0,0.0,A,A,2.0,No Deposit,273,No company,0.0,Transient-Party,49.37,0.0,0.0
@@ -16409,7 +16409,7 @@ City Hotel,0,19.0,2015,November,45,4,0.0,4.0,2.0,0.0,0.0,BB,DEU,Offline TA/TO,TA
 Resort Hotel,0,0.0,2016,February,6,2,0.0,2.0,2.0,0.0,0.0,BB,CN,Direct,Direct,0,0.0,0.0,D,D,1.0,No Deposit,No agent,No company,0.0,Transient,53.0,0.0,0.0
 Resort Hotel,0,102.0,2017,August,32,7,1.0,1.0,2.0,0.0,0.0,BB,CHE,Online TA,TA/TO,0,0.0,0.0,A,E,0.0,No Deposit,241,No company,0.0,Transient,184.0,0.0,1.0
 City Hotel,0,16.0,2017,June,22,1,1.0,3.0,2.0,0.0,0.0,SC,BRA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,135.0,0.0,1.0
-City Hotel,0,0.0,2017,February,9,27,0.0,3.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,1,0.0,0.0,A,K,0.0,No Deposit,9,No company,0.0,Transient,0.0,0.0,3.0
+City Hotel,0,0.0,2017,February,9,27,0.0,0.0,0.0,0.0,0.0,BB,PRT,Online TA,TA/TO,1,0.0,0.0,A,K,0.0,No Deposit,9,No company,0.0,Transient,0.0,0.0,3.0
 City Hotel,0,0.0,2015,September,37,12,1.0,1.0,2.0,0.0,0.0,BB,ITA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,126.0,0.0,0.0
 City Hotel,0,34.0,2017,January,3,18,0.0,1.0,1.0,0.0,0.0,BB,ESP,Groups,TA/TO,0,0.0,0.0,A,D,1.0,No Deposit,19,No company,0.0,Transient-Party,75.0,0.0,0.0
 Resort Hotel,0,8.0,2016,July,31,28,0.0,3.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,D,D,0.0,No Deposit,250,No company,0.0,Transient,216.0,1.0,0.0
@@ -16471,7 +16471,7 @@ City Hotel,1,56.0,2016,April,17,22,1.0,2.0,2.0,0.0,0.0,BB,FRA,Online TA,TA/TO,0,
 Resort Hotel,0,0.0,2016,March,10,1,0.0,1.0,1.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient,40.0,0.0,0.0
 City Hotel,0,3.0,2016,May,22,28,0.0,1.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,161.0,0.0,1.0
 Resort Hotel,1,100.0,2016,August,34,20,4.0,7.0,3.0,0.0,0.0,BB,GBR,Online TA,TA/TO,0,0.0,0.0,D,D,1.0,No Deposit,240,No company,0.0,Transient,226.73,0.0,0.0
-Resort Hotel,0,0.0,2017,March,10,7,0.0,3.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,1,0.0,0.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,0.0
+Resort Hotel,0,0.0,2017,March,10,7,0.0,0.0,2.0,0.0,0.0,BB,PRT,Direct,Direct,1,0.0,0.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,0.0
 City Hotel,0,165.0,2017,June,26,30,1.0,2.0,2.0,0.0,0.0,BB,GBR,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,110.4,0.0,1.0
 Resort Hotel,0,21.0,2017,February,6,11,2.0,2.0,2.0,2.0,0.0,BB,GBR,Online TA,TA/TO,0,0.0,0.0,C,C,0.0,No Deposit,467,No company,0.0,Transient,45.36,0.0,0.0
 Resort Hotel,1,77.0,2017,July,28,12,0.0,4.0,2.0,0.0,0.0,BB,CN,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,240,No company,0.0,Transient,198.75,0.0,0.0
@@ -16649,7 +16649,7 @@ City Hotel,0,82.0,2016,April,15,3,2.0,4.0,2.0,0.0,0.0,BB,DEU,Online TA,TA/TO,0,0
 City Hotel,0,0.0,2016,November,49,27,2.0,1.0,2.0,0.0,0.0,BB,ITA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,106.33,0.0,0.0
 City Hotel,1,168.0,2016,May,21,21,0.0,1.0,2.0,0.0,0.0,BB,NLD,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,144.9,0.0,0.0
 Resort Hotel,0,203.0,2017,August,33,19,2.0,5.0,2.0,2.0,0.0,HB,PRT,Online TA,TA/TO,0,0.0,0.0,C,C,2.0,No Deposit,314,No company,0.0,Transient,184.5,0.0,1.0
-City Hotel,0,0.0,2017,January,1,2,0.0,3.0,2.0,1.0,0.0,BB,PRT,Online TA,TA/TO,1,0.0,0.0,A,K,0.0,No Deposit,9,No company,0.0,Transient,0.0,0.0,2.0
+City Hotel,0,0.0,2017,January,1,2,0.0,0.0,2.0,1.0,0.0,BB,PRT,Online TA,TA/TO,1,0.0,0.0,A,K,0.0,No Deposit,9,No company,0.0,Transient,0.0,0.0,2.0
 City Hotel,0,15.0,2016,May,23,30,1.0,3.0,2.0,0.0,0.0,BB,FRA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,100.73,0.0,0.0
 City Hotel,0,243.0,2017,July,28,14,2.0,3.0,2.0,0.0,0.0,BB,BEL,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,107.1,0.0,1.0
 Resort Hotel,0,4.0,2017,February,5,4,2.0,2.0,2.0,0.0,0.0,BB,IRL,Offline TA/TO,TA/TO,0,0.0,0.0,A,E,0.0,No Deposit,171,No company,0.0,Transient,54.0,0.0,0.0
@@ -16834,12 +16834,12 @@ Resort Hotel,1,180.0,2017,August,31,5,1.0,1.0,2.0,0.0,0.0,BB,BRA,Online TA,TA/TO
 Resort Hotel,1,283.0,2017,July,28,14,4.0,7.0,1.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,A,A,4.0,No Deposit,250,No company,0.0,Transient,169.0,0.0,1.0
 Resort Hotel,1,53.0,2016,December,51,17,1.0,1.0,1.0,0.0,0.0,BB,ITA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient,43.0,0.0,2.0
 Resort Hotel,1,34.0,2017,August,32,8,0.0,4.0,2.0,1.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,5,No company,0.0,Transient,216.0,0.0,0.0
-City Hotel,0,2.0,2017,February,9,28,0.0,3.0,2.0,0.0,0.0,SC,PRT,Direct,Direct,0,0.0,0.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient,0.0,1.0,0.0
+City Hotel,0,2.0,2017,February,9,28,0.0,0.0,2.0,0.0,0.0,SC,PRT,Direct,Direct,0,0.0,0.0,A,A,0.0,No Deposit,No agent,No company,0.0,Transient,0.0,1.0,0.0
 City Hotel,1,46.0,2016,March,10,4,0.0,2.0,2.0,0.0,0.0,SC,ITA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,67.5,0.0,0.0
 Resort Hotel,0,236.0,2016,July,30,17,2.0,5.0,2.0,0.0,0.0,BB,IRL,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,240,No company,0.0,Transient,128.57,0.0,2.0
 City Hotel,0,346.0,2016,September,38,13,0.0,2.0,1.0,0.0,0.0,HB,DEU,Offline TA/TO,TA/TO,0,0.0,0.0,A,D,1.0,No Deposit,6,No company,0.0,Transient-Party,90.0,0.0,0.0
 Resort Hotel,1,17.0,2017,June,22,1,0.0,3.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,241,No company,0.0,Transient,76.0,0.0,1.0
-Resort Hotel,0,1.0,2016,September,39,20,0.0,3.0,1.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,A,A,0.0,No Deposit,No agent,195,0.0,Transient,0.0,0.0,0.0
+Resort Hotel,0,1.0,2016,September,39,20,0.0,0.0,1.0,0.0,0.0,BB,PRT,Direct,Direct,0,0.0,0.0,A,A,0.0,No Deposit,No agent,195,0.0,Transient,0.0,0.0,0.0
 City Hotel,0,195.0,2016,August,33,13,1.0,1.0,2.0,1.0,0.0,BB,FRA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,130.5,0.0,1.0
 City Hotel,0,283.0,2016,December,52,23,1.0,2.0,3.0,0.0,0.0,BB,FRA,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,110.7,0.0,2.0
 City Hotel,0,92.0,2017,August,31,3,0.0,3.0,2.0,0.0,0.0,SC,GBR,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,7,No company,0.0,Transient,100.0,0.0,1.0
@@ -16957,7 +16957,7 @@ City Hotel,1,38.0,2017,August,33,18,2.0,6.0,2.0,0.0,0.0,BB,CN,Online TA,TA/TO,0,
 City Hotel,0,182.0,2016,October,43,16,2.0,3.0,2.0,0.0,0.0,BB,DEU,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,7,No company,0.0,Transient,70.44,0.0,2.0
 City Hotel,1,214.0,2017,August,33,18,2.0,2.0,2.0,0.0,0.0,BB,USA,Online TA,TA/TO,0,0.0,0.0,D,D,2.0,No Deposit,9,No company,0.0,Transient,130.78,0.0,0.0
 City Hotel,1,16.0,2016,April,17,22,0.0,1.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,117.0,0.0,0.0
-Resort Hotel,0,0.0,2015,October,42,12,0.0,3.0,2.0,1.0,0.0,BB,PRT,Corporate,Corporate,1,0.0,0.0,A,I,0.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,0.0
+Resort Hotel,0,0.0,2015,October,42,12,0.0,0.0,2.0,1.0,0.0,BB,PRT,Corporate,Corporate,1,0.0,0.0,A,I,0.0,No Deposit,No agent,No company,0.0,Transient,0.0,0.0,0.0
 City Hotel,0,43.0,2017,June,23,6,0.0,2.0,2.0,0.0,0.0,BB,LUX,Online TA,TA/TO,0,0.0,0.0,F,F,1.0,No Deposit,9,No company,0.0,Transient,259.0,0.0,0.0
 Resort Hotel,0,1.0,2015,December,50,12,0.0,1.0,2.0,0.0,0.0,HB,PRT,Direct,Direct,0,0.0,0.0,A,D,0.0,No Deposit,No agent,No company,0.0,Transient,79.0,1.0,1.0
 City Hotel,0,248.0,2017,July,28,11,0.0,4.0,2.0,1.0,0.0,BB,DNK,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,125.1,0.0,2.0
@@ -16998,7 +16998,7 @@ City Hotel,1,151.0,2017,April,15,13,0.0,3.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0
 City Hotel,0,121.0,2016,June,27,30,0.0,2.0,2.0,0.0,0.0,BB,FIN,Online TA,TA/TO,0,0.0,0.0,B,B,0.0,No Deposit,9,No company,0.0,Transient-Party,88.77,0.0,1.0
 City Hotel,0,192.0,2017,April,18,30,2.0,0.0,2.0,0.0,0.0,BB,BEL,Online TA,TA/TO,0,0.0,0.0,A,B,1.0,No Deposit,9,No company,0.0,Transient,117.0,0.0,0.0
 Resort Hotel,0,50.0,2016,November,46,9,1.0,4.0,1.0,0.0,0.0,HB,FRA,Offline TA/TO,TA/TO,0,0.0,0.0,A,E,0.0,No Deposit,6,No company,0.0,Transient,46.7,1.0,0.0
-City Hotel,0,0.0,2016,October,44,28,0.0,3.0,2.0,0.0,0.0,SC,PRT,Online TA,TA/TO,1,0.0,0.0,A,K,0.0,No Deposit,9,No company,0.0,Transient,0.0,0.0,1.0
+City Hotel,0,0.0,2016,October,44,28,0.0,0.0,0.0,0.0,0.0,SC,PRT,Online TA,TA/TO,1,0.0,0.0,A,K,0.0,No Deposit,9,No company,0.0,Transient,0.0,0.0,1.0
 City Hotel,0,89.0,2015,November,48,28,2.0,1.0,2.0,0.0,0.0,BB,BEL,Online TA,TA/TO,0,0.0,0.0,A,B,0.0,No Deposit,7,No company,0.0,Transient,55.63,0.0,2.0
 Resort Hotel,1,0.0,2016,October,44,28,0.0,1.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,240,No company,0.0,Transient,73.0,0.0,0.0
 City Hotel,1,8.0,2017,January,4,25,0.0,2.0,1.0,0.0,0.0,BB,KAZ,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,98.0,0.0,1.0
@@ -17198,7 +17198,7 @@ City Hotel,0,43.0,2016,November,46,12,2.0,1.0,2.0,0.0,0.0,SC,ITA,Online TA,TA/TO
 City Hotel,1,102.0,2016,October,41,6,0.0,1.0,2.0,0.0,0.0,BB,DEU,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,118.8,0.0,1.0
 City Hotel,1,36.0,2016,October,45,31,1.0,2.0,2.0,0.0,0.0,SC,DEU,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,95.0,0.0,0.0
 Resort Hotel,0,169.0,2017,August,34,21,1.0,4.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,E,E,2.0,No Deposit,240,No company,0.0,Transient,234.0,0.0,2.0
-City Hotel,0,17.0,2017,January,4,27,0.0,3.0,2.0,0.0,0.0,SC,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,0.0,0.0,0.0
+City Hotel,0,17.0,2017,January,4,27,0.0,0.0,2.0,0.0,0.0,SC,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient,0.0,0.0,0.0
 Resort Hotel,0,8.0,2017,March,12,24,0.0,2.0,1.0,0.0,0.0,BB,Unknown,Direct,Direct,0,0.0,5.0,F,H,0.0,No Deposit,No agent,No company,0.0,Transient,50.0,1.0,3.0
 City Hotel,1,185.0,2017,July,28,12,0.0,3.0,2.0,0.0,0.0,BB,ROU,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,120.6,0.0,1.0
 City Hotel,0,83.0,2015,September,39,23,0.0,2.0,2.0,0.0,0.0,BB,ESP,Groups,TA/TO,0,0.0,0.0,A,D,0.0,No Deposit,1,No company,0.0,Transient-Party,62.0,0.0,0.0
@@ -17239,7 +17239,7 @@ City Hotel,0,156.0,2016,August,36,29,1.0,5.0,2.0,0.0,0.0,BB,BEL,Online TA,TA/TO,
 Resort Hotel,0,109.0,2016,September,38,13,0.0,3.0,2.0,1.0,0.0,BB,BRA,Online TA,TA/TO,0,0.0,0.0,A,F,2.0,No Deposit,240,No company,0.0,Transient,146.5,0.0,2.0
 City Hotel,0,189.0,2015,August,33,11,0.0,4.0,2.0,0.0,0.0,BB,ITA,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient-Party,76.5,0.0,3.0
 Resort Hotel,1,85.0,2015,August,33,11,2.0,5.0,2.0,0.0,0.0,BB,PRT,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,240,No company,0.0,Transient,120.6,0.0,0.0
-City Hotel,0,0.0,2016,November,45,3,0.0,3.0,1.0,0.0,0.0,BB,PRT,Corporate,Corporate,1,0.0,0.0,A,E,1.0,No Deposit,No agent,219,0.0,Transient,0.0,0.0,1.0
+City Hotel,0,0.0,2016,November,45,3,0.0,0.0,1.0,0.0,0.0,BB,PRT,Corporate,Corporate,1,0.0,0.0,A,E,1.0,No Deposit,No agent,219,0.0,Transient,0.0,0.0,1.0
 City Hotel,1,308.0,2016,November,48,23,0.0,3.0,1.0,0.0,0.0,BB,NOR,Online TA,TA/TO,0,0.0,0.0,A,A,0.0,No Deposit,9,No company,0.0,Transient-Party,78.3,0.0,2.0
 Resort Hotel,1,166.0,2017,February,5,3,2.0,5.0,2.0,0.0,0.0,BB,DEU,Online TA,TA/TO,0,0.0,0.0,D,D,2.0,No Deposit,240,No company,0.0,Transient,51.3,0.0,0.0
 City Hotel,0,105.0,2017,May,20,18,0.0,3.0,2.0,0.0,0.0,BB,USA,Online TA,TA/TO,0,0.0,0.0,D,D,0.0,No Deposit,9,No company,0.0,Transient,144.0,0.0,2.0
