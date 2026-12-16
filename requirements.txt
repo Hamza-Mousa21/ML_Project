@@ -1,9 +1,12 @@
-numpy>=2.0
-pandas>=3.0
-scipy
-matplotlib
-scikit-learn==1.9.1
-xgboost==3.4.1
-joblib
-jupyter
-ipykernel
+# Install once with:  pip install -r requirements.txt
+# Using the same libraries on every computer avoids different results and load errors.
+
+numpy>=2.0            # numerical arrays
+pandas>=3.0           # tables: loading, cleaning, grouping
+scipy                 # statistical tests in the data notebook
+matplotlib            # plots
+scikit-learn==1.9.1   # preprocessing, models, metrics (pinned: saved models depend on the version)
+xgboost==3.4.1        # XGBoost model (pinned for the same reason)
+joblib                # saving and loading trained pipelines
+jupyter               # running notebooks
+ipykernel             # Python kernel for Jupyter and VS Code

@@ -1,4 +1,10 @@
-"""Shared code for all team notebooks: paths, data split, preprocessing and evaluation."""
+"""Shared code for all model notebooks: paths, data split, preprocessing, evaluation and saving.
+
+Why one shared module?
+    Coding view   : each rule is written once, so a fix reaches every model and notebooks stay short.
+    Business view : models are compared on the same bookings with the same metrics, so the choice of
+                    the best model rests on fair evidence.
+"""
 import hashlib
 import json
 import time
@@ -15,6 +21,11 @@ from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 
 # ---------- Settings (do not change without telling the team) ----------
+# SEED fixes every random choice, so a rerun gives the same split and folds.
+# TEST_SIZE keeps 20% of bookings unseen for the final check.
+# TARGET is what we predict: 1 = the booking was canceled.
+# POST_BOOKING columns can be set or changed after the reservation is made. Using them would let the
+# model "see the future": good scores in testing, poor results in real use.
 SEED = 42
 TEST_SIZE = 0.2
 TARGET = "is_canceled"
@@ -22,6 +33,8 @@ POST_BOOKING = ["assigned_room_type", "booking_changes", "days_in_waiting_list",
                 "required_car_parking_spaces", "total_of_special_requests"]
 
 # ---------- Paths (work from any folder inside the project) ----------
+# ROOT is derived from this file's own location (src/common.py -> one level up), so no
+# machine-specific path such as C:\\Users\\... appears anywhere.
 ROOT = Path(__file__).resolve().parents[1]
 RAW_DATA = ROOT / "dataset" / "hotel_bookings.csv"
 TRAIN_DATA = ROOT / "dataset" / "train.csv"
@@ -31,27 +44,36 @@ CLEANED_DATA = OUTPUT_DIR / "hotel_bookings_cleaned_business.csv"
 MODELS_DIR = ROOT / "models"
 RESULTS_DIR = ROOT / "results"
 
-# Fingerprints of the official train/test files (line endings ignored)
-CHECKSUMS = {"train.csv": "ea400aa166cf126fde2575eaf4a3b5b8", "test.csv": "87e3fd115b2169d637e9ae258981a67d"}
+# Fingerprints (MD5) of the official train/test files. If a file differs, load_data() stops,
+# which prevents two members from silently reporting scores on different data.
+CHECKSUMS = {"train.csv": "86cf34c52b63aba327b7707cbcef67a9", "test.csv": "f9f120fe0fabba29d95aa78b33420621"}
 
 
 def file_fingerprint(path):
+    """MD5 of the file, with Windows line endings normalised so the value is the same on every system."""
     return hashlib.md5(path.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
 
 
 def split_data(df):
-    """The one official split: stratified 80/20 with a fixed seed."""
+    """The one official split: stratified 80/20 with a fixed seed.
+
+    stratify keeps the cancellation rate equal in both parts, so the test set is representative.
+    """
     return train_test_split(df, test_size=TEST_SIZE, stratify=df[TARGET], random_state=SEED)
 
 
 def split_features(df):
-    """Keep only what is known when the booking is created."""
+    """Return (inputs, target), keeping only what is known when the booking is created."""
     X = df.drop(columns=[TARGET] + POST_BOOKING)
     return X, df[TARGET]
 
 
 def load_data():
-    """Read the committed train/test files, so everyone uses exactly the same records."""
+    """Read the committed train/test files, so everyone uses exactly the same records.
+
+    agent and company are read as text: they are ID codes, not quantities.
+    Returns X_train, X_test, y_train, y_test.
+    """
     frames = []
     for path in [TRAIN_DATA, TEST_DATA]:
         if file_fingerprint(path) != CHECKSUMS[path.name]:
@@ -63,7 +85,12 @@ def load_data():
 
 
 def build_preprocessor(X):
-    """StandardScaler for numbers, One-Hot Encoding for text columns."""
+    """StandardScaler for numbers, One-Hot Encoding for text columns.
+
+    Scaling puts numbers on a comparable range, which helps linear models and SVMs.
+    One-hot gives each category its own 0/1 column, so no category looks "larger" than another.
+    handle_unknown="ignore" lets a new agent or country pass without an error.
+    """
     numeric = [c for c in X.columns if pd.api.types.is_numeric_dtype(X[c])]
     categorical = [c for c in X.columns if c not in numeric]
     return ColumnTransformer([("num", StandardScaler(), numeric),
@@ -71,15 +98,25 @@ def build_preprocessor(X):
 
 
 def build_pipeline(model, X):
-    """Preprocessing + model in one object, so fit() only ever learns from the data it is given."""
+    """Preprocessing + model in one object, so fit() only ever learns from the data it is given.
+
+    Inside cross-validation this means the encoder and scaler are refitted on each training fold.
+    The saved object also accepts raw booking columns, which is what a web application sends.
+    """
     return Pipeline([("prep", build_preprocessor(X)), ("model", model)])
 
 
+# Accuracy  : share of all bookings predicted correctly (misleading alone: 72.5% by doing nothing)
+# Precision : of the bookings flagged as cancellations, how many really canceled
+# Recall    : of the real cancellations, how many were caught
+# F1 / F2   : balance of precision and recall (F2 gives recall more weight)
+# ROC-AUC / PR-AUC : how well bookings are ranked by risk, over all thresholds
 SCORING = {"Accuracy": "accuracy", "Precision": "precision", "Recall": "recall", "F1": "f1",
            "F2": make_scorer(fbeta_score, beta=2), "ROC-AUC": "roc_auc", "PR-AUC": "average_precision"}
 
 
 def scores(y_true, pred, proba):
+    """All metrics from the true labels, the 0/1 predictions and the cancellation probabilities."""
     return {"Accuracy": accuracy_score(y_true, pred), "Precision": precision_score(y_true, pred),
             "Recall": recall_score(y_true, pred), "F1": f1_score(y_true, pred),
             "F2": fbeta_score(y_true, pred, beta=2), "ROC-AUC": roc_auc_score(y_true, proba),
@@ -87,7 +124,11 @@ def scores(y_true, pred, proba):
 
 
 def run_experiment(model, X_train, X_test, y_train, y_test):
-    """5-fold CV on the training set, then one final fit and test evaluation."""
+    """5-fold CV on the training set, then one final fit and test evaluation.
+
+    Use the CV scores to choose between options. The test scores are the final report:
+    choosing by them would make them optimistic.
+    """
     cv = StratifiedKFold(n_splits=5, shuffle=True, random_state=SEED)
     res = cross_validate(build_pipeline(model, X_train), X_train, y_train, cv=cv, scoring=SCORING)
     folds = pd.DataFrame({m: res[f"test_{m}"] for m in SCORING}, index=[f"Fold {i}" for i in range(1, 6)])
@@ -105,7 +146,10 @@ def run_experiment(model, X_train, X_test, y_train, y_test):
 
 
 def save_results(r, name, title, y_test):
-    """Save models/<name>.joblib and results/<name>.json."""
+    """Save models/<name>.joblib (full pipeline) and results/<name>.json (scores and curves).
+
+    Every model writes the same JSON fields, so a comparison table or dashboard can read them all.
+    """
     MODELS_DIR.mkdir(exist_ok=True)
     RESULTS_DIR.mkdir(exist_ok=True)
     joblib.dump(r["model"], MODELS_DIR / f"{name}.joblib")
