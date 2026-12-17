@@ -1,22 +1,25 @@
-# ML_Project
-Hello this is the hotel demand ML project 
+# Hotel Booking Cancellation Prediction
 
+Predicts whether a booking will be canceled, **at the moment it is made**.
+Covers data preparation, Logistic Classification (baseline) and XGBoost.
 
-How to setup the project
+## Setup
+```
+pip install -r requirements.txt
+```
 
-After cloning the repo You need to download the dependencies first
+## Run order
+1. `notebooks/02_data_cleaning.ipynb`
+2. `notebooks/04_preprocessing.ipynb` (official 80/20 split)
+3. `notebooks/models/logistic_regression.ipynb` (cleaned data)
+4. `notebooks/feature_engineering.ipynb` (writes `train_fe.csv`, `test_fe.csv`)
+5. `notebooks/models/xgboost.ipynb` (engineered data)
 
+## Using the shared data and paths
+Every model notebook loads data the same way:
+```python
+from src.common import load_data
 
-**Front end**
-cd front_end
-**npm install**
-if you want to run it then use 
-**npm run dev**
-
-
-**Back end**
-cd back_end
-**pip install fastapi uvicorn**
-If you want to run it then use this command
-**uvicorn main:app --reload**
-
+X_train, X_test, y_train, y_test = load_data(engineered=True)   # False = cleaned data
+```
+All paths are defined in `src/common.py`, so no notebook contains a machine-specific path.
