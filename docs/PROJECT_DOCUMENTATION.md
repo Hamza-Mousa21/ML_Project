@@ -1,6 +1,6 @@
 # Hotel Booking Cancellation Prediction: Project Documentation
 
-This document records the shared data work, the shared code, and the Logistic Regression and XGBoost models. Each decision is explained from the coding side and from the business side.
+This document records the shared data work, the shared code, and the Logistic Classification and XGBoost models. Each decision is explained from the coding side and from the business side.
 
 ## 1. Business problem
 
@@ -48,6 +48,8 @@ models/<name>.joblib                       results/<name>.json
 | `notebooks/splitting_data.ipynb` | Creates the official train and test files | Every model is examined on the same bookings |
 | `dataset/train.csv`, `dataset/test.csv` | The fixed split | Removes "different data" as a reason for different scores |
 | `notebooks/models/logistic_regression.ipynb` | Linear model, end to end | A simple reference that is easy to explain |
+| `notebooks/feature_engineering.ipynb` | Tests new features one at a time | Shows which new information improves the risk score |
+| `dataset/train_fe.csv`, `dataset/test_fe.csv` | The split plus the kept feature | Shared input for the next models |
 | `notebooks/models/xgboost.ipynb` | Boosted-tree model, end to end | Stronger ranking of risky bookings |
 | `models/*.joblib` | Trained pipeline (preprocessing and model) | Can be connected to a booking system |
 | `results/*.json` | Scores and curve points | Input for comparisons and dashboards |
@@ -68,7 +70,7 @@ models/<name>.joblib                       results/<name>.json
 | Zero nights (651) | 1 night, weekend or week night by arrival day | Every use of a room counts as at least one night |
 | Zero `adr` (1,778) | Kept | Complimentary stays are possible |
 | Outliers | Kept | Long lead times and long stays are real bookings. A few extreme values should be checked with the hotel |
-| Feature engineering | None | Every input can be traced to an original booking field |
+| Feature engineering | Done as a separate stage (section 15) | The baseline stays comparable |
 
 ### 5.1 Why the zero correction ignores the outcome
 
@@ -141,14 +143,14 @@ A column is used only if it is treated as known when the booking is created.
 
 | Model | Settings | How it works | Why it was chosen |
 |---|---|---|---|
-| Logistic Regression | `max_iter=5000`, `random_state=42` | A weighted sum of the inputs becomes a probability | Fast, explainable, a minimum level to beat |
+| Logistic Classification | `max_iter=5000`, `random_state=42` | A weighted sum of the inputs becomes a probability | Fast, explainable, a minimum level to beat |
 | XGBoost | Library defaults, `eval_metric="logloss"`, `random_state=42` | Trees are added one by one to correct earlier errors | Can capture non-linear patterns and combinations |
 
 No hyperparameter tuning was done. Validation is stratified 5-fold cross-validation on the training set.
 
 ## 12. Results
 
-| Metric | Logistic Regression | XGBoost |
+| Metric | Logistic Classification | XGBoost |
 |---|---|---|
 | CV accuracy (mean) | 0.764 | 0.804 |
 | CV F1 (mean) | 0.464 | 0.604 |
@@ -163,21 +165,21 @@ No hyperparameter tuning was done. Validation is stratified 5-fold cross-validat
 
 ### 12.1 Test set in booking terms (4,805 real cancellations)
 
-| Outcome | Logistic Regression | XGBoost |
+| Outcome | Logistic Classification | XGBoost |
 |---|---|---|
 | Kept bookings correctly left alone | 11,586 | 11,367 |
 | False alarms | 1,089 | 1,308 |
 | Missed cancellations | 2,980 | 2,141 |
 | Caught cancellations | 1,825 | 2,664 |
 
-XGBoost catches 839 more cancellations than Logistic Regression, with 219 more false alarms.
+XGBoost catches 839 more cancellations than Logistic Classification, with 219 more false alarms.
 
 - **Missed cancellation:** a room may stay empty.
 - **False alarm:** a genuine guest may be asked for extra confirmation.
 
 ### 12.2 What the models rely on
 
-In XGBoost, `agent` (28%), `country` (24%), `market_segment` (13%) and `deposit_type` (7%) carry the most importance. Importance does not show direction and favours columns with many categories. In Logistic Regression, several large weights belong to single company, agent or country codes, so they should be read with caution. Treating guests differently by nationality can raise fairness and legal questions.
+In XGBoost, `agent` (28%), `country` (24%), `market_segment` (13%) and `deposit_type` (7%) carry the most importance. Importance does not show direction and favours columns with many categories. In Logistic Classification, several large weights belong to single company, agent or country codes, so they should be read with caution. Treating guests differently by nationality can raise fairness and legal questions.
 
 ### 12.3 Decision threshold
 
@@ -185,8 +187,8 @@ The models flag a booking when the probability is at least 0.5. These figures co
 
 | Model | Threshold | Precision | Recall | F1 | Share flagged |
 |---|---|---|---|---|---|
-| Logistic Regression | 0.5 | 0.62 | 0.37 | 0.46 | 17% |
-| Logistic Regression | 0.3 | 0.51 | 0.72 | 0.60 | 39% |
+| Logistic Classification | 0.5 | 0.62 | 0.37 | 0.46 | 17% |
+| Logistic Classification | 0.3 | 0.51 | 0.72 | 0.60 | 39% |
 | XGBoost | 0.5 | 0.68 | 0.54 | 0.60 | 22% |
 | XGBoost | 0.3 | 0.55 | 0.85 | 0.66 | 43% |
 
@@ -209,5 +211,126 @@ A low threshold suits a cheap action such as an automatic reminder. A costly act
 - The split is random, not by date, so performance on a future season is not measured.
 - The timing of several inputs is assumed (section 8.2).
 - Corrected guests and nights are estimates (under 1% of bookings).
-- No tuning, no feature engineering, no outlier treatment.
+- No tuning and no outlier treatment. Feature engineering was tested with Logistic Classification only (section 15).
 - The data covers two hotels and may not transfer to others.
+
+## 15. Feature engineering (Logistic Classification)
+
+Notebook: `notebooks/feature_engineering.ipynb`.
+
+### 15.1 Method
+
+1. The official 80/20 split is made once. The test set is not used to choose features.
+2. Each new feature is added alone to the training data and Logistic Classification is scored with the same stratified 5 folds.
+3. Mean F1, mean recall and their standard deviations are recorded.
+4. **Rule, fixed before the results:** keep a feature if mean F1 rises by at least 0.005 and improves in all 5 folds.
+5. Features that pass alone are then added one by one, best first, under the same rule.
+6. The model is fitted on the whole training set with the kept features and tested.
+
+Baseline (no new features): F1 0.4644 ± 0.0027, recall 0.3724 ± 0.0040.
+
+### 15.2 Effect of every feature, each added alone
+
+| Feature | Code | Business meaning | CV F1 (mean ± std) | F1 change | CV recall (mean ± std) | Decision | Reason |
+|---|---|---|---|---|---|---|---|
+| `total_nights` | weekend nights + week nights | Length of the stay | 0.4645 ± 0.0031 | +0.0002 | 0.3725 ± 0.0041 | Drop | A sum of two inputs; a linear model can already build it |
+| `weekend_share` | weekend nights / all nights | Leisure weekend or working-week stay | 0.4646 ± 0.0027 | +0.0003 | 0.3728 ± 0.0033 | Drop | Little information beyond the two night counts |
+| `total_guests` | adults + children + babies | Size of the party | 0.4643 ± 0.0029 | -0.0001 | 0.3722 ± 0.0041 | Drop | A sum of existing inputs |
+| `is_family` | 1 if children or babies > 0 | Family booking | 0.4655 ± 0.0034 | +0.0011 | 0.3736 ± 0.0045 | Drop | Already carried by `children` and `babies` |
+| `has_prev_cancel` | 1 if previous_cancellations > 0 | Guest who canceled before, a clear warning sign | 0.4702 ± 0.0034 | +0.0059 | 0.3780 ± 0.0049 | Drop | Real jump in risk, but the extra gain over the lead time groups is below the rule |
+| `prev_total` | previous cancellations + previous kept bookings | How much history the hotel has with the guest | 0.4644 ± 0.0031 | +0.0000 | 0.3724 ± 0.0044 | Drop | A sum of existing inputs |
+| `prev_cancel_ratio` | previous cancellations / previous bookings | Reliability of a returning guest | 0.4699 ± 0.0028 | +0.0055 | 0.3771 ± 0.0045 | Drop (borderline) | Passes alone; just under the threshold on top of the lead time groups |
+| `lead_time_group` | `pd.cut` of lead_time: 0-7, 8-30, 31-90, 91-180, 180+ | How far ahead the guest booked | 0.5016 ± 0.0034 | +0.0372 | 0.4106 ± 0.0041 | **Keep** | Captures the non-linear rise of cancellations with lead time |
+| `lead_time_log` | `np.log1p(lead_time)` | Same idea on a compressed scale | 0.4993 ± 0.0021 | +0.0349 | 0.4111 ± 0.0035 | Drop | Repeats what the groups already describe |
+| `arrival_dow` | weekday of the arrival date | Weekend or weekday arrival | 0.4673 ± 0.0027 | +0.0030 | 0.3754 ± 0.0035 | Drop | Weak and unstable between folds |
+| `booking_month` | month of arrival date minus lead_time | When the guest decided to book | 0.4656 ± 0.0038 | +0.0012 | 0.3730 ± 0.0041 | Drop | Built from inputs the model already has |
+| `booking_dow` | weekday of arrival date minus lead_time | Booking behaviour during the week | 0.4658 ± 0.0018 | +0.0014 | 0.3737 ± 0.0039 | Drop | Very weak signal |
+| `month_sin_cos` | sine and cosine of the arrival month | The yearly cycle | 0.4638 ± 0.0026 | -0.0006 | 0.3719 ± 0.0036 | Drop | One-hot months already give each month a weight |
+| `season` | month mapped to four seasons | High and low season | 0.4642 ± 0.0023 | -0.0002 | 0.3722 ± 0.0035 | Drop | A coarser copy of the month |
+| `adr_per_person` | adr / (adults + children) | Price paid per guest | 0.4653 ± 0.0034 | +0.0009 | 0.3731 ± 0.0045 | Drop | Consistent but negligible |
+| `booking_value` | adr x nights | Money at risk if canceled | 0.4642 ± 0.0032 | -0.0001 | 0.3723 ± 0.0045 | Drop | No predictive gain; still useful to rank flagged bookings |
+| `has_agent` | 1 if an agent is recorded | Booked through an intermediary | 0.4645 ± 0.0030 | +0.0001 | 0.3725 ± 0.0041 | Drop | Already in the one-hot agent columns |
+| `has_company` | 1 if a company is recorded | Corporate booking | 0.4638 ± 0.0022 | -0.0005 | 0.3717 ± 0.0032 | Drop | Already in the one-hot company columns |
+| `segment_deposit` | market segment joined with deposit type | Channel and payment policy together | 0.4640 ± 0.0030 | -0.0003 | 0.3719 ± 0.0038 | Drop | Adds little to the two separate columns |
+| `hotel_segment` | hotel joined with market segment | Channel behaviour in each hotel | 0.4649 ± 0.0030 | +0.0005 | 0.3727 ± 0.0041 | Drop | Adds little to the two separate columns |
+| `is_local` | 1 if country is PRT | Domestic or foreign guest | 0.4645 ± 0.0031 | +0.0002 | 0.3725 ± 0.0045 | Drop | Already in the one-hot country columns |
+
+### 15.3 Combining
+
+| Added | CV F1 | Extra gain | Folds better | Decision |
+|---|---|---|---|---|
+| `lead_time_group` | 0.5016 | +0.0372 | 5 | Keep |
+| `lead_time_log` on top | 0.5010 | -0.0006 | 2 | Drop |
+| `has_prev_cancel` on top | 0.5058 | +0.0042 | 5 | Drop |
+| `prev_cancel_ratio` on top | 0.5066 | +0.0050 (0.00495) | 5 | Drop (borderline) |
+
+### 15.4 The kept feature
+
+**Coding:** `pd.cut(lead_time, [-1, 7, 30, 90, 180, inf])`, then one-hot encoded with the other categories. It uses only the value of its own row, so it does not leak information. `lead_time` itself stays in the model.
+
+**Business:** the cancellation rate in the training data by group:
+
+| Days booked ahead | Bookings | Canceled |
+|---|---|---|
+| 0-7 | 14,657 | 8.3% |
+| 8-30 | 13,069 | 25.5% |
+| 31-90 | 18,271 | 32.0% |
+| 91-180 | 14,460 | 35.0% |
+| 180+ | 9,459 | 39.6% |
+
+Bookings made within a week need little follow-up. Bookings made months ahead are better candidates for a reconfirmation message.
+
+### 15.5 Result
+
+| Metric | Without | With `lead_time_group` |
+|---|---|---|
+| CV F1 | 0.464 | 0.502 |
+| CV recall | 0.372 | 0.411 |
+| Test precision | 62.6% | 64.5% |
+| Test recall | 38.0% | 41.5% |
+| Test F1 | 0.473 | 0.505 |
+| Test ROC-AUC | 0.810 | 0.825 |
+| Caught cancellations (of 4,805) | 1,825 | 1,992 |
+| False alarms | 1,089 | 1,097 |
+
+On the test set the model catches 167 more cancellations with 8 more false alarms.
+
+**Note:** the test set had already been scored by earlier versions of the model. The choice of features relied on cross-validation only.
+
+### 15.6 Using the result
+
+- `dataset/train_fe.csv` and `dataset/test_fe.csv` are the official files plus `lead_time_group`.
+- The saved model `models/logistic_classification_fe.joblib` expects the 24 booking inputs plus `lead_time_group`, so an application must compute it for each new booking.
+- A feature that helps a linear model may not help tree models. Each model should be compared with and without it.
+
+### 15.7 Proposed cleaning and feature list
+
+| Item | How it is handled |
+|---|---|
+| `total_guests = adults + children + babies` | Tested (15.2). F1 change -0.0001, not kept |
+| `got_same_room = reserved_room_type == assigned_room_type` | Tested, **not allowed**: CV F1 0.4952 ± 0.0034 against 0.4644, but the room is assigned around arrival (target leakage). Only 4.8% of bookings with a different room are canceled, against 31.5% with the same room |
+| `company`: 1 if not missing, else 0 | Tested as `has_company`. Missing values are labeled `No company` in cleaning. F1 change -0.0005, not kept; the company ID stays in the model |
+| `agent`: ID as text, `No agent` if missing | Done in data cleaning and read as text |
+| Drop `reservation_status`, `reservation_status_date` | Done in data cleaning |
+
+The model is called Logistic Classification in this document. In code it is the scikit-learn class `LogisticRegression`; some file names keep `logistic_regression`.
+
+## 16. XGBoost with the engineered data
+
+Notebook: `notebooks/models/xgboost_fe.ipynb`, trained on `train_fe.csv`. It replaces the XGBoost run without feature engineering, whose scores are kept here and in section 12.
+
+| Metric | Without | With `lead_time_group` |
+|---|---|---|
+| CV F1 | 0.604 ± 0.009 | 0.607 ± 0.006 |
+| Test F1 | 0.607 | 0.606 |
+| Test recall | 55.4% | 54.8% |
+| Test precision | 67.1% | 67.7% |
+| Test ROC-AUC | 0.873 | 0.872 |
+| Caught / missed / false alarms | 2,664 / 2,141 / 1,308 | 2,631 / 2,174 / 1,253 |
+
+**Coding:** the feature carries 0.5% of the model importance; trees already split `lead_time` on their own.
+
+**Business:** the feature does not change which bookings XGBoost can protect. It matters for the linear model.
+
+Files: `models/xgboost_fe.joblib`, `results/xgboost_fe.json`. The files `notebooks/models/xgboost.ipynb`, `models/xgboost.joblib` and `results/xgboost.json` are removed; where earlier sections mention them, use the `_fe` versions.
+
