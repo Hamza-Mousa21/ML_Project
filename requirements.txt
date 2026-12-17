@@ -3,6 +3,8 @@
 
 numpy>=2.0            # numerical arrays
 pandas>=3.0           # tables: loading, cleaning, grouping
+scipy                 # statistical tests in the data notebook
+matplotlib            # plots
 scikit-learn==1.9.1   # preprocessing, models, metrics (pinned: saved models depend on the version)
 xgboost==3.4.1        # XGBoost model (pinned for the same reason)
 joblib                # saving and loading trained pipelines

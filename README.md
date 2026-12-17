@@ -23,3 +23,19 @@ from src.common import load_data
 X_train, X_test, y_train, y_test = load_data(engineered=True)   # False = cleaned data
 ```
 All paths are defined in `src/common.py`, so no notebook contains a machine-specific path.
+
+## Web application
+
+**Front end**
+```
+cd front_end
+npm install
+npm run dev
+```
+
+**Back end**
+```
+cd back_end
+pip install fastapi uvicorn
+uvicorn main:app --reload
+```
