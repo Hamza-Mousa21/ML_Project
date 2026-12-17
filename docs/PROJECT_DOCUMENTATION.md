@@ -328,9 +328,23 @@ Notebook: `notebooks/models/xgboost_fe.ipynb`, trained on `train_fe.csv`. It rep
 | Test ROC-AUC | 0.873 | 0.872 |
 | Caught / missed / false alarms | 2,664 / 2,141 / 1,308 | 2,631 / 2,174 / 1,253 |
 
-**Coding:** the feature carries 0.5% of the model importance; trees already split `lead_time` on their own.
+**Coding:** the feature carries 0.5% of the model importance; so it adds little to the trees.
 
 **Business:** the feature does not change which bookings XGBoost can protect. It matters for the linear model.
 
 Files: `models/xgboost_fe.joblib`, `results/xgboost_fe.json`. The files `notebooks/models/xgboost.ipynb`, `models/xgboost.joblib` and `results/xgboost.json` are removed; where earlier sections mention them, use the `_fe` versions.
+
+## 17. Features combined (Logistic Classification)
+
+Cross-validation on the training set, compared with `lead_time_group` alone (F1 0.502) on the same folds.
+
+| Set | CV F1 | CV recall | Gain | Folds better |
+|---|---|---|---|---|
+| `lead_time_group` + previous history + booking channel | 0.507 ± 0.003 | 0.415 | +0.005 | 5 |
+| All features except `lead_time_log` | 0.508 ± 0.005 | 0.417 | +0.006 | 4 |
+| All features | 0.511 ± 0.005 | 0.420 | +0.009 | 5 |
+
+**Coding:** features that fail one by one still add a little together, and two of these sets pass the threshold.
+
+**Business:** `lead_time_group` alone brings +0.037 and is easy to explain and to compute. The rest adds less than 0.009 and needs many more fields, so it was not adopted. This is a choice for simplicity, not proof that the other features carry no information.
 
