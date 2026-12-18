@@ -33,7 +33,8 @@ TRAIN_DATA = PROCESSED_DIR / "train.csv"
 TEST_DATA = PROCESSED_DIR / "test.csv"
 TRAIN_FE_DATA = PROCESSED_DIR / "train_fe.csv"
 TEST_FE_DATA = PROCESSED_DIR / "test_fe.csv"
-MODELS_DIR = ROOT / "models"
+MODELS_DIR = ROOT / "notebooks" / "models" / "saved_models"
+RESULTS_DIR = ROOT / "notebooks" / "models" / "results"
 
 # Fingerprints (MD5) of the official train/test files. load_data() stops if a file differs.
 CHECKSUMS = {"train.csv": "4f49b3a6a9b3ea2be134a7569829bda5", "test.csv": "6b8a8b58207dce5cef1eca82a50d5e78"}
