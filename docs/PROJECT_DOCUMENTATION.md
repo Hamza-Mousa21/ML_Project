@@ -26,7 +26,7 @@ Main metric: F1 of the canceled class, read with recall and precision.
 | `total_of_special_requests` | Requests can be added later |
 
 ## 4. Split
-Stratified 80/20, seed 42: 69,916 training and 17,480 test bookings. Choices use 5-fold cross-validation on training data; the test set is kept for the final evaluation.
+Stratified 80/20, seed 42: 69,916 training and 17,480 test bookings. Choices use 5-fold cross-validation on training data; the test set is used only for the final evaluation.
 
 ## 5. Feature engineering (Logistic Classification)
 Features are added one on top of another; each step is compared with the last accepted one.
@@ -40,12 +40,16 @@ Features are added one on top of another; each step is compared with the last ac
 | + `season` | 0.4969 | 0.4047 | Not accepted |
 | + `got_same_room` | 0.5263 | 0.4403 | Rejected, leakage |
 
-## 6. Models (5-fold cross-validation on training data)
-| Model | Data | CV F1 |
-|---|---|---|
-| Logistic Classification | cleaned | 0.464 |
-| Logistic Classification | engineered | 0.499 |
-| XGBoost | engineered | 0.605 |
+## 6. Results
+Evaluation uses the team functions in `notebooks/models/evaluation.py`. Cross-validation is on the training set, the test columns are on the 17,480 test bookings. Results are saved in `notebooks/models/results/` and models in `notebooks/models/saved_models/`.
+
+| Model | Data | CV F1 | Test precision | Test recall | Test F1 | Test F2 |
+|---|---|---|---|---|---|---|
+| Logistic Classification | cleaned | 0.464 | 62.6% | 38.0% | 0.473 | 0.412 |
+| Logistic Classification | engineered | 0.498 | 64.4% | 40.6% | 0.498 | 0.439 |
+| XGBoost | engineered | 0.605 | 67.8% | 54.5% | 0.604 | 0.567 |
+
+XGBoost has CV F1 0.604 without feature engineering and 0.605 with it: no real difference.
 
 ## 7. Not done yet
-Test set evaluation and saved result files (waiting for the shared evaluation framework), outlier handling (waiting for the outlier analysis), hyperparameter tuning.
+Outlier handling (waiting for the outlier analysis), class weights and hyperparameter tuning (to be agreed with the team).
