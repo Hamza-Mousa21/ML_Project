@@ -141,3 +141,16 @@ button:focus-visible, input:focus-visible, select:focus-visible, summary:focus-v
 
 .bk-overview-column .bk-insight-panel { margin-top: 0; }
 .bk-overview-column .bk-insights { grid-template-columns: 1fr; }
+
+.bk-subheading { margin: 18px 0 9px; font-size: 15px; color: var(--ink); }
+.bk-params table { white-space: normal; }
+.bk-params td { overflow-wrap: anywhere; }
+.bk-params td:first-child { width: 62%; }
+.bk-chart-controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: end; }
+.bk-chart-controls label { display: grid; gap: 5px; font-size: 12px; font-weight: 600; color: var(--text); }
+.bk-chart-controls select { min-width: 135px; }
+.bk-metric-controls { align-items: flex-start; }
+.bk-metric-axis { display: flex; justify-content: space-between; font-size: 10px; color: var(--muted); font-variant-numeric: tabular-nums; margin: 16px 0 6px; }
+.bk-no-score { font-size: 11px; font-style: italic; color: var(--muted); border-bottom: 1px dashed var(--line); padding-bottom: 4px; }
+.bk-example-note { margin: 8px 0 0 !important; font-size: 12px; }
+@media (max-width: 760px) { .bk-chart-controls { width: 100%; }.bk-chart-controls label { flex: 1; min-width: 125px; }.bk-chart-controls select { min-width: 0; width: 100%; } }

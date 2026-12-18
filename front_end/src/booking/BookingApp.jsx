@@ -55,15 +55,17 @@ function Exploration({data}) {
     <details className="bk-panel bk-schema"><summary>Dataset schema · {data.features.length} input features</summary><div>{data.features.map(f=><code key={f}>{f}</code>)}</div><p className="bk-muted">Source: {data.name} · target: is_canceled</p></details>
   </>
 }
+const fieldHints={arrival_date_week_number:"Use the dataset's recorded week number.",meal:'BB: bed & breakfast; HB: half board; FB: full board; SC: self catering.',distribution_channel:'TA/TO: travel agent / tour operator.',adr:'Average daily rate.'}
 function Prediction({data, models}) {
   const [values,setValues]=useState({})
+  const [exampleUsed,setExampleUsed]=useState(false)
   const available=models.filter(m=>m.saved)
   const [model,setModel]=useState(available[0]?.id||'')
   useEffect(()=>{if(!available.some(m=>m.id===model))setModel(available[0]?.id||'')},[models,model])
   const [state,setState]=useState({kind:'idle'})
   const [loading,setLoading]=useState(false)
-  const edit=(key,value)=>{setValues(old=>({...old,[key]:value}));setState({kind:'idle'})}
-  const fill=()=>{setValues(Object.fromEntries(data.features.map(key=>[key,String(data.fields[key].example)])));setState({kind:'idle'})}
+  const edit=(key,value)=>{setExampleUsed(false);setValues(old=>({...old,[key]:value}));setState({kind:'idle'})}
+  const fill=()=>{setExampleUsed(true);setValues(Object.fromEntries(data.features.map(key=>[key,String(data.fields[key].example)])));setState({kind:'idle'})}
   const completed=data.features.filter(key=>values[key]!==undefined&&values[key]!=='').length
   const submit=async event=>{
     event.preventDefault()
@@ -90,12 +92,12 @@ function Prediction({data, models}) {
     <div className="bk-heading"><div><div className="bk-kicker">Booking-time classification</div><h1>Predict cancellation</h1><p>Enter known booking details to request a prediction from a trained model.</p></div><button className="bk-secondary" disabled={loading} onClick={fill}>Use example values</button></div>
     <div className="bk-predgrid">
       <form onSubmit={submit} className="bk-form">
-        <div className="bk-panel bk-form-progress"><div className="bk-barlabel"><strong>Booking details</strong><span>{completed} / {data.features.length} fields completed</span></div><div className="bk-track" role="progressbar" aria-label="Completed fields" aria-valuenow={completed} aria-valuemin={0} aria-valuemax={data.features.length}><div className="bk-bar" style={{width:(completed/data.features.length*100)+'%'}}/></div></div>
+        <div className="bk-panel bk-form-progress"><div className="bk-barlabel"><strong>Booking details</strong><span>{completed} / {data.features.length} fields completed</span></div><div className="bk-track" role="progressbar" aria-label="Completed fields" aria-valuenow={completed} aria-valuemin={0} aria-valuemax={data.features.length}><div className="bk-bar" style={{width:(completed/data.features.length*100)+'%'}}/></div>{exampleUsed&&<p className="bk-muted bk-example-note">Example values combine training medians and modes; they are illustrative, not a single observed reservation. Verify the dates before using for a real booking.</p>}</div>
         {GROUPS.map(([name,fields])=><fieldset className="bk-panel" key={name} disabled={loading}><legend>{name}</legend><div className="bk-fields">{fields.map(([key,label])=>{
           const field=data.fields[key]
-          return <label key={key}>{label}{key==='is_repeated_guest'?<select required value={values[key]??''} onChange={e=>edit(key,e.target.value)}><option value="">Select guest type</option><option value="0">No — first-time guest</option><option value="1">Yes — returning guest</option></select>:field.kind==='category'?<select required value={values[key]??''} onChange={e=>edit(key,e.target.value)}><option value="">Select {label.toLowerCase()}</option>{field.options.map(option=><option key={option} value={option}>{option}</option>)}</select>:<input required type="number" step={field.integer?1:'any'} min={field.minAllowed} max={field.maxAllowed??undefined} value={values[key]??''} onChange={e=>edit(key,e.target.value)} placeholder={String(field.example)}/>}{key==='arrival_date_week_number'&&<small className="bk-fieldhint">Use the dataset's recorded week number.</small>}</label>
+          return <label key={key}>{label}{key==='is_repeated_guest'?<select required value={values[key]??''} onChange={e=>edit(key,e.target.value)}><option value="">Select guest type</option><option value="0">No — first-time guest</option><option value="1">Yes — returning guest</option></select>:field.kind==='category'?<select required value={values[key]??''} onChange={e=>edit(key,e.target.value)}><option value="">Select {label.toLowerCase()}</option>{field.options.map(option=><option key={option} value={option}>{option}</option>)}</select>:<input required type="number" step={field.integer?1:'any'} min={field.minAllowed} max={field.maxAllowed??undefined} value={values[key]??''} onChange={e=>edit(key,e.target.value)} placeholder={String(field.example)}/>}{fieldHints[key]&&<small className="bk-fieldhint">{fieldHints[key]}</small>}</label>
         })}</div></fieldset>)}
-        <div className="bk-actions"><button className="bk-secondary" type="button" disabled={loading} onClick={()=>{setValues({});setState({kind:'idle'})}}>Clear form</button><button className="bk-primary" type="submit" disabled={loading||!model}>{loading?'Predicting…':'Predict cancellation'}</button></div>
+        <div className="bk-actions"><button className="bk-secondary" type="button" disabled={loading} onClick={()=>{setExampleUsed(false);setValues({});setState({kind:'idle'})}}>Clear form</button><button className="bk-primary" type="submit" disabled={loading||!model}>{loading?'Predicting…':'Predict cancellation'}</button></div>
       </form>
       <aside className="bk-resultcol"><section className="bk-panel"><h2>Prediction model</h2><p className="bk-muted">Saved pipelines trained on engineered inputs.</p><label className="bk-model">Model<select value={model} disabled={loading} onChange={e=>{setModel(e.target.value);setState({kind:'idle'})}}>{!available.length&&<option value="">Train or load a model first</option>}{available.map(m=><option value={m.id} key={m.id}>{m.label}</option>)}</select></label></section>
       <section className="bk-panel bk-result" aria-live="polite"><h2>Prediction result</h2>{state.kind==='success'?<><span className={'bk-resultbadge '+(state.result.prediction?'risk':'safe')}>{state.result.prediction?'Canceled / no-show predicted':'Not canceled predicted'}</span><strong className="bk-prob">{percent(state.result.probability)}</strong><div className="bk-track bk-prob-track" aria-hidden="true"><div className={'bk-bar '+(state.result.prediction?'bk-risk-bar':'')} style={{width:(state.result.probability*100)+'%'}}/></div><p className="bk-muted">Model-estimated cancellation probability (class 1). Not a guaranteed outcome.</p><small className="bk-result-model">Model: {models.find(m=>m.id===state.model)?.label||state.model}</small></>:state.kind==='error'?<div className="bk-error" role="alert">{state.message}</div>:<p className="bk-empty">{loading?'Requesting prediction…':'Complete the form and select Predict cancellation to view a result.'}</p>}</section>
@@ -111,6 +113,39 @@ async function api(path,options) {
 }
 const fmt=v=>typeof v==='number'?v.toFixed(4):'—'
 const scoreFields=['accuracy','precision','recall','f1','roc_auc']
+const metricLabels={accuracy:'Accuracy',precision:'Precision',recall:'Recall',f1:'F1',roc_auc:'ROC AUC'}
+const validMetric=v=>typeof v==='number'&&Number.isFinite(v)
+function comparisonCsv(data,models,source){
+  const header=['dataset','result_source','model','status','feature_variant',...scoreFields.flatMap(k=>['cv_'+k+'_mean','cv_'+k+'_std']),...scoreFields.map(k=>'test_'+k)]
+  const cells=models.map(m=>{
+    const r=source==='run'?m.run:m.archive
+    const comparable=r?.variant==='engineered'
+    return [data.name,source==='run'?'app experiment':'team notebook',m.label,comparable?'available':r?'different/unverified features':'pending',r?.variant??'',...scoreFields.flatMap(k=>[comparable&&validMetric(r.cv?.[k]?.mean)?r.cv[k].mean:'',comparable&&validMetric(r.cv?.[k]?.std)?r.cv[k].std:'']),...scoreFields.map(k=>comparable&&validMetric(r.test?.[k])?r.test[k]:'')]
+  })
+  const quote=v=>'"'+String(v).replaceAll('"','""')+'"'
+  return [header,...cells].map(row=>row.map(quote).join(',')).join('\r\n')
+}
+function downloadComparison(data,models,source){
+  const blob=new Blob(['\ufeff',comparisonCsv(data,models,source)],{type:'text/csv;charset=utf-8;'})
+  const url=URL.createObjectURL(blob)
+  const a=document.createElement('a')
+  a.href=url
+  a.download='booking-model-comparison-'+(source==='run'?'app':'notebook')+'.csv'
+  document.body.appendChild(a)
+  a.click()
+  a.remove()
+  setTimeout(()=>URL.revokeObjectURL(url),1000)
+}
+function MetricComparison({rows,source}){
+  const [metric,setMetric]=useState('f1')
+  const [split,setSplit]=useState('cv')
+  const score=r=>split==='cv'?r.cv?.[metric]?.mean:r.test?.[metric]
+  return <section className="bk-panel bk-comparechart"><div className="bk-panelhead bk-metric-controls"><div><h2>Compare metrics</h2><p className="bk-muted">{source==='run'?'Fixed app experiments':'Team notebook results'} · {split==='cv'?'training cross-validation mean':'held-out test scores (reporting only)'}</p></div><div className="bk-chart-controls"><label>Evaluation set<select value={split} onChange={e=>setSplit(e.target.value)}><option value="cv">Cross-validation</option><option value="test">Test set</option></select></label><label>Metric<select value={metric} onChange={e=>setMetric(e.target.value)}>{scoreFields.map(k=><option key={k} value={k}>{metricLabels[k]}</option>)}</select></label></div></div>
+    <div className="bk-metric-axis" aria-hidden="true"><span>0.00</span><span>0.25</span><span>0.50</span><span>0.75</span><span>1.00</span></div>
+    {rows.length?rows.map(({label,r})=>{const v=score(r);return <div className="bk-chartrow" key={label}><div className="bk-barlabel"><span>{label}</span><strong>{fmt(v)}{split==='cv'&&validMetric(r.cv?.[metric]?.std)?' ± '+fmt(r.cv[metric].std):''}</strong></div>{validMetric(v)?<div className="bk-track"><div className="bk-bar" style={{width:Math.max(0,Math.min(1,v))*100+'%'}}/></div>:<div className="bk-no-score">Not available</div>}</div>}):<p className="bk-empty">No comparable results available.</p>}
+    <p className="bk-muted">Model selection remains based on CV F1. Test metrics are descriptive, not tuning criteria.</p>
+  </section>
+}
 function DataSource({data,onChange}) {
   const [error,setError]=useState(''),[busy,setBusy]=useState(false)
   async function upload(e){
@@ -133,7 +168,7 @@ function Results({result, onImportance, importance, importanceBusy}){
   return <div className="bk-results">
     <section className="bk-panel"><div className="bk-panelhead"><div><h2>{result.label} — performance</h2><p className="bk-muted">{result.source} · {result.variant} features · positive class: cancellation</p></div><span className="bk-tag">{result.best_parameters?'Parameters recorded':'Tuning not recorded'}</span></div>
       <div className="bk-tablewrap"><table><thead><tr><th>Metric</th><th>CV mean</th><th>CV std</th><th>Test</th></tr></thead><tbody>{scoreFields.map(k=><tr key={k}><td>{k.replace('_',' ').toUpperCase()}</td><td>{fmt(values[k]?.mean)}</td><td>{fmt(values[k]?.std)}</td><td>{fmt(result.test?.[k])}</td></tr>)}</tbody></table></div>
-      <p className="bk-muted">Best parameters</p>{result.best_parameters?<pre className="bk-json">{JSON.stringify(result.best_parameters,null,2)}</pre>:<p className="bk-muted">Not present in the saved notebook JSON. No parameters inferred.</p>}{result.note&&<p className="bk-error">{result.note}</p>}
+      <h3 className="bk-subheading">Best parameters</h3>{result.best_parameters&&Object.keys(result.best_parameters).length?<div className="bk-tablewrap bk-params"><table><thead><tr><th>Parameter</th><th>Selected value</th></tr></thead><tbody>{Object.entries(result.best_parameters).map(([name,value])=><tr key={name}><td><code>{name}</code></td><td>{typeof value==='string'?value:JSON.stringify(value)}</td></tr>)}</tbody></table></div>:<p className="bk-muted">Not present in the saved notebook JSON. No parameters inferred.</p>}{result.note&&<p className="bk-error">{result.note}</p>}
     </section>
     <div className="bk-grid">
       <section className="bk-panel"><h2>Confusion matrix</h2><p className="bk-muted">Rows: actual · columns: predicted</p>{cm?.length===2?<><div className="bk-matrix"><span></span><span>Not canceled</span><span>Canceled</span><span>Not canceled</span><div className="bk-good"><b>{number.format(cm[0][0])}</b>TN</div><div className="bk-bad"><b>{number.format(cm[0][1])}</b>FP</div><span>Canceled</span><div className="bk-bad"><b>{number.format(cm[1][0])}</b>FN</div><div className="bk-good"><b>{number.format(cm[1][1])}</b>TP</div></div><p className="bk-muted">{number.format(cm[1][1])} cancellations detected; {number.format(cm[1][0])} missed; {number.format(cm[0][1])} false alerts.</p></>:<p>Not recorded.</p>}</section>
@@ -178,9 +213,9 @@ function Compare({data,models}){
   }
   return <><div className="bk-heading"><div><div className="bk-kicker">Model comparison</div><h1>Compare performance</h1><p>Rank by training cross-validation F1, not test performance.</p></div><select aria-label="Comparison source" value={source} onChange={e=>setSource(e.target.value)}>{data.id==='official'&&<option value="notebook">Team notebook results</option>}<option value="run">Fixed app experiments</option></select></div>
     {best&&<div className="bk-panel bk-winner"><div><span className="bk-kicker">Highest available CV F1</span><h2>{best.label}</h2><p className="bk-muted">Best among {ranked.length} comparable available results, not a claim that all models are complete.</p></div><strong>{fmt(best.r.cv.f1.mean)}</strong></div>}
-    <section className="bk-panel"><div className="bk-tablewrap"><table><thead><tr><th>Model</th><th>CV accuracy<br/>mean ± std</th><th>CV F1<br/>mean ± std</th><th>Test accuracy</th><th>Precision</th><th>Recall</th><th>F1</th><th>AUC</th></tr></thead><tbody>{models.map(m=>{const r=source==='run'?m.run:m.archive;const comparable=r?.variant==='engineered';return <tr key={m.id} className={best?.r.id===m.id?'bk-best-row':''}><td><strong>{m.label}</strong>{!comparable&&<small className="bk-muted"> · {r?'different/unverified features':'pending'}</small>}</td>{comparable?<><td>{fmt(r.cv?.accuracy?.mean)}<small className="bk-std">± {fmt(r.cv?.accuracy?.std)}</small></td><td><strong>{fmt(r.cv?.f1?.mean)}</strong><small className="bk-std">± {fmt(r.cv?.f1?.std)}</small></td>{scoreFields.map(k=><td key={k}>{fmt(r.test?.[k])}</td>)}</>:<td colSpan="7">Not comparable / not available</td>}</tr>})}</tbody></table></div><p className="bk-muted">Archived notebook results may use different tuning protocols; missing values are shown as unavailable. Fixed app runs are a separate comparison.</p></section>
+    <section className="bk-panel"><div className="bk-panelhead"><h2>Model results</h2><button className="bk-secondary" disabled={!models.length} onClick={()=>downloadComparison(data,models,source)}>Download CSV</button></div><div className="bk-tablewrap"><table><thead><tr><th>Model</th><th>CV accuracy<br/>mean ± std</th><th>CV F1<br/>mean ± std</th><th>Test accuracy</th><th>Precision</th><th>Recall</th><th>F1</th><th>AUC</th></tr></thead><tbody>{models.map(m=>{const r=source==='run'?m.run:m.archive;const comparable=r?.variant==='engineered';return <tr key={m.id} className={best?.r.id===m.id?'bk-best-row':''}><td><strong>{m.label}</strong>{!comparable&&<small className="bk-muted"> · {r?'different/unverified features':'pending'}</small>}</td>{comparable?<><td>{fmt(r.cv?.accuracy?.mean)}<small className="bk-std">± {fmt(r.cv?.accuracy?.std)}</small></td><td><strong>{fmt(r.cv?.f1?.mean)}</strong><small className="bk-std">± {fmt(r.cv?.f1?.std)}</small></td>{scoreFields.map(k=><td key={k}>{fmt(r.test?.[k])}</td>)}</>:<td colSpan="7">Not comparable / not available</td>}</tr>})}</tbody></table></div><p className="bk-muted">Archived notebook results may use different tuning protocols; missing values are shown as unavailable. Fixed app runs are a separate comparison.</p></section>
     {best&&<section className="bk-panel bk-comparechart"><div className="bk-panelhead"><div><h2>Best available model: feature importance</h2><p className="bk-muted">{best.label} · training-set permutation importance</p></div><button className="bk-secondary" disabled={!best.r.saved||impBusy} onClick={showBestImportance}>{impBusy?'Computing…':'Show importance'}</button></div>{!best.r.saved&&<p className="bk-muted">Compatible saved pipeline unavailable; train it first.</p>}{impError&&<p className="bk-error">{impError}</p>}{bestImp&&bestImp.features.slice(0,10).map(f=><div className="bk-chartrow" key={f.feature}><div className="bk-barlabel"><span>{f.feature}</span><strong>{fmt(f.importance)}</strong></div><div className="bk-track"><div className="bk-bar" style={{width:Math.max(0,f.importance)/Math.max(.001,...bestImp.features.map(x=>x.importance))*100+'%'}}/></div></div>)}</section>}
-    <section className="bk-panel bk-comparechart"><h2>Cross-validation F1</h2>{ranked.length?ranked.map(x=><div className="bk-chartrow" key={x.label}><div className="bk-barlabel"><span>{x.label}</span><strong>{fmt(x.r.cv.f1.mean)}</strong></div><div className="bk-track"><div className="bk-bar" style={{width:x.r.cv.f1.mean*100+'%'}}/></div></div>):<p className="bk-empty">No comparable results yet. Train models first.</p>}</section>
+    <MetricComparison key={data.id+'-'+source} rows={rows} source={source}/>
   </>
 }
 export default function BookingApp() {
