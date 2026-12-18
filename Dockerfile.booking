@@ -1,0 +1,19 @@
+FROM node:24-bookworm-slim AS frontend
+WORKDIR /app/front_end
+COPY front_end/package*.json ./
+RUN npm ci
+COPY front_end/ .
+RUN npm run build
+FROM python:3.14-slim
+WORKDIR /app
+COPY requirements.txt .
+COPY back_end/requirements-web.txt back_end/requirements-web.txt
+RUN pip install --no-cache-dir -r back_end/requirements-web.txt
+COPY src/ src/
+COPY notebooks/models/ notebooks/models/
+COPY data/processed/ data/processed/
+COPY back_end/ back_end/
+COPY --from=frontend /app/front_end/dist/ front_end/dist/
+ENV PORT=8000
+EXPOSE 8000
+CMD ["sh", "-c", "uvicorn back_end.main:app --host 0.0.0.0 --port $PORT --workers 1"]
