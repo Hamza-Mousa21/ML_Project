@@ -1,2 +1,5 @@
 notebooks/outputs/
 notebooks/models/saved_models/
+notebooks/models/random_forest_tuned.ipynb
+notebooks/models/saved_models/random_forest_tuned.ipynb
+notebooks/models/results/random_forest_tuned.ipynb

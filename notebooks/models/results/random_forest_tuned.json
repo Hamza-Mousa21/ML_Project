@@ -1,0 +1,13 @@
+{
+    "model_name": "random_forest_tuned",
+    "random_state": 42,
+    "best_params": {
+        "model__n_estimators": 200,
+        "model__min_samples_split": 10,
+        "model__min_samples_leaf": 10,
+        "model__max_features": 0.5,
+        "model__max_depth": 15,
+        "model__class_weight": "balanced_subsample"
+    },
+    "threshold": 0.35
+}
