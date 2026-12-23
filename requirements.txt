@@ -1,12 +1,19 @@
 # Install once with:  pip install -r requirements.txt
-# Using the same libraries on every computer avoids different results and load errors.
+# Python 3.11 or newer. The same library versions on every computer avoid different results and load errors.
 
+# --- Data and machine learning (notebooks and shared code in src/) ---
 numpy>=2.0            # numerical arrays
 pandas>=3.0           # tables: loading, cleaning, grouping
-scipy                 # statistical tests in the data notebook
+scipy                 # statistical tests in the data notebooks
 matplotlib            # plots
-scikit-learn==1.9.1   # preprocessing, models, metrics (pinned: saved models depend on the version)
+scikit-learn==1.9.1   # preprocessing, models, metrics (pinned: the saved .joblib models need this exact version)
 xgboost==3.4.1        # XGBoost model (pinned for the same reason)
 joblib                # saving and loading trained pipelines
-jupyter               # running notebooks
+jupyter               # running the notebooks
 ipykernel             # Python kernel for Jupyter and VS Code
+
+# --- Web application back end (back_end/) ---
+fastapi>=0.115        # the API
+uvicorn[standard]>=0.30   # server that runs the API
+httpx>=0.27           # used by the API tests
+pytest>=8             # runs the API tests in back_end/tests
