@@ -1,12 +1,14 @@
 {
   "model_name": "svm_rbf",
   "random_state": 42,
+  "sklearn_version": "1.9.1",
   "best_params": {
     "C": 1.0,
     "gamma": "scale",
     "class_weight": "balanced",
-    "note": "default settings, C fixed, no grid search"
+    "note": "additional experiment: fixed settings, no GridSearch"
   },
+  "threshold": null,
   "cv_results": {
     "accuracy": {
       "mean": 0.7434492077336144,
