@@ -121,7 +121,44 @@ Dropping one of the 21 columns at a time shows that `country`, `agent`, `lead_ti
 ## 12. Data and preprocessing validation
 `tests/test_data_validation.py` checks the files and their fingerprints, the split, the target, missing values (including the median price filled from the training rows), value ranges, leakage columns, the engineered features and the preprocessing. Run `python -m pytest tests -v` from the project folder.
 
-## 13. Not done yet
+## 13. Random Forest and SVM
+Notebooks: `random_forest_tuning`, `random_forest`, `SVM`, `svm_rbf`. The same engineered files (`train_fe.csv`, `test_fe.csv`), seed 42, team 5-fold cross-validation and evaluation functions as the other models.
+
+**Random Forest.** The settings were searched with `RandomizedSearchCV` (15 random combinations) scored on the training set with recall, precision and F2, and the model was refit on the best F2 (F2 favors recall without collapsing precision). The search space was `n_estimators` 100, 200, 300; `max_depth` 10, 15, 20, 30, none; `min_samples_leaf` 1, 2, 5, 10; `min_samples_split` 2, 5, 10; `max_features` sqrt, log2, 0.5; `class_weight` none, balanced, balanced_subsample. Selected: `n_estimators` 200, `max_depth` 15, `min_samples_leaf` 10, `min_samples_split` 10, `max_features` 0.5, `class_weight` balanced_subsample (saved in `random_forest.json` with `tuning_metric` = f2). The tuning notebook also looked for a decision threshold on out-of-fold training predictions (0.10 to 0.90, best F2 at 0.35, file `random_forest_tuned.json`). The reported results use the threshold 0.5 like the other models; 0.35 was not evaluated on the test set.
+
+**SVM linear.** `LinearSVC` (`dual=False`, up to 10,000 iterations) inside the same pipeline, `C` = 0.1 and balanced class weights. CV F1 is 0.623 with the balanced weights against 0.474 for the default settings without weights (`default_cv` in `svm_linear.json`). It has no predicted probability: the decision score is used, with the cutoff 0, and the ROC curve is drawn from the score.
+
+**SVM RBF.** `SVC` with the RBF kernel, `C` = 1.0, `gamma` = scale, balanced class weights. It is an additional experiment with fixed settings and no grid search (noted in `svm_rbf.json`). It has no predicted probability either.
+
+| Model | CV F1 | Test precision | Test recall | Test F1 | Test F2 | Test ROC-AUC |
+|---|---|---|---|---|---|---|
+| Random Forest | 0.664 | 0.531 | 0.867 | 0.658 | 0.769 | 0.867 |
+| SVM (RBF) | 0.654 | 0.515 | 0.875 | 0.648 | 0.768 | 0.848 |
+| SVM (linear) | 0.623 | 0.503 | 0.821 | 0.623 | 0.728 | 0.823 |
+
+**All models.** Sorted by test F1 (the choice of the best model agrees with the cross-validation F1, so it does not depend on the test set).
+
+| Model | CV F1 | Test precision | Test recall | Test F1 | Test F2 | Test ROC-AUC |
+|---|---|---|---|---|---|---|
+| XGBoost, class weights (best) | 0.671 | 0.568 | 0.837 | 0.677 | 0.765 | 0.878 |
+| Random Forest | 0.664 | 0.531 | 0.867 | 0.658 | 0.769 | 0.867 |
+| SVM (RBF) | 0.654 | 0.515 | 0.875 | 0.648 | 0.768 | 0.848 |
+| Decision Tree | 0.641 | 0.506 | 0.859 | 0.637 | 0.754 | 0.823 |
+| XGBoost, tuned | 0.621 | 0.678 | 0.581 | 0.626 | 0.598 | 0.878 |
+| Logistic Regression, class weights | 0.625 | 0.507 | 0.811 | 0.624 | 0.724 | 0.825 |
+| SVM (linear) | 0.623 | 0.503 | 0.821 | 0.623 | 0.728 | 0.823 |
+| XGBoost, default | 0.605 | 0.678 | 0.545 | 0.604 | 0.567 | 0.869 |
+| Naive Bayes | 0.578 | 0.488 | 0.704 | 0.577 | 0.647 | 0.759 |
+| Logistic Regression, tuned | 0.500 | 0.642 | 0.413 | 0.503 | 0.445 | 0.823 |
+| Logistic Regression, engineered | 0.498 | 0.644 | 0.408 | 0.500 | 0.441 | 0.824 |
+| Logistic Regression, cleaned data (baseline) | 0.464 | 0.626 | 0.380 | 0.473 | 0.412 | 0.810 |
+| Dummy classifier | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 | - |
+
+XGBoost with class weights is best on F1 (0.677) and on ROC-AUC (0.878). Random Forest and SVM RBF find more cancellations (recall 0.87) with more false alarms (precision about 0.52); their ranking quality is lower (ROC-AUC 0.867 and 0.848).
+
+## 14. Not done yet
 After the median price was moved to the training set only, the results files and models of the Logistic Classification and XGBoost models were refitted with the saved settings (the search itself was not repeated, so `best_parameters` are the earlier ones). The numbers in sections 9 to 11 come from notebooks that were not rerun: they may move in the third decimal.
+
+The Decision Tree, Naive Bayes, Random Forest and SVM files were saved before this change. Refitting XGBoost, Naive Bayes, Random Forest and SVM linear on the corrected files gave the same test predictions; the Decision Tree (updated later) and SVM RBF were not checked.
 
 The decision threshold (after the model comparison). The diagnosis, feature selection and importance notebooks use the tuned XGBoost without weights, and must be repeated if the team adopts class weights, a different metric or changed data.
