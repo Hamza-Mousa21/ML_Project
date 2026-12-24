@@ -19,8 +19,8 @@ def initialize():
     with connect() as c:
         c.executescript("CREATE TABLE IF NOT EXISTS users(email TEXT PRIMARY KEY,name TEXT NOT NULL,salt TEXT NOT NULL,password TEXT NOT NULL,role TEXT NOT NULL,hotel_id TEXT); CREATE TABLE IF NOT EXISTS sessions(token TEXT PRIMARY KEY,email TEXT NOT NULL REFERENCES users(email),expires REAL NOT NULL);")
         # Local-only demonstration credentials. Override before the first run.
-        password=os.environ.get("STAYWISE_DEMO_PASSWORD","StayWiseDemo!2026")
-        for email,name,role,hotel in [("admin@staywise.example","StaySense AI Admin","admin",None),("partner@staywise.example","Grand Aurelia Manager","partner","h01")]:
+        password=os.environ.get("STAYSENSE_DEMO_PASSWORD","StaySenseDemo!2026")
+        for email,name,role,hotel in [("admin@staysense.example","StaySense AI Admin","admin",None),("partner@staysense.example","Grand Aurelia Manager","partner","h01")]:
             salt=secrets.token_hex(16)
             if not c.execute("SELECT 1 FROM users WHERE email=?",(email,)).fetchone():
                 c.execute("INSERT INTO users VALUES(?,?,?,?,?,?)",(email,name,salt,password_hash(password,salt),role,hotel))

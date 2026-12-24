@@ -29,10 +29,10 @@ Register a new customer account from the website. For a local staff demo:
 
 | Role | Email | Password |
 |---|---|---|
-| Administrator | admin@staywise.example | StayWiseDemo!2026 |
-| Hotel partner | partner@staywise.example | StayWiseDemo!2026 |
+| Administrator | admin@staysense.example | StaySenseDemo!2026 |
+| Hotel partner | partner@staysense.example | StaySenseDemo!2026 |
 
-The demo password can be overridden by setting STAYWISE_DEMO_PASSWORD before first startup. Existing SQLite accounts are not reset automatically. Demo accounts must not be exposed on a public server.
+The demo password can be overridden by setting STAYSENSE_DEMO_PASSWORD before first startup. Existing SQLite accounts are not reset automatically. Demo accounts must not be exposed on a public server.
 
 ## Implemented workflows
 

@@ -8,17 +8,17 @@ def test_end_to_end(tmp_path,monkeypatch):
     monkeypatch.setattr(main,"STORAGE",tmp_path)
     monkeypatch.setattr(main,"BOOKINGS_FILE",tmp_path/"bookings.json")
     monkeypatch.setattr(main,"PREDICTIONS_FILE",tmp_path/"predictions.json")
-    monkeypatch.setenv("STAYWISE_DEMO_PASSWORD","TestingOnly!1234")
+    monkeypatch.setenv("STAYSENSE_DEMO_PASSWORD","TestingOnly!1234")
     with TestClient(main.app) as c:
         assert c.get("/api/health").json()["model_loaded"]
         assert c.get("/api/admin/overview").status_code==401
         def token(path,data):
             r=c.post(path,json=data);assert r.status_code==200,r.text
             return {"Authorization":"Bearer "+r.json()["token"]}
-        a=token("/api/auth/login",{"email":"admin@staywise.example","password":"TestingOnly!1234"})
+        a=token("/api/auth/login",{"email":"admin@staysense.example","password":"TestingOnly!1234"})
         u=token("/api/auth/register",{"email":"guest@example.com","name":"Guest Test","password":"TestingGuest!1234"})
         other=token("/api/auth/register",{"email":"other@example.com","name":"Other User","password":"TestingOther!1234"})
-        p=token("/api/auth/login",{"email":"partner@staywise.example","password":"TestingOnly!1234"})
+        p=token("/api/auth/login",{"email":"partner@staysense.example","password":"TestingOnly!1234"})
         assert c.get("/api/admin/overview",headers=u).status_code==403
         assert c.get("/api/admin/lab/models/official",headers=p).status_code==403
         assert c.get("/api/admin/lab/datasets/official",headers=a).json()["count"]==69916

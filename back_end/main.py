@@ -95,9 +95,7 @@ def load_resources() -> None:
     try:
         if common.file_fingerprint(common.TRAIN_DATA)!=common.CHECKSUMS["train.csv"]:
             raise ValueError("Official train.csv fingerprint mismatch")
-        df=common.read_data(common.TRAIN_FE_DATA)
-        if common.file_fingerprint(common.TRAIN_FE_DATA)!="7f6a1b79ad65141703ccb97447c4b317":
-            raise ValueError("Engineered training fingerprint mismatch")
+        df=ml.official()["train"]
         total = int(len(df))
         canceled = int(df["is_canceled"].sum())
         TRAIN_SUMMARY = {
