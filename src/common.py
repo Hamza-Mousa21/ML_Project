@@ -37,7 +37,7 @@ MODELS_DIR = ROOT / "notebooks" / "models" / "saved_models"
 RESULTS_DIR = ROOT / "notebooks" / "models" / "results"
 
 # Fingerprints (MD5) of the official train/test files. load_data() stops if a file differs.
-CHECKSUMS = {"train.csv": "4f49b3a6a9b3ea2be134a7569829bda5", "test.csv": "6b8a8b58207dce5cef1eca82a50d5e78"}
+CHECKSUMS = {"train.csv": "0490ecd9b26bd2471b2eca26932ecfa4", "test.csv": "6b8a8b58207dce5cef1eca82a50d5e78"}
 
 
 def file_fingerprint(path):

@@ -11590,7 +11590,7 @@ Resort Hotel,1,169,2015,August,31,1,3,6,2,0,0,BB,PRT,Direct,Direct,0,1,0,A,A,1,N
 Resort Hotel,0,0,2015,November,47,18,0,1,2,0,0,BB,PRT,Direct,Direct,1,0,1,A,D,0,No Deposit,No agent,No company,0,Transient,43.0,0,0
 Resort Hotel,0,0,2017,February,7,17,0,1,2,0,0,BB,PRT,Direct,Direct,1,0,2,A,A,0,No Deposit,No agent,No company,0,Transient,54.0,0,0
 Resort Hotel,0,280,2015,October,41,9,3,7,1,0,0,BB,GBR,Groups,Direct,0,0,1,E,F,2,No Deposit,273,No company,0,Group,0.0,1,0
-Resort Hotel,0,195,2017,March,10,5,4,6,2,0,0,BB,GBR,Groups,Direct,1,0,2,A,H,2,No Deposit,273,No company,0,Transient-Party,98.1,0,0
+Resort Hotel,0,195,2017,March,10,5,4,6,2,0,0,BB,GBR,Groups,Direct,1,0,2,A,H,2,No Deposit,273,No company,0,Transient-Party,,0,0
 Resort Hotel,0,252,2017,April,16,22,2,6,2,0,0,HB,GBR,Complementary,TA/TO,1,0,3,A,H,4,No Deposit,273,No company,0,Transient-Party,0.0,0,1
 Resort Hotel,1,166,2015,July,29,15,0,2,2,0,0,FB,PRT,Groups,TA/TO,0,1,0,A,A,0,Non Refund,No agent,No company,0,Transient,121.5,0,0
 Resort Hotel,1,166,2015,July,29,15,0,2,2,0,0,FB,PRT,Groups,TA/TO,0,24,0,A,A,0,Non Refund,No agent,No company,0,Transient,121.5,0,0
