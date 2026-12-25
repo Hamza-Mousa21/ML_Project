@@ -1,4 +1,4 @@
-# Data Preparation, Logistic Classification and XGBoost
+# Project documentation: data preparation, models and deployment
 
 ## 1. Task
 Binary classification of `is_canceled`. The prediction is made at the moment of booking.
@@ -156,7 +156,23 @@ Notebooks: `random_forest_tuning`, `random_forest`, `SVM`, `svm_rbf`. The same e
 
 XGBoost with class weights is best on F1 (0.677) and on ROC-AUC (0.878). Random Forest and SVM RBF find more cancellations (recall 0.87) with more false alarms (precision about 0.52); their ranking quality is lower (ROC-AUC 0.867 and 0.848).
 
-## 14. Not done yet
+## 14. Web application and deployment
+**Application.** StaySense AI is a demo hotel website with a guest area, a partner area and an admin area (guide: `README_STAYSENSE.md`). The API (`back_end/`, FastAPI) scores every new booking with the XGBoost class-weight model (test F1 0.677) and stores the result with the booking. The score is shown in the admin area only: the booking data returned to a guest has no prediction fields, and the admin routes return an error without an admin login (checked on a local run: a guest booking returned no prediction, the admin saw probability and risk level). `tests/test_staysense_web.py` covers booking, prediction and login, and passes together with `tests/test_data_validation.py` (10 tests).
+
+**Deployment.** The API runs on Render and the web site on Vercel, both on free plans.
+
+| Item | Value |
+|---|---|
+| API | Render web service `staysense-api`, created from `render.yaml`; build `pip install -r back_end/requirements.txt`; start `uvicorn back_end.main:app`; Python 3.12.8 |
+| Library versions | `back_end/requirements.txt` pins scikit-learn 1.9.1 and xgboost 3.4.1, the versions that saved the models |
+| Secret | `STAYSENSE_DEMO_PASSWORD` is set in Render, not in the repository |
+| Web site | Vercel project with root directory `front_end` (Vite) |
+| Connection | `front_end/vercel.json` forwards `/api/*` to the Render address, so the browser calls one address and no CORS setting is needed |
+| Check | `https://staysense-web.vercel.app/api/health` returns `status: ok` and `model_name: xgboost_class_weight` (checked on 25 December 2026) |
+
+**Limits of the free plans.** The API sleeps after inactivity and the first request takes about a minute. Accounts and bookings are saved in files that are lost when the service restarts, so the deployment is suitable for a demonstration, not for real bookings. The Vercel project is deployed from a separate copy of the repository, so a change to `front_end` has to be copied there. The ML lab of the admin area can train models: it should not be used on the free plan (memory).
+
+## 15. Not done yet
 After the median price was moved to the training set only, the results files and models of the Logistic Classification and XGBoost models were refitted with the saved settings (the search itself was not repeated, so `best_parameters` are the earlier ones). The numbers in sections 9 to 11 come from notebooks that were not rerun: they may move in the third decimal.
 
 The Decision Tree, Naive Bayes, Random Forest and SVM files were saved before this change. Refitting XGBoost, Naive Bayes, Random Forest and SVM linear on the corrected files gave the same test predictions; the Decision Tree (updated later) and SVM RBF were not checked.

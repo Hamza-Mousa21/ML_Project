@@ -1,6 +1,6 @@
 # Hotel Booking Cancellation Prediction
 
-A machine-learning project that predicts whether a hotel booking will be canceled, **at the moment the booking is made**, and a web application (StayWise) built on the best model.
+A machine-learning project that predicts whether a hotel booking will be canceled, **at the moment the booking is made**, and a web application (StaySense AI) built on the best model.
 
 - **Problem:** binary classification of `is_canceled` (1 = canceled).
 - **Data:** Hotel Booking Demand dataset, 119,390 bookings from a City Hotel (Lisbon) and a Resort Hotel (Algarve). After cleaning: 87,396 bookings, 27.5% canceled.
@@ -27,9 +27,14 @@ notebooks/                 data understanding, cleaning, EDA, preprocessing, fea
 notebooks/models/          one notebook per model + evaluation.py (shared evaluation functions)
 notebooks/models/results/  one JSON of results per model
 notebooks/models/saved_models/   saved pipelines (.joblib)
-docs/PROJECT_DOCUMENTATION.md    data preparation, Logistic / XGBoost, Random Forest and SVM documentation
-back_end/                  FastAPI service for the web application
-front_end/                 React web application
+docs/PROJECT_DOCUMENTATION.md    data preparation, models, web application and deployment
+back_end/                  FastAPI service (bookings, accounts, saved XGBoost model, admin and ML lab routes)
+back_end/model_artifacts/  XGBoost class-weight model and preprocessor used by the service
+front_end/                 React web application (Vite)
+tests/                     data validation tests and web application end-to-end test
+README_STAYSENSE.md        detailed guide of the web application (workflows, accounts, limits)
+render.yaml                Render configuration of the API
+front_end/vercel.json      Vercel configuration of the web site
 ```
 
 ## 3. Shared rules (the same for every model)
@@ -84,26 +89,23 @@ Accuracy alone is misleading: the dummy model that never predicts a cancellation
 
 Saved pipelines (preprocessing + model) are in `notebooks/models/saved_models/`, one `.joblib` per model (all saved with scikit-learn 1.9.1). The SVM models have no predicted probability (only a decision score), so an application that shows a cancellation probability can only use the other models.
 
-## 6. Web application (StayWise)
+## 6. Web application (StaySense AI) and deployment
 
-A guest website for browsing and booking hotels, and a private admin area for the hotel team. **Guests never see the cancellation prediction.**
+A demo hotel website for guests and a private management area, built on the best model (XGBoost, class weights). The detailed guide is in `README_STAYSENSE.md`.
 
-- **Guest site:** Home, Explore Hotels, Hotel Details with booking, My Bookings, Offers, About, Contact.
-- **Admin area** (`/admin`): Overview, Bookings, Risk Predictions, Analytics, Model Performance, Feature Importance, Prediction History, Settings (scoring model and risk limits).
-- The back end loads the saved pipelines and uses the best model by F1 automatically. Prices are the median daily rates of the dataset. Ratings, reviews and photos are sample content.
+- **Guest site:** hotel search and filters, hotel details, favorites, compare hotels, account, simulated checkout, booking history, change dates, cancel, FAQ. **Guests never see the cancellation prediction:** the booking data sent to a guest has no prediction fields, and the admin routes need an admin login.
+- **Partner area:** reservations and availability of one demo hotel.
+- **Admin area** (`/admin`): bookings, risk predictions, analytics, model performance and comparison, high-risk queue with follow-up actions, audit history and an ML lab.
+- Hotels, prices, payment and availability are demonstration data. No real payment or message is processed.
 
-**Back end** (needs the files in `notebooks/models/saved_models/` and `data/processed/`):
+**Run it on your computer** (from the project root, Python 3.12 or newer, Node.js 20 or newer):
 
 ```
-cd back_end
-pip install -r ../requirements.txt
-ADMIN_PASSWORD=choose-a-password uvicorn main:app --port 8000
+pip install -r back_end/requirements.txt
+python -m uvicorn back_end.main:app --host 127.0.0.1 --port 8000
 ```
 
-On Windows PowerShell: `$env:ADMIN_PASSWORD="choose-a-password"; uvicorn main:app --port 8000`.
-Without `ADMIN_PASSWORD` the default admin password is `staywise-admin` (change it before any real use).
-
-**Front end** (in a second terminal):
+In a second terminal:
 
 ```
 cd front_end
@@ -111,9 +113,20 @@ npm install
 npm run dev
 ```
 
-Open the address shown by Vite (usually http://localhost:5173). The front end sends `/api` requests to the back end on port 8000.
+Open the address shown by Vite (usually http://localhost:5173). The front end sends `/api` requests to port 8000, so the API must run on that port. The demo staff accounts are `admin@staysense.example` and `partner@staysense.example`; their password is set with the `STAYSENSE_DEMO_PASSWORD` variable (default in `README_STAYSENSE.md`; always set your own on a public server).
 
-**Tests:** `cd back_end && python -m pytest tests -q`
+**Tests:** `pip install pytest httpx` then `python -m pytest -q tests/test_staysense_web.py tests/test_data_validation.py`
+
+**Deployment (free plans):**
+
+| Part | Where | How |
+|---|---|---|
+| API (FastAPI) | Render | `render.yaml` (Python 3.12.8, start command `uvicorn back_end.main:app`); set `STAYSENSE_DEMO_PASSWORD` in Render |
+| Web site (React) | Vercel | root directory `front_end`, preset Vite; `front_end/vercel.json` sends `/api/*` to the Render address and every other path to `index.html` |
+
+Live demo: https://staysense-web.vercel.app (API check: https://staysense-api.onrender.com/api/health).
+
+On the free plans the API sleeps after about 15 minutes without requests, so the first request can take about a minute. Accounts and bookings are saved in files in `back_end/storage`, which are lost when the service restarts. The Vercel project is deployed from a separate copy of the repository, so changes to `front_end` must be copied there to appear on the live site.
 
 ## 7. Known limitations
 
@@ -121,4 +134,5 @@ Open the address shown by Vite (usually http://localhost:5173). The front end se
 - Duplicate rows were removed on the assumption that the data has no booking ID; this changes the share of canceled bookings from 37% (raw) to 27.5%.
 - After feature engineering some bookings have identical feature values and appear in both the training and test sets, which can make results slightly optimistic.
 - The decision threshold is 0.5 for every model that gives a probability, and 0 on the decision score for the SVM models. For Random Forest, `random_forest_tuning` also found a threshold of 0.35 on out-of-fold training predictions (`random_forest_tuned.json`, no test results); it is not used in the table above. The final threshold is a team decision.
+- The web application uses demonstration hotels and prices. The Decision Tree, Naive Bayes, Random Forest and both SVM files were saved before the price correction of section 3 (see `docs/PROJECT_DOCUMENTATION.md`, section 15).
 - Class weights raise recall at the cost of more false alarms (precision about 0.57 for the best model).
