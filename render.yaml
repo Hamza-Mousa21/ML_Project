@@ -1,0 +1,15 @@
+# Render Blueprint for the StaySense API (FastAPI).
+# New + > Blueprint > pick the repo. Render reads this file and creates the service.
+services:
+  - type: web
+    name: staysense-api
+    runtime: python
+    plan: free
+    buildCommand: pip install -r back_end/requirements.txt
+    startCommand: uvicorn back_end.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.8
+      - key: STAYSENSE_DEMO_PASSWORD   # password of the demo admin and partner accounts: choose your own
+        sync: false
